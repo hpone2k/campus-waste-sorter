@@ -1,0 +1,56 @@
+{
+  "model": "YOLO-E 26s \u00b7 73 waste prompts",
+  "model_version": "prompted-yoloe-26s-materials-v10-2026-11-28",
+  "threshold": 0.38,
+  "manifest_sha256": "c04c1cdba46602cedcc58cfddee8caaca347f599954a34dda6d2dce7aa8b15c2",
+  "by_category": {
+    "General waste": {
+      "n": 100,
+      "statuses": {
+        "single": 83,
+        "multiple": 6,
+        "none": 11
+      },
+      "fallback": 17,
+      "correct": 58,
+      "wrong": 25,
+      "no_single": 17
+    },
+    "Metal": {
+      "n": 100,
+      "statuses": {
+        "multiple": 10,
+        "single": 88,
+        "none": 2
+      },
+      "fallback": 4,
+      "correct": 68,
+      "wrong": 20,
+      "no_single": 12
+    },
+    "Paper": {
+      "n": 100,
+      "statuses": {
+        "single": 85,
+        "multiple": 13,
+        "none": 2
+      },
+      "fallback": 6,
+      "correct": 50,
+      "wrong": 35,
+      "no_single": 15
+    },
+    "Plastic": {
+      "n": 100,
+      "statuses": {
+        "single": 91,
+        "multiple": 7,
+        "none": 2
+      },
+      "fallback": 5,
+      "correct": 30,
+      "wrong": 61,
+      "no_single": 9
+    }
+  }
+}

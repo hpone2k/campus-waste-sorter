@@ -1,0 +1,55 @@
+{
+  "model": "YOLO-E 26s \u00b7 32 waste prompts",
+  "threshold": 0.38,
+  "manifest_sha256": "c04c1cdba46602cedcc58cfddee8caaca347f599954a34dda6d2dce7aa8b15c2",
+  "by_category": {
+    "Can": {
+      "n": 100,
+      "statuses": {
+        "multiple": 25,
+        "single": 71,
+        "none": 4
+      },
+      "fallback": 6,
+      "correct": 57,
+      "wrong": 14,
+      "no_single": 29
+    },
+    "General waste": {
+      "n": 100,
+      "statuses": {
+        "multiple": 22,
+        "single": 65,
+        "none": 13
+      },
+      "fallback": 20,
+      "correct": 54,
+      "wrong": 11,
+      "no_single": 35
+    },
+    "Paper": {
+      "n": 100,
+      "statuses": {
+        "single": 60,
+        "multiple": 37,
+        "none": 3
+      },
+      "fallback": 7,
+      "correct": 35,
+      "wrong": 25,
+      "no_single": 40
+    },
+    "Plastic": {
+      "n": 100,
+      "statuses": {
+        "multiple": 26,
+        "single": 69,
+        "none": 5
+      },
+      "fallback": 11,
+      "correct": 14,
+      "wrong": 55,
+      "no_single": 31
+    }
+  }
+}

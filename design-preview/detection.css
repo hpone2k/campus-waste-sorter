@@ -1,0 +1,185 @@
+#sorting {
+  --vision-ink: #f1f4e4;
+  --vision-subtle: #c8d5bb;
+  --vision-glow: #daed9e;
+  font-family: "Instrument Sans", "Segoe UI", sans-serif;
+}
+
+#sorting .vision-controls {
+  gap: 0.65rem 0.8rem;
+}
+#sorting .vision-controls label,
+#sorting .vision-threshold,
+#sorting .vision-result small {
+  font-size: 0.94rem;
+  color: var(--vision-subtle);
+}
+#sorting .vision-controls :is(select, input, button) {
+  min-height: 44px;
+  border: 0;
+  border-radius: 0.65rem;
+  font-family: inherit;
+  font-size: 0.96rem;
+}
+#sorting .vision-controls :is(select, input) {
+  color: var(--vision-ink);
+  background-color: #334c39;
+  box-shadow: inset 0 1px 2px #acc6920f, 0 3px 8px #101e151a;
+}
+#sorting .vision-controls input {
+  background-image: linear-gradient(125deg, #36523e, #2c4534);
+}
+#sorting .vision-controls select {
+  background-image: linear-gradient(45deg, transparent 50%, #e1edbe 50%),
+                    linear-gradient(135deg, #e1edbe 50%, transparent 50%),
+                    linear-gradient(125deg, #36523e, #2c4534);
+  background-position: right 16px center, right 11px center, center;
+  background-size: 5px 5px, 5px 5px, 100% 100%;
+  background-repeat: no-repeat;
+}
+#sorting .vision-controls option { background: #294231; color: #f1f5e6; }
+#sorting .vision-action {
+  background: linear-gradient(115deg, #e2edae, #c6df91);
+  color: #213620;
+  font-weight: 680;
+}
+#sorting .vision-stop, #sorting #vision-rotate {
+  background: linear-gradient(125deg, #3c5941, #2f4936);
+  color: var(--vision-ink);
+}
+#sorting :is(button, input, select, a, summary):focus-visible {
+  outline: 3px solid #efffb3;
+  outline-offset: 3px;
+}
+#sorting .vision-threshold { display:block; margin:1rem 0 1.3rem; }
+#sorting .vision-threshold summary {
+  display:flex; align-items:center; gap:.55rem; width:fit-content; min-height:38px; padding:3px 0;
+  font-size:.96rem; font-weight:580; list-style:none; color:var(--vision-ink);
+}
+#sorting .vision-threshold summary::-webkit-details-marker { display:none; }
+#sorting .threshold-indicator {
+  display:grid; place-items:center; width:15px; height:18px; color:var(--vision-glow);
+}
+#sorting .threshold-indicator::before {
+  content:""; width:7px; height:7px; border-top:2px solid; border-right:2px solid;
+  transform:translateX(-2px) rotate(45deg);
+}
+#sorting details[open] .threshold-indicator::before {
+  width:12px; height:0; border:0; border-top:2px solid; transform:none;
+}
+#sorting #vision-confidence-summary { color:var(--vision-subtle); font-size:.85rem; font-weight:450; }
+#sorting #vision-threshold-note { margin:.2rem 0 .6rem; color:var(--vision-subtle); font-size:.87rem; }
+#sorting .category-thresholds {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr));
+  gap:.55rem 1.35rem; padding:.25rem 0;
+}
+#sorting .category-thresholds>div { display:grid; grid-template-columns:1fr auto; align-items:center; gap:.1rem .4rem; min-width:0; }
+#sorting .category-thresholds label { font-size:.94rem; }
+#sorting .category-thresholds output { color:var(--vision-ink); text-align:right; font-variant-numeric:tabular-nums; }
+#sorting .category-thresholds input { grid-column:1/-1; width:100%; min-width:0; height:26px; margin:0; accent-color:var(--vision-glow); }
+#sorting #threshold-reset {
+  min-height:36px; margin-top:.3rem; padding:0; border:0; background:none;
+  color:var(--vision-glow); font:inherit; font-size:.86rem; text-decoration:underline; text-underline-offset:3px;
+}
+
+#sorting .vision-inspection {
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(0.9rem, 1.5vw, 1.65rem);
+}
+#sorting .vision-camera { min-width: 0; }
+#sorting .vision-view {
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: 4 / 3;
+  border: 0;
+  border-radius: 0.6rem;
+  background: radial-gradient(ellipse at 45% 30%, #254331, #102319 90%);
+  box-shadow: 0 5px 20px #0b1c1438;
+}
+#sorting #vision-canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+#sorting .vision-frame-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.8rem;
+  padding-block: 0.55rem 0.15rem;
+}
+#sorting #vision-caption,
+#sorting #vision-credit,
+#sorting #vision-rotate {
+  position: static;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  padding: 0;
+  color: var(--vision-subtle);
+  font: 550 0.88rem/1.4 "Instrument Sans", "Segoe UI", sans-serif;
+}
+#sorting #vision-caption {
+  flex: 1 1 8rem;
+  color: #e7eddb;
+}
+#sorting #vision-credit {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+#sorting #vision-rotate {
+  min-height: 34px;
+  padding: 0.25rem 0.7rem;
+  border-radius: 1rem;
+  color: #e2edc1;
+  background: linear-gradient(130deg, #3b573b, #2b4230);
+}
+#sorting #vision-rotate:hover, #sorting .vision-stop:hover {
+  background: #48654a;
+}
+#sorting .vision-result { padding-block: 0.3rem; min-width: 0; }
+#sorting .vision-result h3 {
+  color: var(--vision-ink);
+  font-family: inherit;
+  font-weight: 620;
+  font-size: clamp(1.85rem, 2.5vw, 2.65rem);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+  margin-block: 0.35rem 1rem;
+}
+#sorting .vision-result dl div {
+  border: 0;
+  gap: 0.25rem 0.6rem;
+  padding-block: 0.5rem;
+  background: linear-gradient(to right, #859a763d, transparent) left bottom / 100% 1px no-repeat;
+}
+#sorting .vision-result dt { color: var(--vision-subtle); font-size: 0.94rem; }
+#sorting .vision-result dd {
+  color: var(--vision-ink);
+  font-size: 1.02rem;
+  font-weight: 620;
+  font-variant-numeric: tabular-nums;
+}
+#sorting #route { color: var(--vision-glow); }
+#sorting #vision-status {
+  margin-top: 0.9rem;
+  border: 0;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.55rem;
+  background: linear-gradient(110deg, #37543b9c, #32493024);
+  color: var(--vision-ink);
+  font-size: 0.94rem;
+}
+@media (max-width: 600px) {
+  #sorting .vision-inspection { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  #sorting .vision-result h3 { margin-bottom: 0.55rem; }
+  #sorting .vision-result dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.3rem 0.8rem;
+  }
+  #sorting .vision-result dl div { display: block; }
+  #sorting .vision-frame-tools { gap: 0.25rem 0.55rem; }
+}

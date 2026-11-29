@@ -1,0 +1,55 @@
+{
+  "model": "Closed-set EfficientNet V2-S, field ResNet18 and YOLO11s",
+  "threshold": 0.38,
+  "manifest_sha256": "8e795fdee688a777cf75b0ede599ada1d5fd8420f339624b5c5c2159500abf59",
+  "by_category": {
+    "Can": {
+      "n": 32,
+      "statuses": {
+        "single": 16,
+        "multiple": 14,
+        "none": 2
+      },
+      "fallback": 0,
+      "correct": 13,
+      "wrong": 3,
+      "no_single": 16
+    },
+    "General waste": {
+      "n": 32,
+      "statuses": {
+        "single": 23,
+        "multiple": 4,
+        "none": 5
+      },
+      "fallback": 0,
+      "correct": 23,
+      "wrong": 0,
+      "no_single": 9
+    },
+    "Paper": {
+      "n": 32,
+      "statuses": {
+        "single": 30,
+        "multiple": 1,
+        "none": 1
+      },
+      "fallback": 2,
+      "correct": 28,
+      "wrong": 2,
+      "no_single": 2
+    },
+    "Plastic": {
+      "n": 32,
+      "statuses": {
+        "single": 26,
+        "none": 2,
+        "multiple": 4
+      },
+      "fallback": 1,
+      "correct": 21,
+      "wrong": 5,
+      "no_single": 6
+    }
+  }
+}

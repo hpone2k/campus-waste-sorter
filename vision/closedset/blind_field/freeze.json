@@ -1,0 +1,74 @@
+{
+  "existing_reference_paths": 12070,
+  "readable_reference_hashes": 12510,
+  "prior_recorded_shas": 6461,
+  "prior_source_ids": 6984,
+  "unreadable": 0,
+  "reference_manifests": [
+    "vision/closedset/additional-test.json",
+    "vision/closedset/additional-vetted-test.json",
+    "vision/closedset/angles-test.json",
+    "vision/closedset/can-visual-selection.json",
+    "vision/closedset/data-background.json",
+    "vision/closedset/data-cans.json",
+    "vision/closedset/data-extra-general.json",
+    "vision/closedset/data-field-cans.json",
+    "vision/closedset/data-general.json",
+    "vision/closedset/data-multiview.json",
+    "vision/closedset/data-oi-localization.json",
+    "vision/closedset/data-paper-plastic.json",
+    "vision/closedset/field-jl-plastic-controls.json",
+    "vision/closedset/field-packaging-calib.json",
+    "vision/closedset/field-packaging-fit.json",
+    "vision/closedset/field_accepted.json",
+    "vision/closedset/material-localization.json",
+    "vision/closedset/material_box_review.json",
+    "vision/closedset/release.json",
+    "vision/closedset/test.json",
+    "vision/closedset/train.json",
+    "vision/closedset/val.json",
+    "vision/benchmark400/angles.json",
+    "vision/benchmark400/manifest.json",
+    "vision/benchmark400/printed-labels.json",
+    "vision/.runtime/food-view-evaluation/manifest.json",
+    "vision/.runtime/turntable-evaluation/manifest.json",
+    "vision/.runtime/uw-training-raw/manifest.json",
+    "vision/.runtime/uw-training-views/manifest.json",
+    "vision/.runtime/semantic-data/openimages-manifest.json"
+  ],
+  "reference_directories": [
+    "closedset-data",
+    "waste400",
+    "semantic-data",
+    "openimages",
+    "label-challenge",
+    "turntable-evaluation",
+    "food-view-evaluation",
+    "uw-training-raw",
+    "uw-training-views"
+  ],
+  "trashnet_archive": true,
+  "excluded_before_freeze": {
+    "prior or selected image within inclusive pHash radius 8": 2,
+    "matching source ID or SHA-256": 6
+  },
+  "selected": 128,
+  "by_class": {
+    "Plastic": 32,
+    "General waste": 32,
+    "Can": 32,
+    "Paper": 32
+  },
+  "sources": {
+    "TrashBox original external test split": 99,
+    "Wikimedia Commons": 19,
+    "HPI Food Waste": 10
+  },
+  "settings": {
+    "isolated": 15,
+    "field": 67,
+    "tabletop": 46
+  },
+  "minimum_required_reference_hamming_distance": 9,
+  "locked_sha256": "fe9d8da98bc8e863649b1759a4f74d5371122a276a4a4f3d734beeb7132113aa"
+}

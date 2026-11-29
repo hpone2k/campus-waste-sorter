@@ -1,0 +1,3890 @@
+[
+ {
+  "path": "vision/.runtime/closedset-data/background/1039.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1039",
+  "physical_group": "taco-image-1039",
+  "subtype": "unannotated background region",
+  "sha256": "b1bbfffd420338caeba7296ff5d8a396fcceef825503c41a50ecea6d0a9d8544",
+  "url": "https://img.tacodataset.org/thumb/47066721294_640.jpg",
+  "crop_xyxy": [
+   0,
+   34,
+   173,
+   265
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/886.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-886",
+  "physical_group": "taco-image-886",
+  "subtype": "unannotated background region",
+  "sha256": "be874b5c059ba450468692bba1d5091ef58eaf9c597cbfe3032a552d7b80c145",
+  "url": "https://img.tacodataset.org/thumb/40889457013_640.jpg",
+  "crop_xyxy": [
+   187,
+   49,
+   359,
+   280
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1392.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1392",
+  "physical_group": "taco-image-1392",
+  "subtype": "unannotated background region",
+  "sha256": "8624b369deb939907ecadb14c19768a1fefb52f41ace0f106ec5f015c8bef023",
+  "url": "https://img.tacodataset.org/thumb/48421580257_640.jpg",
+  "crop_xyxy": [
+   60,
+   357,
+   190,
+   588
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/178.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-178",
+  "physical_group": "taco-image-178",
+  "subtype": "unannotated background region",
+  "sha256": "d1dae26b497f3a2583a1026275e2e416f7838d7e071c6754ff1a99ac9b983563",
+  "url": "https://img.tacodataset.org/thumb/48693769563_640.jpg",
+  "crop_xyxy": [
+   141,
+   138,
+   246,
+   368
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1391.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1391",
+  "physical_group": "taco-image-1391",
+  "subtype": "unannotated background region",
+  "sha256": "b241341cda07cb1c17b6ae95c96e0d6777812b2490e09f16a050f950614529e0",
+  "url": "https://img.tacodataset.org/thumb/48421580947_640.jpg",
+  "crop_xyxy": [
+   31,
+   342,
+   161,
+   572
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1181.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1181",
+  "physical_group": "taco-image-1181",
+  "subtype": "unannotated background region",
+  "sha256": "d0511eecb82a655c5ad2741f3f25ad65cf5b49fa3dd71be2e4575e8f950ac347",
+  "url": "https://img.tacodataset.org/thumb/32912148117_640.jpg",
+  "crop_xyxy": [
+   92,
+   93,
+   323,
+   247
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1047.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1047",
+  "physical_group": "taco-image-1047",
+  "subtype": "unannotated background region",
+  "sha256": "32cf5a3ab9d19ee933e71d853966faf78ed77da337d5731fa715e0d944ab11af",
+  "url": "https://img.tacodataset.org/thumb/46939915655_640.jpg",
+  "crop_xyxy": [
+   304,
+   130,
+   476,
+   360
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/719.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-719",
+  "physical_group": "taco-image-719",
+  "subtype": "unannotated background region",
+  "sha256": "0e0bdf67487fcd5d47498216d1a482ffb252b4ad055e3006cfeda7aa01e1905d",
+  "url": "https://img.tacodataset.org/thumb/40889056553_640.jpg",
+  "crop_xyxy": [
+   206,
+   374,
+   379,
+   605
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1055.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1055",
+  "physical_group": "taco-image-1055",
+  "subtype": "unannotated background region",
+  "sha256": "d93047985993f9a153f2e965d4c141c817e501b41a0fbf04e080338037f5fdde",
+  "url": "https://img.tacodataset.org/thumb/47066734734_640.jpg",
+  "crop_xyxy": [
+   27,
+   143,
+   199,
+   373
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/636.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-636",
+  "physical_group": "taco-image-636",
+  "subtype": "unannotated background region",
+  "sha256": "92fe14f6862c562375816164ef5376278f6a43c90b01b882d69975453bdb2fd4",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/OMt9Imf1wcU4fAcLdzwojqxT1mEvFDBbqz2sHZ4O.jpeg",
+  "crop_xyxy": [
+   50,
+   398,
+   1139,
+   1850
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/327.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-327",
+  "physical_group": "taco-image-327",
+  "subtype": "unannotated background region",
+  "sha256": "1599d391345aa96015611dc251dc3fe306728710bf9c7bed58d9222ddd076297",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/OmJVEVcLCAfZLmik9u9owVIiBk6K7NcSi9JfRu32.jpeg",
+  "crop_xyxy": [
+   42,
+   3086,
+   1117,
+   4998
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/55.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-55",
+  "physical_group": "taco-image-55",
+  "subtype": "unannotated background region",
+  "sha256": "e2a42f4cd654afefb7fd6e8dad2dae082c3a692bec8ce46ec99f6fea24d1ca0e",
+  "url": "https://img.tacodataset.org/thumb/46939264945_640.jpg",
+  "crop_xyxy": [
+   28,
+   389,
+   201,
+   620
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/344.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-344",
+  "physical_group": "taco-image-344",
+  "subtype": "unannotated background region",
+  "sha256": "8987d47f6c895094955b877de15157f5b6a6c87c020a1208a0beeaa9a3f652d1",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/19/9vVQ9Rsiq7wTtmx5aZrnFuweYoZCH1dHhIoVlqU7.jpeg",
+  "crop_xyxy": [
+   316,
+   9,
+   1813,
+   1132
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/860.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-860",
+  "physical_group": "taco-image-860",
+  "subtype": "unannotated background region",
+  "sha256": "73c12faa818c8a96b1aff1c98493b9f1fc555ab262e0f21f742873345b240d51",
+  "url": "https://img.tacodataset.org/thumb/40889195133_640.jpg",
+  "crop_xyxy": [
+   25,
+   370,
+   197,
+   600
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/51.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-51",
+  "physical_group": "taco-image-51",
+  "subtype": "unannotated background region",
+  "sha256": "dd07ee60cf7bbf21e6ca58a6f5d116b75aa8789a90037e97de942ad239f640c6",
+  "url": "https://img.tacodataset.org/thumb/46939263035_640.jpg",
+  "crop_xyxy": [
+   306,
+   165,
+   479,
+   396
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1234.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1234",
+  "physical_group": "taco-image-1234",
+  "subtype": "unannotated background region",
+  "sha256": "5253611f48fe3d968d1b2b7bea216735c3512918cad4c5681fce5ef88aef8e8c",
+  "url": "https://img.tacodataset.org/thumb/33979002788_640.jpg",
+  "crop_xyxy": [
+   9,
+   323,
+   182,
+   553
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1328.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1328",
+  "physical_group": "taco-image-1328",
+  "subtype": "unannotated background region",
+  "sha256": "89889d124d22a96eb03ae3eb5328148b3f18b258e229bb2f7584a5bd8b853f68",
+  "url": "https://img.tacodataset.org/img/48580369926.jpg",
+  "crop_xyxy": [
+   88,
+   977,
+   970,
+   2152
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/766.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-766",
+  "physical_group": "taco-image-766",
+  "subtype": "unannotated background region",
+  "sha256": "bd190dc8176f28ecdfe29b7031baf2fd1d59298158dbf7303a09cace8bb8983c",
+  "url": "https://img.tacodataset.org/thumb/40889087173_640.jpg",
+  "crop_xyxy": [
+   114,
+   245,
+   344,
+   418
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/152.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-152",
+  "physical_group": "taco-image-152",
+  "subtype": "unannotated background region",
+  "sha256": "c388a52b5d78a81dc8b3d96e9c117f0f313e49d484ba41c79946c9257a2d5791",
+  "url": "https://img.tacodataset.org/thumb/48693785163_640.jpg",
+  "crop_xyxy": [
+   400,
+   73,
+   631,
+   178
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1353.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1353",
+  "physical_group": "taco-image-1353",
+  "subtype": "unannotated background region",
+  "sha256": "91107f66b829d697abbcf281463bea51a638226c068a44b42641ce2e27c567df",
+  "url": "https://img.tacodataset.org/img/48580353981.jpg",
+  "crop_xyxy": [
+   736,
+   1549,
+   1911,
+   2431
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1330.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1330",
+  "physical_group": "taco-image-1330",
+  "subtype": "unannotated background region",
+  "sha256": "47cd13235fbc59943a0d34201490520308c8ba904fb0a8cf2303be5fc1818c22",
+  "url": "https://img.tacodataset.org/thumb/48580514942_640.jpg",
+  "crop_xyxy": [
+   149,
+   324,
+   322,
+   555
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1110.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1110",
+  "physical_group": "taco-image-1110",
+  "subtype": "unannotated background region",
+  "sha256": "2227a20669c289f02c2cd50f5089880a9bf58c9ec3e95c59d95b1ab427ebc95c",
+  "url": "https://img.tacodataset.org/thumb/40889615643_640.jpg",
+  "crop_xyxy": [
+   195,
+   193,
+   426,
+   366
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1438.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1438",
+  "physical_group": "taco-image-1438",
+  "subtype": "unannotated background region",
+  "sha256": "5f2b20b732249e85f1c8211799c484e6253df6412e0199afb60a8ccc2fcc5cfb",
+  "url": "https://img.tacodataset.org/thumb/48661612797_640.jpg",
+  "crop_xyxy": [
+   292,
+   306,
+   465,
+   537
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/149.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-149",
+  "physical_group": "taco-image-149",
+  "subtype": "unannotated background region",
+  "sha256": "387cf935585845cd012dc77dfdebaa45bd8208f2ef3f4afd9f62685e00fdd21e",
+  "url": "https://img.tacodataset.org/thumb/48693786348_640.jpg",
+  "crop_xyxy": [
+   88,
+   399,
+   194,
+   630
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1287.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1287",
+  "physical_group": "taco-image-1287",
+  "subtype": "unannotated background region",
+  "sha256": "8790480cc5637f72239b9675b35fc92cae675cd1273edda5f0200e9be535c65a",
+  "url": "https://img.tacodataset.org/thumb/32912209527_640.jpg",
+  "crop_xyxy": [
+   53,
+   209,
+   283,
+   382
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/348.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-348",
+  "physical_group": "taco-image-348",
+  "subtype": "unannotated background region",
+  "sha256": "5ec861c7cf9128083d2d99704252d8af046474772faa9c12e36458b96745a4b5",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/02/N5QwyGwuN1zGlA6CJlE7HMg38BCCinMO3LwO85Ws.jpeg",
+  "crop_xyxy": [
+   1903,
+   25,
+   2974,
+   1454
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/723.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-723",
+  "physical_group": "taco-image-723",
+  "subtype": "unannotated background region",
+  "sha256": "efc19a5323ee7378809e44bb62f4e2c415edcc803ecfd001ddd7314d300e90e0",
+  "url": "https://img.tacodataset.org/thumb/32911574107_640.jpg",
+  "crop_xyxy": [
+   278,
+   368,
+   451,
+   598
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1370.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1370",
+  "physical_group": "taco-image-1370",
+  "subtype": "unannotated background region",
+  "sha256": "f525083c6478175f73702af16fa2dd064e151990824c7afe2a0713c3fff205ef",
+  "url": "https://img.tacodataset.org/thumb/48468030946_640.jpg",
+  "crop_xyxy": [
+   40,
+   218,
+   271,
+   391
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/962.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-962",
+  "physical_group": "taco-image-962",
+  "subtype": "unannotated background region",
+  "sha256": "1b50e7b1592442dd75a4cd3802f1a9869c75eac790be4eb8e448dbd619ef02d2",
+  "url": "https://img.tacodataset.org/thumb/46939854725_640.jpg",
+  "crop_xyxy": [
+   303,
+   9,
+   476,
+   239
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1086.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1086",
+  "physical_group": "taco-image-1086",
+  "subtype": "unannotated background region",
+  "sha256": "90adbc8d1e15b340106cf203acf8f25be1846cee85be4066968554d42c4d9ca6",
+  "url": "https://img.tacodataset.org/thumb/47066767654_640.jpg",
+  "crop_xyxy": [
+   274,
+   100,
+   504,
+   272
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/774.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-774",
+  "physical_group": "taco-image-774",
+  "subtype": "unannotated background region",
+  "sha256": "ce6f9e9eee6d063b5cdb2a0e57df8f354f3f5b63d5a872708ab52965c3768f9d",
+  "url": "https://img.tacodataset.org/thumb/40889089933_640.jpg",
+  "crop_xyxy": [
+   93,
+   49,
+   265,
+   279
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1318.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1318",
+  "physical_group": "taco-image-1318",
+  "subtype": "unannotated background region",
+  "sha256": "eef9ebba2690f091b2a8de1fa62798c9a0553ea629e67f40affdd848a656e398",
+  "url": "https://img.tacodataset.org/img/48359205447.jpg",
+  "crop_xyxy": [
+   707,
+   1484,
+   1588,
+   2659
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/801.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-801",
+  "physical_group": "taco-image-801",
+  "subtype": "unannotated background region",
+  "sha256": "324018067e5d0d53a4689945e554c83ebda93d6f8c14289f648f32c8e4a40423",
+  "url": "https://img.tacodataset.org/thumb/40889139803_640.jpg",
+  "crop_xyxy": [
+   246,
+   202,
+   419,
+   433
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/290.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-290",
+  "physical_group": "taco-image-290",
+  "subtype": "unannotated background region",
+  "sha256": "0b3060df40caa621b3c92a6d54a2e7c95487a430f83198c9046fe7441e460cbf",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/23/Pz3TDhMOdYuaQ9BtBjPZ2NaPbT74vlEerooKUg6L.jpeg",
+  "crop_xyxy": [
+   769,
+   12,
+   1650,
+   1187
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/146.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-146",
+  "physical_group": "taco-image-146",
+  "subtype": "unannotated background region",
+  "sha256": "5ed6680373596e7d2fd477581bd4dab7b6da708fadd07966380801d992b5c881",
+  "url": "https://img.tacodataset.org/thumb/48694301132_640.jpg",
+  "crop_xyxy": [
+   25,
+   255,
+   130,
+   486
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/975.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-975",
+  "physical_group": "taco-image-975",
+  "subtype": "unannotated background region",
+  "sha256": "9b1ea129f0f7befea745ff88c80ab5a040751228514b3126318e9df1aee69c97",
+  "url": "https://img.tacodataset.org/thumb/32912020297_640.jpg",
+  "crop_xyxy": [
+   396,
+   17,
+   627,
+   190
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1204.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1204",
+  "physical_group": "taco-image-1204",
+  "subtype": "unannotated background region",
+  "sha256": "8f0aa5cc19b0a80b00e4e685be89aa2e13de4bc0554ef7a03054a340c73b9f55",
+  "url": "https://img.tacodataset.org/thumb/47856299771_640.jpg",
+  "crop_xyxy": [
+   117,
+   160,
+   290,
+   390
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/809.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-809",
+  "physical_group": "taco-image-809",
+  "subtype": "unannotated background region",
+  "sha256": "61d2f0f032356120a1b805a03e12481eaa4f74e2b475a3e468b7ed9e9af717ab",
+  "url": "https://img.tacodataset.org/thumb/32911665127_640.jpg",
+  "crop_xyxy": [
+   17,
+   148,
+   190,
+   378
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1146.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1146",
+  "physical_group": "taco-image-1146",
+  "subtype": "unannotated background region",
+  "sha256": "ed840183c578fff0f48c69b73debcbf443e247b46d38a8aa32d091bda232d4ad",
+  "url": "https://img.tacodataset.org/thumb/47066796004_640.jpg",
+  "crop_xyxy": [
+   9,
+   171,
+   182,
+   402
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/39.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-39",
+  "physical_group": "taco-image-39",
+  "subtype": "unannotated background region",
+  "sha256": "f34ffcfdbf298e7fcb71daffdc78c15334127d96829e20485a9f64fd4fc41695",
+  "url": "https://img.tacodataset.org/thumb/47855510951_640.jpg",
+  "crop_xyxy": [
+   23,
+   4,
+   195,
+   234
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/331.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-331",
+  "physical_group": "taco-image-331",
+  "subtype": "unannotated background region",
+  "sha256": "f09cdcf81594d991a4cb1fb3607ffeba675deaf70602f1b40ae9f4797995bcef",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/Hs8TJQWwjyxK89YHkJlFxlSoGPzT57hWCSrEcQkh.jpeg",
+  "crop_xyxy": [
+   894,
+   3280,
+   1970,
+   5192
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1085.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1085",
+  "physical_group": "taco-image-1085",
+  "subtype": "unannotated background region",
+  "sha256": "06d2943e1e587f9802603d9a5d3e7427f50ffcb503172b4945617de00057d11e",
+  "url": "https://img.tacodataset.org/thumb/46939957695_640.jpg",
+  "crop_xyxy": [
+   198,
+   280,
+   370,
+   510
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1309.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1309",
+  "physical_group": "taco-image-1309",
+  "subtype": "unannotated background region",
+  "sha256": "bb3727ff1a195a44df115a1537a572395ec59787bb281814920b6a0187875c1d",
+  "url": "https://img.tacodataset.org/img/48323565261.jpg",
+  "crop_xyxy": [
+   869,
+   2040,
+   1750,
+   3215
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1038.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1038",
+  "physical_group": "taco-image-1038",
+  "subtype": "unannotated background region",
+  "sha256": "381bdab34dd67929d4bca74033b136d815a7e286676b2d3f7ea83b700820c59e",
+  "url": "https://img.tacodataset.org/thumb/47803971762_640.jpg",
+  "crop_xyxy": [
+   35,
+   104,
+   208,
+   334
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1049.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1049",
+  "physical_group": "taco-image-1049",
+  "subtype": "unannotated background region",
+  "sha256": "ca2266d64cc49aedb919b1649f657e485ce59b480c031dbc8fd5bbe08a6b1bda",
+  "url": "https://img.tacodataset.org/thumb/47803980842_640.jpg",
+  "crop_xyxy": [
+   307,
+   275,
+   480,
+   505
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/748.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-748",
+  "physical_group": "taco-image-748",
+  "subtype": "unannotated background region",
+  "sha256": "f50b154ed1316132f51d59122d5973d6b81e801a7c6b28796fbd9f7765ded00a",
+  "url": "https://img.tacodataset.org/thumb/47855715381_640.jpg",
+  "crop_xyxy": [
+   22,
+   389,
+   195,
+   619
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1415.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1415",
+  "physical_group": "taco-image-1415",
+  "subtype": "unannotated background region",
+  "sha256": "a19d547be6a48263a0613669849cbacbb8f996f631f5b33cf33d79482ead00c2",
+  "url": "https://img.tacodataset.org/img/48661623337.jpg",
+  "crop_xyxy": [
+   1026,
+   1350,
+   1907,
+   2525
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1040.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1040",
+  "physical_group": "taco-image-1040",
+  "subtype": "unannotated background region",
+  "sha256": "78a6368c764c54eac049cbf6ddc8649f2ef45e3eec435f0badf94519c0c78c2b",
+  "url": "https://img.tacodataset.org/thumb/47803973502_640.jpg",
+  "crop_xyxy": [
+   94,
+   374,
+   267,
+   605
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1224.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1224",
+  "physical_group": "taco-image-1224",
+  "subtype": "unannotated background region",
+  "sha256": "72495eec18848154412429929db5b1e60e3695f4d4d6b3bcca2d753513f2c953",
+  "url": "https://img.tacodataset.org/thumb/32912172357_640.jpg",
+  "crop_xyxy": [
+   272,
+   264,
+   444,
+   495
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1498.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1498",
+  "physical_group": "taco-image-1498",
+  "subtype": "unannotated background region",
+  "sha256": "b69aba9d5ed237d29a0bf02c34faaca648405eb6cdedc591b34cc06015f49c35",
+  "url": "https://img.tacodataset.org/thumb/48693804538_640.jpg",
+  "crop_xyxy": [
+   51,
+   363,
+   156,
+   593
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/743.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-743",
+  "physical_group": "taco-image-743",
+  "subtype": "unannotated background region",
+  "sha256": "9164cc4797cbafff8ab4f87e1bb77e3eb7a65774f1eacc4e8d540e1dfdff8b0b",
+  "url": "https://img.tacodataset.org/thumb/47855713161_640.jpg",
+  "crop_xyxy": [
+   300,
+   10,
+   472,
+   240
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1289.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1289",
+  "physical_group": "taco-image-1289",
+  "subtype": "unannotated background region",
+  "sha256": "fe6dcb4cd5f19a4aed4863eb1eb05d09aed8bdc5945e17c51dc68d6499c54534",
+  "url": "https://img.tacodataset.org/thumb/40889729373_640.jpg",
+  "crop_xyxy": [
+   162,
+   7,
+   392,
+   180
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1173.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1173",
+  "physical_group": "taco-image-1173",
+  "subtype": "unannotated background region",
+  "sha256": "b62a12b3d45ca52b2789c95a5070aeb927a097a326b807f9b4525a587d84d3fc",
+  "url": "https://img.tacodataset.org/thumb/40889652193_640.jpg",
+  "crop_xyxy": [
+   171,
+   48,
+   401,
+   202
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/780.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-780",
+  "physical_group": "taco-image-780",
+  "subtype": "unannotated background region",
+  "sha256": "2047945809bf465f5b9c03875df843499ff76522bbe44161dc371aaf2a3aa2c7",
+  "url": "https://img.tacodataset.org/thumb/46939486395_640.jpg",
+  "crop_xyxy": [
+   257,
+   397,
+   430,
+   627
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1150.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1150",
+  "physical_group": "taco-image-1150",
+  "subtype": "unannotated background region",
+  "sha256": "691465c659408354faf19258555f55b2b6057d99e56aacae9b64085ac98d5da8",
+  "url": "https://img.tacodataset.org/thumb/47066799004_640.jpg",
+  "crop_xyxy": [
+   248,
+   7,
+   421,
+   237
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/722.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-722",
+  "physical_group": "taco-image-722",
+  "subtype": "unannotated background region",
+  "sha256": "59872d5f873de8e2bf817da74b731a2053f13dd72fa134c0dd6b1ee54de6880b",
+  "url": "https://img.tacodataset.org/thumb/40889058283_640.jpg",
+  "crop_xyxy": [
+   188,
+   62,
+   360,
+   292
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1068.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1068",
+  "physical_group": "taco-image-1068",
+  "subtype": "unannotated background region",
+  "sha256": "25c413212b064411f5ce5da0993333f0b1ba3a4544391c030499310a0db65634",
+  "url": "https://img.tacodataset.org/thumb/47803997932_640.jpg",
+  "crop_xyxy": [
+   66,
+   403,
+   238,
+   633
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1301.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1301",
+  "physical_group": "taco-image-1301",
+  "subtype": "unannotated background region",
+  "sha256": "d6d02392be0b546ccd20917d3abb6c74767f98a270c9b038496d5aa72e3007c0",
+  "url": "https://img.tacodataset.org/thumb/46959585555_640.jpg",
+  "crop_xyxy": [
+   257,
+   204,
+   430,
+   434
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1418.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1418",
+  "physical_group": "taco-image-1418",
+  "subtype": "unannotated background region",
+  "sha256": "e5730045aa32a447c0ae19ef77790a17664717f20fd7761dcbb50b147e1798de",
+  "url": "https://img.tacodataset.org/thumb/48661120728_640.jpg",
+  "crop_xyxy": [
+   240,
+   7,
+   412,
+   238
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/125.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-125",
+  "physical_group": "taco-image-125",
+  "subtype": "unannotated background region",
+  "sha256": "8a67442db0b07d75efe06f66a3ddaad9d2adc013f26d35ebfcf7b2f6e082da64",
+  "url": "https://img.tacodataset.org/thumb/48694145881_640.jpg",
+  "crop_xyxy": [
+   1,
+   290,
+   106,
+   521
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/771.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-771",
+  "physical_group": "taco-image-771",
+  "subtype": "unannotated background region",
+  "sha256": "a884570fa28c2a54276db59ba2a7fc9c12f9bd2cc2ab49a9082cf52ded6339d5",
+  "url": "https://img.tacodataset.org/thumb/46939454525_640.jpg",
+  "crop_xyxy": [
+   14,
+   207,
+   245,
+   380
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/109.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-109",
+  "physical_group": "taco-image-109",
+  "subtype": "unannotated background region",
+  "sha256": "2eac3ed51d3c5439b8c4158a86184c5dce0b45fea8eb79c7dd91824a29d05c19",
+  "url": "https://img.tacodataset.org/thumb/48700806358_640.jpg",
+  "crop_xyxy": [
+   148,
+   185,
+   253,
+   415
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1063.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1063",
+  "physical_group": "taco-image-1063",
+  "subtype": "unannotated background region",
+  "sha256": "718c93becd35d572c5b4d58b3bb47de23d39b6506a4581931723011868e8e79f",
+  "url": "https://img.tacodataset.org/thumb/47856199371_640.jpg",
+  "crop_xyxy": [
+   61,
+   403,
+   234,
+   633
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/156.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-156",
+  "physical_group": "taco-image-156",
+  "subtype": "unannotated background region",
+  "sha256": "163d89109cf9cd786ba2d4fd37e39cc3222bdd8cbefc6f071aa982d99748c31e",
+  "url": "https://img.tacodataset.org/thumb/48693783818_640.jpg",
+  "crop_xyxy": [
+   91,
+   29,
+   322,
+   135
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1111.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1111",
+  "physical_group": "taco-image-1111",
+  "subtype": "unannotated background region",
+  "sha256": "51924e5b7dcadeac12445576d0d132aa2517d54d43726077dc66549d951b801d",
+  "url": "https://img.tacodataset.org/thumb/47804024642_640.jpg",
+  "crop_xyxy": [
+   263,
+   112,
+   493,
+   285
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/738.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-738",
+  "physical_group": "taco-image-738",
+  "subtype": "unannotated background region",
+  "sha256": "e26b65325436116c16c8eba43fd0829e25e74494c6828d7485e7fba7aab08144",
+  "url": "https://img.tacodataset.org/thumb/46939444585_640.jpg",
+  "crop_xyxy": [
+   349,
+   28,
+   579,
+   201
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/830.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-830",
+  "physical_group": "taco-image-830",
+  "subtype": "unannotated background region",
+  "sha256": "dbf05f983b0aba618a8d8868e2d2592e424ec93960f537776bcac8088c922087",
+  "url": "https://img.tacodataset.org/thumb/40889171123_640.jpg",
+  "crop_xyxy": [
+   298,
+   347,
+   471,
+   578
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/65.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-65",
+  "physical_group": "taco-image-65",
+  "subtype": "unannotated background region",
+  "sha256": "49172a38c406004030a3505b9c03f15de02abcbc77e175edbdf42ea80f59602a",
+  "url": "https://img.tacodataset.org/thumb/47855526201_640.jpg",
+  "crop_xyxy": [
+   42,
+   144,
+   215,
+   374
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1083.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1083",
+  "physical_group": "taco-image-1083",
+  "subtype": "unannotated background region",
+  "sha256": "99e1a7032a0813ec490ce0b4a5beb41205efa15f6db7a31d530ffbf82f0019a8",
+  "url": "https://img.tacodataset.org/thumb/47066765964_640.jpg",
+  "crop_xyxy": [
+   200,
+   32,
+   373,
+   263
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1116.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1116",
+  "physical_group": "taco-image-1116",
+  "subtype": "unannotated background region",
+  "sha256": "048ea4206e8a7ad597d82a1a4dbbf4f3e2f0a0c52595c9672c4026243a28a02c",
+  "url": "https://img.tacodataset.org/thumb/40889616963_640.jpg",
+  "crop_xyxy": [
+   330,
+   134,
+   560,
+   306
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1051.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1051",
+  "physical_group": "taco-image-1051",
+  "subtype": "unannotated background region",
+  "sha256": "3c10d9055f673cbefa5a51b4c46f83b38f106711c91a570b757986c3a639e580",
+  "url": "https://img.tacodataset.org/thumb/32912055617_640.jpg",
+  "crop_xyxy": [
+   14,
+   47,
+   187,
+   278
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1159.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1159",
+  "physical_group": "taco-image-1159",
+  "subtype": "unannotated background region",
+  "sha256": "3797e864654148c7f57ba972a2fbdb065d473888532db7150fccd8a618f42aec",
+  "url": "https://img.tacodataset.org/thumb/46939990835_640.jpg",
+  "crop_xyxy": [
+   23,
+   341,
+   195,
+   572
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1091.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1091",
+  "physical_group": "taco-image-1091",
+  "subtype": "unannotated background region",
+  "sha256": "5d2a2618923a536dca8e3a0e4ef3ca02af500d28df7c78e8cf81cd45f73c6ef7",
+  "url": "https://img.tacodataset.org/thumb/32912095787_640.jpg",
+  "crop_xyxy": [
+   14,
+   83,
+   245,
+   256
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/695.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-695",
+  "physical_group": "taco-image-695",
+  "subtype": "unannotated background region",
+  "sha256": "4dc8146193261bba4676e7fd0b15ea5c1ce3060ae48b74718ae1ce44c4f3521c",
+  "url": "https://img.tacodataset.org/thumb/47855679411_640.jpg",
+  "crop_xyxy": [
+   102,
+   298,
+   275,
+   529
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1059.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1059",
+  "physical_group": "taco-image-1059",
+  "subtype": "unannotated background region",
+  "sha256": "4c9a800c3925761934181d599edf625279abf5a623589df4dab443d94b1afbb0",
+  "url": "https://img.tacodataset.org/thumb/47803989582_640.jpg",
+  "crop_xyxy": [
+   18,
+   391,
+   191,
+   621
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/767.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-767",
+  "physical_group": "taco-image-767",
+  "subtype": "unannotated background region",
+  "sha256": "8c800de0ae2e4c7d9a0235568fe48cffde3d631e84a738529cce5ff2b1d8db17",
+  "url": "https://img.tacodataset.org/thumb/47803550992_640.jpg",
+  "crop_xyxy": [
+   44,
+   147,
+   274,
+   320
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/859.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-859",
+  "physical_group": "taco-image-859",
+  "subtype": "unannotated background region",
+  "sha256": "f7d09eb13e61bd0ab78c88c65f5c5a61baa7d11f3e96fc809516f411b9b68d20",
+  "url": "https://img.tacodataset.org/thumb/32911710847_640.jpg",
+  "crop_xyxy": [
+   15,
+   409,
+   188,
+   640
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/849.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-849",
+  "physical_group": "taco-image-849",
+  "subtype": "unannotated background region",
+  "sha256": "6c112d045f59a8c489b89eb1962b75934092abfa72cb0ba3f1cc308da5cdb66a",
+  "url": "https://img.tacodataset.org/thumb/33978469458_640.jpg",
+  "crop_xyxy": [
+   240,
+   397,
+   413,
+   627
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/833.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-833",
+  "physical_group": "taco-image-833",
+  "subtype": "unannotated background region",
+  "sha256": "42cf47fb44b8b1a0e1948ccd9f10ed09719d6a1dca133eb2399f876edfd3055c",
+  "url": "https://img.tacodataset.org/thumb/47855798821_640.jpg",
+  "crop_xyxy": [
+   174,
+   119,
+   347,
+   349
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1406.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1406",
+  "physical_group": "taco-image-1406",
+  "subtype": "unannotated background region",
+  "sha256": "3bbb2953587b089c479aaafa199f5744e80973644c870c04bda3449488b1f8e4",
+  "url": "https://img.tacodataset.org/thumb/48631087892_640.jpg",
+  "crop_xyxy": [
+   97,
+   392,
+   270,
+   622
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/242.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-242",
+  "physical_group": "taco-image-242",
+  "subtype": "unannotated background region",
+  "sha256": "e5a505676d78eaad4d84fa53c62310e23c459412bd1c5ef5176c6e3ab88003c0",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/20/ALnICVxL90ptC3WjmPPdBeYUCnhwhixbcLadLx4P.jpeg",
+  "crop_xyxy": [
+   2132,
+   1846,
+   3379,
+   3508
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1445.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1445",
+  "physical_group": "taco-image-1445",
+  "subtype": "unannotated background region",
+  "sha256": "a0d05532c3009d318b061a17fb8cf88d239eb68f209b9947821958f9273b8431",
+  "url": "https://img.tacodataset.org/thumb/48661462046_640.jpg",
+  "crop_xyxy": [
+   76,
+   73,
+   249,
+   303
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1200.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1200",
+  "physical_group": "taco-image-1200",
+  "subtype": "unannotated background region",
+  "sha256": "85657a7250b1732d6af02fa9b22228e63a69dd5e18e1330a1b8f602aafcc383d",
+  "url": "https://img.tacodataset.org/thumb/46940033065_640.jpg",
+  "crop_xyxy": [
+   293,
+   253,
+   466,
+   483
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/686.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-686",
+  "physical_group": "taco-image-686",
+  "subtype": "unannotated background region",
+  "sha256": "80d551124bdb8ba65f9986b615fa318a8cb6f09b79cc08224dbec6f33924c37c",
+  "url": "https://img.tacodataset.org/thumb/32911550337_640.jpg",
+  "crop_xyxy": [
+   303,
+   215,
+   475,
+   446
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1012.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1012",
+  "physical_group": "taco-image-1012",
+  "subtype": "unannotated background region",
+  "sha256": "80e515b83fff301ab162b8dccc5735247b1e035481b52424c259828e817fa27f",
+  "url": "https://img.tacodataset.org/thumb/40889565903_640.jpg",
+  "crop_xyxy": [
+   105,
+   261,
+   335,
+   434
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1222.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1222",
+  "physical_group": "taco-image-1222",
+  "subtype": "unannotated background region",
+  "sha256": "dc4d0b9203abd38f50c680278380237608419f792e951b711a53d4fad34a60b8",
+  "url": "https://img.tacodataset.org/thumb/33978994858_640.jpg",
+  "crop_xyxy": [
+   179,
+   5,
+   352,
+   235
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/969.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-969",
+  "physical_group": "taco-image-969",
+  "subtype": "unannotated background region",
+  "sha256": "561c946f8ddf93b14ee3503791fc2139abad23c74ef7468fa6a077fdc72a7ff5",
+  "url": "https://img.tacodataset.org/thumb/33978847108_640.jpg",
+  "crop_xyxy": [
+   13,
+   225,
+   186,
+   455
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/217.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-217",
+  "physical_group": "taco-image-217",
+  "subtype": "unannotated background region",
+  "sha256": "ffc296c64cd423d4a86ff00ade4951b5e82240d7fc4a76393c14ed631a3e6ba4",
+  "url": "https://img.tacodataset.org/thumb/48694035346_640.jpg",
+  "crop_xyxy": [
+   83,
+   179,
+   313,
+   284
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/101.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-101",
+  "physical_group": "taco-image-101",
+  "subtype": "unannotated background region",
+  "sha256": "5c663b4ad1aaf7a71708781730387c68ff0f5f7b81457a1c19b9e13e4f42ff82",
+  "url": "https://img.tacodataset.org/thumb/48701317622_640.jpg",
+  "crop_xyxy": [
+   180,
+   378,
+   286,
+   609
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1262.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1262",
+  "physical_group": "taco-image-1262",
+  "subtype": "unannotated background region",
+  "sha256": "f78236e239b12a1339fb1e8f7c4cf5805ee20bb8a512920c56baf0aff788d59a",
+  "url": "https://img.tacodataset.org/thumb/46940065505_640.jpg",
+  "crop_xyxy": [
+   79,
+   67,
+   309,
+   239
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/708.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-708",
+  "physical_group": "taco-image-708",
+  "subtype": "unannotated background region",
+  "sha256": "fff574d1a2ed8144ef7e359c25618db97264cf36a284cc6cf4ce0e4d70f2df17",
+  "url": "https://img.tacodataset.org/thumb/47066242794_640.jpg",
+  "crop_xyxy": [
+   162,
+   273,
+   393,
+   446
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1295.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1295",
+  "physical_group": "taco-image-1295",
+  "subtype": "unannotated background region",
+  "sha256": "53f3afe999e2b1a069fa89e7bf208a0a3773ac31eb998177e56940dc30f10744",
+  "url": "https://img.tacodataset.org/thumb/33979041948_640.jpg",
+  "crop_xyxy": [
+   61,
+   26,
+   234,
+   257
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/543.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-543",
+  "physical_group": "taco-image-543",
+  "subtype": "unannotated background region",
+  "sha256": "721ee81fa478e02e8a52389d5ecb1009979dc5bcdff0829893b048f8f16843d2",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/700/sa0NtBZitc6Yj5hjMnWG0apAi1hRCMLQhLZOeufl.jpeg",
+  "crop_xyxy": [
+   1820,
+   234,
+   2908,
+   1685
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/9.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-9",
+  "physical_group": "taco-image-9",
+  "subtype": "unannotated background region",
+  "sha256": "395e090e73970b946685a7f98f493759843269a72de2120ab3dfd5d807284458",
+  "url": "https://img.tacodataset.org/thumb/47855505601_640.jpg",
+  "crop_xyxy": [
+   43,
+   355,
+   215,
+   585
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1170.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1170",
+  "physical_group": "taco-image-1170",
+  "subtype": "unannotated background region",
+  "sha256": "b465652b218372099a504536e37c24a39b8c1980d0c5609d1ee4f2b291ab67f3",
+  "url": "https://img.tacodataset.org/thumb/47856270291_640.jpg",
+  "crop_xyxy": [
+   14,
+   57,
+   187,
+   288
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1241.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1241",
+  "physical_group": "taco-image-1241",
+  "subtype": "unannotated background region",
+  "sha256": "51d8ea4b151dea7b930c639a0c6866c458923861f216b0a473ef63cf262413e4",
+  "url": "https://img.tacodataset.org/thumb/47856326681_640.jpg",
+  "crop_xyxy": [
+   87,
+   78,
+   317,
+   251
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/800.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-800",
+  "physical_group": "taco-image-800",
+  "subtype": "unannotated background region",
+  "sha256": "bed4d8a9817725165fdb3fbdc6c6bd21a93e5d66840b06b25ff3ed6341402f55",
+  "url": "https://img.tacodataset.org/thumb/47803604122_640.jpg",
+  "crop_xyxy": [
+   298,
+   160,
+   471,
+   391
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/735.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-735",
+  "physical_group": "taco-image-735",
+  "subtype": "unannotated background region",
+  "sha256": "65ffa75164723f5eb9179e71c448f1286c4fcfa58384ac50d95d3ef0edf29c3c",
+  "url": "https://img.tacodataset.org/thumb/33978375058_640.jpg",
+  "crop_xyxy": [
+   167,
+   410,
+   340,
+   640
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/50.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-50",
+  "physical_group": "taco-image-50",
+  "subtype": "unannotated background region",
+  "sha256": "2a1f6ac3d19506d628114a5c4261418a675f796fae9270b0623fec888b05bb41",
+  "url": "https://img.tacodataset.org/thumb/40888893613_640.jpg",
+  "crop_xyxy": [
+   208,
+   35,
+   381,
+   265
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/790.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-790",
+  "physical_group": "taco-image-790",
+  "subtype": "unannotated background region",
+  "sha256": "6318107e7d26add0bb476b19371df10a05824e207c4c848dff8540266cda9148",
+  "url": "https://img.tacodataset.org/thumb/46939491865_640.jpg",
+  "crop_xyxy": [
+   16,
+   333,
+   189,
+   563
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/898.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-898",
+  "physical_group": "taco-image-898",
+  "subtype": "unannotated background region",
+  "sha256": "b2e3fe8588f74e4d2469471facd617b513abab9d3239ef11987cce2f59a8d569",
+  "url": "https://img.tacodataset.org/thumb/47066634034_640.jpg",
+  "crop_xyxy": [
+   128,
+   33,
+   301,
+   264
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/122.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-122",
+  "physical_group": "taco-image-122",
+  "subtype": "unannotated background region",
+  "sha256": "c7eac29fc7684367e8c43f5be46da6e31410813473b4a1448ac0ed09a3a55b1d",
+  "url": "https://img.tacodataset.org/thumb/48694320812_640.jpg",
+  "crop_xyxy": [
+   58,
+   61,
+   289,
+   167
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/913.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-913",
+  "physical_group": "taco-image-913",
+  "subtype": "unannotated background region",
+  "sha256": "34abe2d6882c6e4d0523e96655fa31596b288e886184834c7246e19e996fb610",
+  "url": "https://img.tacodataset.org/thumb/32911974187_640.jpg",
+  "crop_xyxy": [
+   228,
+   408,
+   401,
+   638
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1240.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1240",
+  "physical_group": "taco-image-1240",
+  "subtype": "unannotated background region",
+  "sha256": "0c68c588e9e8cbe514775bf6cfe0194c1b8e6144b8cc5470b2329af6d9b8b174",
+  "url": "https://img.tacodataset.org/thumb/32912184997_640.jpg",
+  "crop_xyxy": [
+   301,
+   364,
+   474,
+   594
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1432.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1432",
+  "physical_group": "taco-image-1432",
+  "subtype": "unannotated background region",
+  "sha256": "bc2abe10db0b6febbfa5fb11e27ecdd8764974e0bce94e25a54d54fc92b36085",
+  "url": "https://img.tacodataset.org/thumb/48661112023_640.jpg",
+  "crop_xyxy": [
+   43,
+   47,
+   216,
+   278
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1342.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1342",
+  "physical_group": "taco-image-1342",
+  "subtype": "unannotated background region",
+  "sha256": "2376b1dd227395df9ef0aa176a0fceaa2875d6bc3f772d6f6490a1fef4709dd1",
+  "url": "https://img.tacodataset.org/thumb/48580508057_640.jpg",
+  "crop_xyxy": [
+   345,
+   277,
+   575,
+   450
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/688.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-688",
+  "physical_group": "taco-image-688",
+  "subtype": "unannotated background region",
+  "sha256": "3fa5878efcfc47f184eba1f321b04c1ebedcc57554927cc9eed80da086c38457",
+  "url": "https://img.tacodataset.org/thumb/40889037473_640.jpg",
+  "crop_xyxy": [
+   330,
+   285,
+   561,
+   458
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1313.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1313",
+  "physical_group": "taco-image-1313",
+  "subtype": "unannotated background region",
+  "sha256": "5f99f9977c988bc04adaa787fec66c161c769838188731d2e020f5c1a9555345",
+  "url": "https://img.tacodataset.org/thumb/48323564206_640.jpg",
+  "crop_xyxy": [
+   270,
+   361,
+   442,
+   591
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/154.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-154",
+  "physical_group": "taco-image-154",
+  "subtype": "unannotated background region",
+  "sha256": "64e2531bea139b94d7a4a40d78b8996d636e10af789c357e30a2a525a770fdc5",
+  "url": "https://img.tacodataset.org/thumb/48694298392_640.jpg",
+  "crop_xyxy": [
+   83,
+   172,
+   314,
+   277
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/147.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-147",
+  "physical_group": "taco-image-147",
+  "subtype": "unannotated background region",
+  "sha256": "6117b0b4811f62ffdf12d89cd893fce4e908c3b1ab325e0ef7a483611e671e02",
+  "url": "https://img.tacodataset.org/thumb/48694126861_640.jpg",
+  "crop_xyxy": [
+   177,
+   180,
+   282,
+   410
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/91.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-91",
+  "physical_group": "taco-image-91",
+  "subtype": "unannotated background region",
+  "sha256": "3cbcf4c842441cdd9e3a5d44a8ecc25007dfed16ddf9f047f17bfdeb32ee999e",
+  "url": "https://img.tacodataset.org/thumb/33978233378_640.jpg",
+  "crop_xyxy": [
+   292,
+   346,
+   464,
+   576
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/882.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-882",
+  "physical_group": "taco-image-882",
+  "subtype": "unannotated background region",
+  "sha256": "e32c35c6646c07c37a794dd09ae9c9ac424ab1e040ba44e745dbc44abef333f1",
+  "url": "https://img.tacodataset.org/thumb/47803876532_640.jpg",
+  "crop_xyxy": [
+   401,
+   56,
+   632,
+   229
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/195.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-195",
+  "physical_group": "taco-image-195",
+  "subtype": "unannotated background region",
+  "sha256": "87ebd6360eeafad2512c096ec9fa8382e57802248d97fd073612e3e815fda574",
+  "url": "https://img.tacodataset.org/thumb/48693735823_640.jpg",
+  "crop_xyxy": [
+   111,
+   17,
+   216,
+   248
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1437.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1437",
+  "physical_group": "taco-image-1437",
+  "subtype": "unannotated background region",
+  "sha256": "15f2d9ad36c1cd31b588d623b2d26ba825858fc7dc20a787d1e48159a4c9c751",
+  "url": "https://img.tacodataset.org/thumb/48661464666_640.jpg",
+  "crop_xyxy": [
+   67,
+   319,
+   239,
+   550
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/609.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-609",
+  "physical_group": "taco-image-609",
+  "subtype": "unannotated background region",
+  "sha256": "0bcc7e6ac9c661eac99b6b4af783b140851e6620b74cec62f9cb1c3de77781bc",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/FnzdI2YpPTzKFcxOampwxxUnNC3Rxy2kNJ3n40hn.jpeg",
+  "crop_xyxy": [
+   1219,
+   798,
+   2308,
+   2250
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1093.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1093",
+  "physical_group": "taco-image-1093",
+  "subtype": "unannotated background region",
+  "sha256": "918045cbae49105e01aa0c55992faf5d70316772900d9f1233f58c7f1c6acd31",
+  "url": "https://img.tacodataset.org/thumb/33978921268_640.jpg",
+  "crop_xyxy": [
+   139,
+   157,
+   369,
+   304
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/831.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-831",
+  "physical_group": "taco-image-831",
+  "subtype": "unannotated background region",
+  "sha256": "b0914266da7aa150b43bad28ad4cfb5b0bad0be69fd6c9f4561910142da419bd",
+  "url": "https://img.tacodataset.org/thumb/33978458878_640.jpg",
+  "crop_xyxy": [
+   194,
+   10,
+   367,
+   241
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/155.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-155",
+  "physical_group": "taco-image-155",
+  "subtype": "unannotated background region",
+  "sha256": "40a9a22eb9b8e85cb5f31e77ea62ac156d5440f062085ea3397b95053ee729f9",
+  "url": "https://img.tacodataset.org/thumb/48694123876_640.jpg",
+  "crop_xyxy": [
+   108,
+   113,
+   213,
+   343
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1042.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1042",
+  "physical_group": "taco-image-1042",
+  "subtype": "unannotated background region",
+  "sha256": "4bbfdd46fc793dc21fbf13a057847ae00b6bd90f92e8c4ec0d22bb90f3019613",
+  "url": "https://img.tacodataset.org/thumb/32912048767_640.jpg",
+  "crop_xyxy": [
+   150,
+   408,
+   323,
+   639
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/938.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-938",
+  "physical_group": "taco-image-938",
+  "subtype": "unannotated background region",
+  "sha256": "43e5f1e40ba3dc912b934f30ab86a8eef426a517201ff957e8eb255acfb5f5e7",
+  "url": "https://img.tacodataset.org/thumb/46939838965_640.jpg",
+  "crop_xyxy": [
+   137,
+   282,
+   367,
+   455
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1230.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1230",
+  "physical_group": "taco-image-1230",
+  "subtype": "unannotated background region",
+  "sha256": "070b069a2490ae2dc5752e5d283960d93228887f5788cc3d182449588f19b1d4",
+  "url": "https://img.tacodataset.org/thumb/47804075752_640.jpg",
+  "crop_xyxy": [
+   227,
+   289,
+   457,
+   461
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/857.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-857",
+  "physical_group": "taco-image-857",
+  "subtype": "unannotated background region",
+  "sha256": "cd90a1dbad1f0b1fbb5e9f7e73eda2d558331ae9733bd13b5a7a491175b9989d",
+  "url": "https://img.tacodataset.org/thumb/47855812501_640.jpg",
+  "crop_xyxy": [
+   89,
+   141,
+   319,
+   314
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1444.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1444",
+  "physical_group": "taco-image-1444",
+  "subtype": "unannotated background region",
+  "sha256": "09b4a1e6ed8409c9a8a90f3ceccee99d34daade71fb8fa4c34fc4dbb93bdcaff",
+  "url": "https://img.tacodataset.org/thumb/48661610782_640.jpg",
+  "crop_xyxy": [
+   211,
+   365,
+   384,
+   595
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/740.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-740",
+  "physical_group": "taco-image-740",
+  "subtype": "unannotated background region",
+  "sha256": "2baadc05882f815e938f6b029ad55a77dcd95478e1e7cd9091f311c5107411d0",
+  "url": "https://img.tacodataset.org/thumb/46939445485_640.jpg",
+  "crop_xyxy": [
+   30,
+   33,
+   260,
+   205
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1097.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1097",
+  "physical_group": "taco-image-1097",
+  "subtype": "unannotated background region",
+  "sha256": "6f46a9da73cf6141a8a0c6ca9ed12a663a33de1658a07c414ece04e5eeb0983e",
+  "url": "https://img.tacodataset.org/thumb/32912098647_640.jpg",
+  "crop_xyxy": [
+   215,
+   9,
+   446,
+   230
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/190.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-190",
+  "physical_group": "taco-image-190",
+  "subtype": "unannotated background region",
+  "sha256": "2cc9a2453970f602b7e5657ad6d510004d007003a2af1a6ee2430f690a508b94",
+  "url": "https://img.tacodataset.org/img/48694107166.jpg",
+  "crop_xyxy": [
+   87,
+   1924,
+   744,
+   3364
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1265.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1265",
+  "physical_group": "taco-image-1265",
+  "subtype": "unannotated background region",
+  "sha256": "7f0cedae3a25944b1939cc8e83bfd4ab07e426c7e0cbcb67e83f5bf5018b3d3f",
+  "url": "https://img.tacodataset.org/thumb/47856346941_640.jpg",
+  "crop_xyxy": [
+   288,
+   244,
+   518,
+   417
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/793.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-793",
+  "physical_group": "taco-image-793",
+  "subtype": "unannotated background region",
+  "sha256": "f2aa5e1bc94e376209aba313ad10217d5d947ae30af0f23413aab8cc3393f780",
+  "url": "https://img.tacodataset.org/thumb/47855759571_640.jpg",
+  "crop_xyxy": [
+   30,
+   12,
+   203,
+   242
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/711.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-711",
+  "physical_group": "taco-image-711",
+  "subtype": "unannotated background region",
+  "sha256": "17e5d3c5392efa616082c78469d91daa4a74103f910749cf2166871c2b12ac5c",
+  "url": "https://img.tacodataset.org/thumb/47855689771_640.jpg",
+  "crop_xyxy": [
+   131,
+   93,
+   303,
+   323
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1332.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1332",
+  "physical_group": "taco-image-1332",
+  "subtype": "unannotated background region",
+  "sha256": "5c23e9018390a48c3ad4f04c76c495ee8387e23f1dc2b95965d041f0cdd36c13",
+  "url": "https://img.tacodataset.org/img/48580513477.jpg",
+  "crop_xyxy": [
+   99,
+   601,
+   1274,
+   1482
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/991.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-991",
+  "physical_group": "taco-image-991",
+  "subtype": "unannotated background region",
+  "sha256": "f7176717a0cbe6c5c3c30ee617156c4557253df390b4195d96411ac3e7529205",
+  "url": "https://img.tacodataset.org/thumb/33978858968_640.jpg",
+  "crop_xyxy": [
+   388,
+   115,
+   619,
+   288
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1192.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1192",
+  "physical_group": "taco-image-1192",
+  "subtype": "unannotated background region",
+  "sha256": "a56924bb3fc961c9d936454c6287ebe716b2645fcbcdd1c12585382a1dec7490",
+  "url": "https://img.tacodataset.org/thumb/40889663323_640.jpg",
+  "crop_xyxy": [
+   207,
+   238,
+   438,
+   411
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/128.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-128",
+  "physical_group": "taco-image-128",
+  "subtype": "unannotated background region",
+  "sha256": "a190ec2702ecb29e6ba3445d45aabdefc89d73cf216084dcf8503e6850d29aca",
+  "url": "https://img.tacodataset.org/thumb/48694318172_640.jpg",
+  "crop_xyxy": [
+   5,
+   63,
+   110,
+   294
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1186.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1186",
+  "physical_group": "taco-image-1186",
+  "subtype": "unannotated background region",
+  "sha256": "0bdab23246b40da46f69fba52cd3fadc730a80a55b4737cd55de544fc9b21d54",
+  "url": "https://img.tacodataset.org/thumb/46940022135_640.jpg",
+  "crop_xyxy": [
+   207,
+   40,
+   380,
+   271
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1102.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1102",
+  "physical_group": "taco-image-1102",
+  "subtype": "unannotated background region",
+  "sha256": "4ee39f3a4cfeb2c4965a4c1dc26ab01d8b76ff97874c5e2966117932cbfa6525",
+  "url": "https://img.tacodataset.org/thumb/32912101117_640.jpg",
+  "crop_xyxy": [
+   299,
+   41,
+   530,
+   213
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/200.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-200",
+  "physical_group": "taco-image-200",
+  "subtype": "unannotated background region",
+  "sha256": "e4e294720b8e16229563af34395b03c6089a9e0ae81cc4f315a642fb1c42189a",
+  "url": "https://img.tacodataset.org/thumb/48694212917_640.jpg",
+  "crop_xyxy": [
+   9,
+   83,
+   114,
+   314
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1425.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1425",
+  "physical_group": "taco-image-1425",
+  "subtype": "unannotated background region",
+  "sha256": "d56f24bacb6c03a0f927ca290ed3a61721246dc622f804fdb2a6a72adaec8b05",
+  "url": "https://img.tacodataset.org/thumb/48661621677_640.jpg",
+  "crop_xyxy": [
+   57,
+   4,
+   230,
+   234
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1494.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1494",
+  "physical_group": "taco-image-1494",
+  "subtype": "unannotated background region",
+  "sha256": "273e8ca191814133acdcbe3f8638c43d6f583bb92237f6c55bd257fa928f52e8",
+  "url": "https://img.tacodataset.org/thumb/48701149411_640.jpg",
+  "crop_xyxy": [
+   72,
+   56,
+   303,
+   161
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/881.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-881",
+  "physical_group": "taco-image-881",
+  "subtype": "unannotated background region",
+  "sha256": "b0586416812f202b6eba8fa95b0f17bca46e2170ed36c2a4ced621d3e727767f",
+  "url": "https://img.tacodataset.org/thumb/47803876032_640.jpg",
+  "crop_xyxy": [
+   183,
+   277,
+   414,
+   450
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/186.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-186",
+  "physical_group": "taco-image-186",
+  "subtype": "unannotated background region",
+  "sha256": "edcdaf29499314ec0f6f90546c17344c46769a658429dbf439c79d3f9854d235",
+  "url": "https://img.tacodataset.org/img/48694281772.jpg",
+  "crop_xyxy": [
+   92,
+   2469,
+   749,
+   3909
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/171.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-171",
+  "physical_group": "taco-image-171",
+  "subtype": "unannotated background region",
+  "sha256": "46d3263fadf25b49c041a04d8b45ba4133a4f4ed6e9fef1c1b80ca46ea7e995d",
+  "url": "https://img.tacodataset.org/thumb/48693778298_640.jpg",
+  "crop_xyxy": [
+   320,
+   105,
+   551,
+   210
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/53.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-53",
+  "physical_group": "taco-image-53",
+  "subtype": "unannotated background region",
+  "sha256": "85479d30fbff0471ddf9752f3faeaec3a0f8b1b1bb1c5a4f47e8415a06f41e18",
+  "url": "https://img.tacodataset.org/thumb/46939264125_640.jpg",
+  "crop_xyxy": [
+   264,
+   15,
+   436,
+   245
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1053.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1053",
+  "physical_group": "taco-image-1053",
+  "subtype": "unannotated background region",
+  "sha256": "28003e0a28ee61e0d02bd8541499d4844847b52d9fc0acacf4861c0eb17c8c78",
+  "url": "https://img.tacodataset.org/thumb/33978892848_640.jpg",
+  "crop_xyxy": [
+   29,
+   267,
+   202,
+   497
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/781.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-781",
+  "physical_group": "taco-image-781",
+  "subtype": "unannotated background region",
+  "sha256": "c0ea548f6aed1412ecf02ddbfd15c54eab55a92a481199bf6f9212327b87643c",
+  "url": "https://img.tacodataset.org/thumb/46939487015_640.jpg",
+  "crop_xyxy": [
+   275,
+   197,
+   448,
+   427
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1310.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1310",
+  "physical_group": "taco-image-1310",
+  "subtype": "unannotated background region",
+  "sha256": "10a4e5cc5abe476deb7b7105a450c1be354189e3053f6a56269fd73b5fbdd6cb",
+  "url": "https://img.tacodataset.org/thumb/48323686252_640.jpg",
+  "crop_xyxy": [
+   55,
+   103,
+   227,
+   333
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/914.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-914",
+  "physical_group": "taco-image-914",
+  "subtype": "unannotated background region",
+  "sha256": "2af420e769fc264409fbf8412b11250e9bf63802fb5ee225ae7d23eeb85c0f4b",
+  "url": "https://img.tacodataset.org/thumb/47066641944_640.jpg",
+  "crop_xyxy": [
+   18,
+   329,
+   191,
+   559
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/115.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-115",
+  "physical_group": "taco-image-115",
+  "subtype": "unannotated background region",
+  "sha256": "5f90f8a8313ca0998ff64e668f5f7090ee44973e7aae49c07d8554b4f3fc8166",
+  "url": "https://img.tacodataset.org/img/48694149021.jpg",
+  "crop_xyxy": [
+   290,
+   131,
+   1730,
+   788
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1144.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1144",
+  "physical_group": "taco-image-1144",
+  "subtype": "unannotated background region",
+  "sha256": "f5a867a0c30f16d55f283a1edc57c09558f258916623f2e41fa74f6a68d232a8",
+  "url": "https://img.tacodataset.org/thumb/47066795234_640.jpg",
+  "crop_xyxy": [
+   355,
+   150,
+   586,
+   322
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/701.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-701",
+  "physical_group": "taco-image-701",
+  "subtype": "unannotated background region",
+  "sha256": "16d23c16b2ebf5d66a9c5b00ad870682ccc0292dabc5ac78438533c1bce40233",
+  "url": "https://img.tacodataset.org/thumb/33978361098_640.jpg",
+  "crop_xyxy": [
+   45,
+   169,
+   276,
+   342
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1443.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1443",
+  "physical_group": "taco-image-1443",
+  "subtype": "unannotated background region",
+  "sha256": "639935b5e166105d06bbcadd6cc834061f14e145298cd253ae22ae2a62f69282",
+  "url": "https://img.tacodataset.org/thumb/48661109043_640.jpg",
+  "crop_xyxy": [
+   46,
+   377,
+   219,
+   608
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1377.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1377",
+  "physical_group": "taco-image-1377",
+  "subtype": "unannotated background region",
+  "sha256": "65bb10c2828e2948096cdcb2e062698b3c5a9e4fba032ceb572d8d5add3d000e",
+  "url": "https://img.tacodataset.org/img/48421596162.jpg",
+  "crop_xyxy": [
+   150,
+   1872,
+   967,
+   3324
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1451.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1451",
+  "physical_group": "taco-image-1451",
+  "subtype": "unannotated background region",
+  "sha256": "17f3a5bcf27116ee332ed89cd0d96bb06347a4b48907e8b2b729a78bfbf010d9",
+  "url": "https://img.tacodataset.org/thumb/48660791883_640.jpg",
+  "crop_xyxy": [
+   148,
+   287,
+   379,
+   460
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/120.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-120",
+  "physical_group": "taco-image-120",
+  "subtype": "unannotated background region",
+  "sha256": "6a3a0062acbfd816e12e27d13e80b04d9d05f909bca0b71e00bafb80333e1f3e",
+  "url": "https://img.tacodataset.org/img/48694147321.jpg",
+  "crop_xyxy": [
+   601,
+   483,
+   1258,
+   1923
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/117.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-117",
+  "physical_group": "taco-image-117",
+  "subtype": "unannotated background region",
+  "sha256": "e6d396ac788e8cb55689cec863623ac8b180bcb88dc98ac3a66de35388cc22eb",
+  "url": "https://img.tacodataset.org/thumb/48693808013_640.jpg",
+  "crop_xyxy": [
+   98,
+   31,
+   329,
+   136
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1447.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1447",
+  "physical_group": "taco-image-1447",
+  "subtype": "unannotated background region",
+  "sha256": "7c2af56f53cbf086c69ce5a4da077eb0a6a5fd146da0e988d6e72d8539b6a0b7",
+  "url": "https://img.tacodataset.org/thumb/48661107683_640.jpg",
+  "crop_xyxy": [
+   291,
+   178,
+   463,
+   409
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1286.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1286",
+  "physical_group": "taco-image-1286",
+  "subtype": "unannotated background region",
+  "sha256": "6afea5a2eacf8f20b4c219c18197d74dbbd656863063e289ae0b707c27bb7010",
+  "url": "https://img.tacodataset.org/thumb/47066879704_640.jpg",
+  "crop_xyxy": [
+   137,
+   0,
+   367,
+   173
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1343.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1343",
+  "physical_group": "taco-image-1343",
+  "subtype": "unannotated background region",
+  "sha256": "d5b8356f93a3ccf3efb310c4a7bb4f9e740cb39dc705dfcd28ea33e0030e4a82",
+  "url": "https://img.tacodataset.org/thumb/48580362116_640.jpg",
+  "crop_xyxy": [
+   25,
+   78,
+   255,
+   250
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1216.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1216",
+  "physical_group": "taco-image-1216",
+  "subtype": "unannotated background region",
+  "sha256": "e9380c3597a514cb7121283e054befdc4491f5b36fe0386b642717a5d86c9ca3",
+  "url": "https://img.tacodataset.org/thumb/32912165427_640.jpg",
+  "crop_xyxy": [
+   218,
+   15,
+   448,
+   188
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/818.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-818",
+  "physical_group": "taco-image-818",
+  "subtype": "unannotated background region",
+  "sha256": "2dc8a2803dd9fbd50b6b4ff7b32a9d3e5d25fc7d1f9e9513864d1bb248a3bcd7",
+  "url": "https://img.tacodataset.org/thumb/46939504865_640.jpg",
+  "crop_xyxy": [
+   164,
+   334,
+   337,
+   564
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/736.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-736",
+  "physical_group": "taco-image-736",
+  "subtype": "unannotated background region",
+  "sha256": "f522e987b4074f3b9a816528106f6127cdf1b8914afd69311ca4654e43ef4eac",
+  "url": "https://img.tacodataset.org/thumb/47855710851_640.jpg",
+  "crop_xyxy": [
+   282,
+   40,
+   454,
+   270
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1306.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1306",
+  "physical_group": "taco-image-1306",
+  "subtype": "unannotated background region",
+  "sha256": "8a2b4f68bc63334e0a7392d9c449b9ecbe9f552714e822aadc2d4cdd370afc22",
+  "url": "https://img.tacodataset.org/thumb/33134854578_640.jpg",
+  "crop_xyxy": [
+   398,
+   17,
+   629,
+   190
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1426.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1426",
+  "physical_group": "taco-image-1426",
+  "subtype": "unannotated background region",
+  "sha256": "9c71fab87bb90572fc581276c951c6b3f407642759287b5fed7f12bcbdcb9022",
+  "url": "https://img.tacodataset.org/thumb/48661620607_640.jpg",
+  "crop_xyxy": [
+   30,
+   320,
+   203,
+   550
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/986.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-986",
+  "physical_group": "taco-image-986",
+  "subtype": "unannotated background region",
+  "sha256": "60c8dc9ac819b6620fafa0b359c22334c04ee1dae79ff71c4d43598eb93f6864",
+  "url": "https://img.tacodataset.org/thumb/33978858548_640.jpg",
+  "crop_xyxy": [
+   49,
+   270,
+   280,
+   442
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1180.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1180",
+  "physical_group": "taco-image-1180",
+  "subtype": "unannotated background region",
+  "sha256": "2fefb16f09710af467ecc482b5773f8b71fd10cfce57f0ab6f149cc3ed174f5e",
+  "url": "https://img.tacodataset.org/thumb/47066829914_640.jpg",
+  "crop_xyxy": [
+   392,
+   31,
+   622,
+   184
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/8.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-8",
+  "physical_group": "taco-image-8",
+  "subtype": "unannotated background region",
+  "sha256": "9371db6dc6e690d774b590a3d06a71aa18ca2d0d33c0b731597d486b1d1725cb",
+  "url": "https://img.tacodataset.org/thumb/47803335992_640.jpg",
+  "crop_xyxy": [
+   70,
+   394,
+   242,
+   625
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/141.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-141",
+  "physical_group": "taco-image-141",
+  "subtype": "unannotated background region",
+  "sha256": "c4a3947996dccc5d79860e3ecccc1b734ea3f224e2e2220e5b59078f9672d6a4",
+  "url": "https://img.tacodataset.org/thumb/48694128116_640.jpg",
+  "crop_xyxy": [
+   321,
+   33,
+   552,
+   138
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1007.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1007",
+  "physical_group": "taco-image-1007",
+  "subtype": "unannotated background region",
+  "sha256": "bc92436395327e3b87c9cff208b46d6f3070ca5714072dff2001c66ccf0b4602",
+  "url": "https://img.tacodataset.org/thumb/47066706694_640.jpg",
+  "crop_xyxy": [
+   263,
+   328,
+   436,
+   558
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1205.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1205",
+  "physical_group": "taco-image-1205",
+  "subtype": "unannotated background region",
+  "sha256": "b4e5ab3690f76b3cdb93dd5f7c7bcf4825fc8a56e1c8cb026d3f6294333730a9",
+  "url": "https://img.tacodataset.org/thumb/40889670973_640.jpg",
+  "crop_xyxy": [
+   201,
+   312,
+   373,
+   542
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/716.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-716",
+  "physical_group": "taco-image-716",
+  "subtype": "unannotated background region",
+  "sha256": "e2c8a62712e883871d7b2a65cfd3df2215b39bcd7fd46ed058d8baa67e018d32",
+  "url": "https://img.tacodataset.org/thumb/47803521842_640.jpg",
+  "crop_xyxy": [
+   50,
+   304,
+   223,
+   534
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1417.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1417",
+  "physical_group": "taco-image-1417",
+  "subtype": "unannotated background region",
+  "sha256": "291517530b7415cab2601f440bb75225cff4fce2aa49480a3e6dbeab6badee7a",
+  "url": "https://img.tacodataset.org/thumb/48661475296_640.jpg",
+  "crop_xyxy": [
+   134,
+   405,
+   307,
+   636
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1013.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1013",
+  "physical_group": "taco-image-1013",
+  "subtype": "unannotated background region",
+  "sha256": "c00bf3f9eac92fa890dda3f102a9a5d5d19101946c1bffbf60c6be5f21ba47eb",
+  "url": "https://img.tacodataset.org/thumb/46939894765_640.jpg",
+  "crop_xyxy": [
+   285,
+   197,
+   458,
+   428
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1211.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1211",
+  "physical_group": "taco-image-1211",
+  "subtype": "unannotated background region",
+  "sha256": "165e14a8b10a2faafebca7c9733175e4a1c14c6e8f73a2602d30a2b6e1c6b498",
+  "url": "https://img.tacodataset.org/thumb/47066843964_640.jpg",
+  "crop_xyxy": [
+   267,
+   357,
+   440,
+   588
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1361.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1361",
+  "physical_group": "taco-image-1361",
+  "subtype": "unannotated background region",
+  "sha256": "5966ba3b5413eb86517b28482f816d0d30ae8b4851652f50896e6493a5b5c04c",
+  "url": "https://img.tacodataset.org/thumb/48575477266_640.jpg",
+  "crop_xyxy": [
+   35,
+   141,
+   208,
+   371
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1030.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1030",
+  "physical_group": "taco-image-1030",
+  "subtype": "unannotated background region",
+  "sha256": "e94d74f6045fed5d71eb29093e5231f6d18e1b0f6bc4ad11e07aa7237ec771ea",
+  "url": "https://img.tacodataset.org/thumb/33978875618_640.jpg",
+  "crop_xyxy": [
+   294,
+   174,
+   467,
+   405
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/965.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-965",
+  "physical_group": "taco-image-965",
+  "subtype": "unannotated background region",
+  "sha256": "7aabe4a238f8e483f8167905d8b4d1c62316d81170efcd2758f4bc9e1b9d8b09",
+  "url": "https://img.tacodataset.org/thumb/33978843678_640.jpg",
+  "crop_xyxy": [
+   102,
+   251,
+   332,
+   424
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/931.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-931",
+  "physical_group": "taco-image-931",
+  "subtype": "unannotated background region",
+  "sha256": "93a6ff05e4aba541d4e900a6dc032e5a7d0d52027b9f304004a62a4cdc0311df",
+  "url": "https://img.tacodataset.org/thumb/47803907242_640.jpg",
+  "crop_xyxy": [
+   248,
+   160,
+   420,
+   390
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/906.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-906",
+  "physical_group": "taco-image-906",
+  "subtype": "unannotated background region",
+  "sha256": "249a0c896bb8982615e479ec4faae0cd2f74e7f6ef4508acb0d24e29d71b6fd9",
+  "url": "https://img.tacodataset.org/thumb/47803897382_640.jpg",
+  "crop_xyxy": [
+   0,
+   305,
+   231,
+   478
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/54.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-54",
+  "physical_group": "taco-image-54",
+  "subtype": "unannotated background region",
+  "sha256": "2b83346bb2cb2a45b1c87336b4e1fcffcee08146b5cecbff83fe783f7ebc88f5",
+  "url": "https://img.tacodataset.org/thumb/47066077624_640.jpg",
+  "crop_xyxy": [
+   295,
+   156,
+   467,
+   386
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1069.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1069",
+  "physical_group": "taco-image-1069",
+  "subtype": "unannotated background region",
+  "sha256": "ac1aac80caf760363b282a9fe19c281cdc82255dfbe321cf542305ec1d6c0621",
+  "url": "https://img.tacodataset.org/thumb/47856204461_640.jpg",
+  "crop_xyxy": [
+   292,
+   294,
+   465,
+   525
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/949.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-949",
+  "physical_group": "taco-image-949",
+  "subtype": "unannotated background region",
+  "sha256": "21d415c25291014cc700b7dfbcd6547eb8f10ac7caf30eb697ead03022ae5680",
+  "url": "https://img.tacodataset.org/thumb/47803916682_640.jpg",
+  "crop_xyxy": [
+   138,
+   113,
+   368,
+   285
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/119.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-119",
+  "physical_group": "taco-image-119",
+  "subtype": "unannotated background region",
+  "sha256": "af3767140ccdcf08cd3633f8ee0e532e37fb2253a7f4882bab2c215fd18f65c7",
+  "url": "https://img.tacodataset.org/thumb/48693807503_640.jpg",
+  "crop_xyxy": [
+   379,
+   34,
+   610,
+   139
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/883.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-883",
+  "physical_group": "taco-image-883",
+  "subtype": "unannotated background region",
+  "sha256": "8be69f38ba68eb139dcfaaf3b15c9923af6366900a66d1c29df065fb684776d4",
+  "url": "https://img.tacodataset.org/thumb/33978766838_640.jpg",
+  "crop_xyxy": [
+   171,
+   68,
+   344,
+   298
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/179.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-179",
+  "physical_group": "taco-image-179",
+  "subtype": "unannotated background region",
+  "sha256": "28a5f9f1928f7dfb1c1305b845234d68e0a849a94f9028e6392a8d7b6cd5f8ba",
+  "url": "https://img.tacodataset.org/thumb/48694282832_640.jpg",
+  "crop_xyxy": [
+   168,
+   81,
+   274,
+   312
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/855.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-855",
+  "physical_group": "taco-image-855",
+  "subtype": "unannotated background region",
+  "sha256": "ede4c11f18c38bb3e54d8f1763185f1a24020d598b77e9e96d37875943db6498",
+  "url": "https://img.tacodataset.org/thumb/46939534205_640.jpg",
+  "crop_xyxy": [
+   347,
+   232,
+   577,
+   405
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/877.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-877",
+  "physical_group": "taco-image-877",
+  "subtype": "unannotated background region",
+  "sha256": "730e321e3d98b12a55542fea39427023a8fff8e827bb0ca166de2a04f685bab7",
+  "url": "https://img.tacodataset.org/thumb/47803873092_640.jpg",
+  "crop_xyxy": [
+   91,
+   261,
+   321,
+   434
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/727.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-727",
+  "physical_group": "taco-image-727",
+  "subtype": "unannotated background region",
+  "sha256": "f076606be9c07482e10bb9a2755e6199cec4f0a1165faab553f83998f1d6d915",
+  "url": "https://img.tacodataset.org/thumb/40889060803_640.jpg",
+  "crop_xyxy": [
+   283,
+   392,
+   455,
+   623
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1235.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1235",
+  "physical_group": "taco-image-1235",
+  "subtype": "unannotated background region",
+  "sha256": "46c46656b68f45f0bf304247ddce677f97c74aedb6642ec3fb431149f39d3fa4",
+  "url": "https://img.tacodataset.org/thumb/47804078612_640.jpg",
+  "crop_xyxy": [
+   273,
+   12,
+   446,
+   242
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/812.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-812",
+  "physical_group": "taco-image-812",
+  "subtype": "unannotated background region",
+  "sha256": "b815ab62f2f8fa4d70757adc32263b3b779fb88aa82bd930c1ca232fc7224de9",
+  "url": "https://img.tacodataset.org/thumb/46939502675_640.jpg",
+  "crop_xyxy": [
+   407,
+   66,
+   637,
+   239
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1420.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1420",
+  "physical_group": "taco-image-1420",
+  "subtype": "unannotated background region",
+  "sha256": "973acc36cc1b216f3af1eff01fa92cc83ced444995ed65e7d9b99602f294d015",
+  "url": "https://img.tacodataset.org/img/48661120173.jpg",
+  "crop_xyxy": [
+   1451,
+   874,
+   2332,
+   2049
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/219.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-219",
+  "physical_group": "taco-image-219",
+  "subtype": "unannotated background region",
+  "sha256": "e5a93a45de3c9d042044a12d887e67e11d24e3a335d63758e3293cad5f165913",
+  "url": "https://img.tacodataset.org/thumb/48694208702_640.jpg",
+  "crop_xyxy": [
+   379,
+   150,
+   609,
+   255
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1195.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1195",
+  "physical_group": "taco-image-1195",
+  "subtype": "unannotated background region",
+  "sha256": "8aa74a9ab4849e33fffc6f0d57f09ebaad3c553c5e0fe9ccece70d61ae085489",
+  "url": "https://img.tacodataset.org/thumb/47066835024_640.jpg",
+  "crop_xyxy": [
+   66,
+   39,
+   296,
+   211
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1326.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1326",
+  "physical_group": "taco-image-1326",
+  "subtype": "unannotated background region",
+  "sha256": "acaea9f36280579cb9720d5f803b005efe07cd90b4dd5409ff395038946a8847",
+  "url": "https://img.tacodataset.org/thumb/48580516737_640.jpg",
+  "crop_xyxy": [
+   151,
+   399,
+   324,
+   629
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/996.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-996",
+  "physical_group": "taco-image-996",
+  "subtype": "unannotated background region",
+  "sha256": "43836d05e3dff88cb1f8e8663229fdb53efebb82f2ca460d5b8c9707617f7b3b",
+  "url": "https://img.tacodataset.org/thumb/47803952762_640.jpg",
+  "crop_xyxy": [
+   281,
+   182,
+   454,
+   412
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1080.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1080",
+  "physical_group": "taco-image-1080",
+  "subtype": "unannotated background region",
+  "sha256": "f6b97af1461a6ee8ca706c29db3f2def8d115fae2a9ebd6debca64eff8f6d059",
+  "url": "https://img.tacodataset.org/thumb/46939955465_640.jpg",
+  "crop_xyxy": [
+   360,
+   83,
+   591,
+   256
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1099.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1099",
+  "physical_group": "taco-image-1099",
+  "subtype": "unannotated background region",
+  "sha256": "d60af5583d1a2b5781f76b0960a8b2a08db79e25b5e0119be304fd104f67dfa8",
+  "url": "https://img.tacodataset.org/thumb/46939963335_640.jpg",
+  "crop_xyxy": [
+   166,
+   76,
+   396,
+   249
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/107.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-107",
+  "physical_group": "taco-image-107",
+  "subtype": "unannotated background region",
+  "sha256": "723f88ea6ef9bf87e7d4fc7c1a6073bcbcc90796f4b0844ceaf6534731ed6e84",
+  "url": "https://img.tacodataset.org/thumb/48701315167_640.jpg",
+  "crop_xyxy": [
+   26,
+   409,
+   131,
+   639
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1075.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1075",
+  "physical_group": "taco-image-1075",
+  "subtype": "unannotated background region",
+  "sha256": "4c908f88e777116febc8929ce0666cdf8ee16806d31f7b96eaa2b51ede627e84",
+  "url": "https://img.tacodataset.org/thumb/40889596053_640.jpg",
+  "crop_xyxy": [
+   272,
+   22,
+   445,
+   252
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/966.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-966",
+  "physical_group": "taco-image-966",
+  "subtype": "unannotated background region",
+  "sha256": "9723828ae5265a36e1dd0f7ba3271e7e924ef4b8b4f21414c5812ccf7f276553",
+  "url": "https://img.tacodataset.org/thumb/32912014107_640.jpg",
+  "crop_xyxy": [
+   10,
+   270,
+   183,
+   500
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1473.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1473",
+  "physical_group": "taco-image-1473",
+  "subtype": "unannotated background region",
+  "sha256": "5cc9706b6a2eabc8a08f5c6d5c73e01e56fa800a4b4f05b1b4c9041e4fd80743",
+  "url": "https://img.tacodataset.org/img/48700836778.jpg",
+  "crop_xyxy": [
+   2,
+   137,
+   659,
+   1577
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/836.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-836",
+  "physical_group": "taco-image-836",
+  "subtype": "unannotated background region",
+  "sha256": "87df22139237f50c4f5ae2ab297445a9e2640357fe5822ff8e264389f9f68330",
+  "url": "https://img.tacodataset.org/thumb/47066359274_640.jpg",
+  "crop_xyxy": [
+   288,
+   27,
+   461,
+   257
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1032.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1032",
+  "physical_group": "taco-image-1032",
+  "subtype": "unannotated background region",
+  "sha256": "728f46c95b2bb2d898966720c6b23806a5c10ffb0aa2609544a78caf1af151d6",
+  "url": "https://img.tacodataset.org/thumb/47856178921_640.jpg",
+  "crop_xyxy": [
+   297,
+   11,
+   470,
+   241
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1399.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1399",
+  "physical_group": "taco-image-1399",
+  "subtype": "unannotated background region",
+  "sha256": "76da761140a831f159acc32d73a6dddd9cc067f3c2955309a20c4f1c754063a8",
+  "url": "https://img.tacodataset.org/thumb/48630584228_640.jpg",
+  "crop_xyxy": [
+   379,
+   143,
+   610,
+   316
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/78.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-78",
+  "physical_group": "taco-image-78",
+  "subtype": "unannotated background region",
+  "sha256": "c7520921fd62558b546a91caa616eb730282e763463f9b6945b70cbf11fefc5b",
+  "url": "https://img.tacodataset.org/thumb/40888911413_640.jpg",
+  "crop_xyxy": [
+   232,
+   352,
+   404,
+   582
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1071.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1071",
+  "physical_group": "taco-image-1071",
+  "subtype": "unannotated background region",
+  "sha256": "24389052312c03b709ec74b70c66059c5d2ba88a0ae65af52a34e3c5118557e7",
+  "url": "https://img.tacodataset.org/thumb/47066746044_640.jpg",
+  "crop_xyxy": [
+   244,
+   16,
+   417,
+   246
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/29.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-29",
+  "physical_group": "taco-image-29",
+  "subtype": "unannotated background region",
+  "sha256": "bafc28b06485ef38a0bbb9349798be35a73e33d722cf77d37959f9f442d4a316",
+  "url": "https://img.tacodataset.org/thumb/33978206868_640.jpg",
+  "crop_xyxy": [
+   21,
+   163,
+   194,
+   393
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/789.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-789",
+  "physical_group": "taco-image-789",
+  "subtype": "unannotated background region",
+  "sha256": "506fe1afa16a39030ad3a93e77013898879f616838dd4343c14e5126deb05a8b",
+  "url": "https://img.tacodataset.org/thumb/47803587912_640.jpg",
+  "crop_xyxy": [
+   182,
+   390,
+   355,
+   620
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1136.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1136",
+  "physical_group": "taco-image-1136",
+  "subtype": "unannotated background region",
+  "sha256": "e1481db944192dac0bd088c8b54a6f94eb255c5630ff12a2f5935466c0f1b29c",
+  "url": "https://img.tacodataset.org/thumb/47066791774_640.jpg",
+  "crop_xyxy": [
+   27,
+   254,
+   258,
+   427
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/972.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-972",
+  "physical_group": "taco-image-972",
+  "subtype": "unannotated background region",
+  "sha256": "7e1d70718a2abb2b332566f2f45d16a289d9fb37af4b609ee13b5e0ae1795bb7",
+  "url": "https://img.tacodataset.org/thumb/40889536613_640.jpg",
+  "crop_xyxy": [
+   223,
+   220,
+   396,
+   450
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/733.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-733",
+  "physical_group": "taco-image-733",
+  "subtype": "unannotated background region",
+  "sha256": "a85df2d43341ad72e93c36214af9b95e5753777b5e9e9d7296ab5bfb17bc01ff",
+  "url": "https://img.tacodataset.org/thumb/47855708551_640.jpg",
+  "crop_xyxy": [
+   43,
+   223,
+   216,
+   453
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1196.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1196",
+  "physical_group": "taco-image-1196",
+  "subtype": "unannotated background region",
+  "sha256": "1d5e9af1f2359b38258d9a16b97f3571b3cfbfc88e7fe3843be1d27d1433252b",
+  "url": "https://img.tacodataset.org/thumb/40889664623_640.jpg",
+  "crop_xyxy": [
+   216,
+   110,
+   447,
+   283
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1101.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1101",
+  "physical_group": "taco-image-1101",
+  "subtype": "unannotated background region",
+  "sha256": "9cae63164bd257006007899379f202799ce4351e98a5fd90ddf2ed59ad29fb1a",
+  "url": "https://img.tacodataset.org/thumb/47066774434_640.jpg",
+  "crop_xyxy": [
+   147,
+   307,
+   377,
+   480
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1169.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1169",
+  "physical_group": "taco-image-1169",
+  "subtype": "unannotated background region",
+  "sha256": "2c3e82329e7d7653ee6ac29c18a99c91afc973d5aa2f198e11bac1d2644465ee",
+  "url": "https://img.tacodataset.org/thumb/32912132277_640.jpg",
+  "crop_xyxy": [
+   145,
+   52,
+   317,
+   282
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/136.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-136",
+  "physical_group": "taco-image-136",
+  "subtype": "unannotated background region",
+  "sha256": "d99d06f32a4de95151793a5af4d25718a36649819a2369b5a8c5fd9d8c962061",
+  "url": "https://img.tacodataset.org/img/48693801613.jpg",
+  "crop_xyxy": [
+   633,
+   61,
+   1289,
+   1501
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/315.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-315",
+  "physical_group": "taco-image-315",
+  "subtype": "unannotated background region",
+  "sha256": "ae80de2be323057383f6530cd694ffe10cda9c9cec165d3820ee8d9a1decb9d2",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/08/qv6BIDMIlyAKJnVXmiiwJQfmf2u3aVefVghC2TFD.jpeg",
+  "crop_xyxy": [
+   958,
+   3117,
+   2034,
+   5029
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1155.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1155",
+  "physical_group": "taco-image-1155",
+  "subtype": "unannotated background region",
+  "sha256": "0dbc536fd736ec29fee7ef7b30dc0361fd5e1b43fd47cd89aa41641cc7efd504",
+  "url": "https://img.tacodataset.org/thumb/47804038842_640.jpg",
+  "crop_xyxy": [
+   167,
+   387,
+   339,
+   618
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/977.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-977",
+  "physical_group": "taco-image-977",
+  "subtype": "unannotated background region",
+  "sha256": "2678954548bcb6a2a1c51d5026279eb4c544cd24276750a3b55c497c7a1557c3",
+  "url": "https://img.tacodataset.org/thumb/40889540273_640.jpg",
+  "crop_xyxy": [
+   258,
+   16,
+   489,
+   188
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/980.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-980",
+  "physical_group": "taco-image-980",
+  "subtype": "unannotated background region",
+  "sha256": "695ae3dc9f92fb37c52e340a704fc2f93c7a537fd68ad0491a2296f003bc4f5c",
+  "url": "https://img.tacodataset.org/thumb/32912023027_640.jpg",
+  "crop_xyxy": [
+   306,
+   105,
+   536,
+   278
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1433.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1433",
+  "physical_group": "taco-image-1433",
+  "subtype": "unannotated background region",
+  "sha256": "e7a9e091f93e24b95d9e686ca5307c3d96652a3f90418d154281b86477264961",
+  "url": "https://img.tacodataset.org/thumb/48661466251_640.jpg",
+  "crop_xyxy": [
+   114,
+   15,
+   286,
+   245
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/130.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-130",
+  "physical_group": "taco-image-130",
+  "subtype": "unannotated background region",
+  "sha256": "e1919553a5056b89bcba8ab442a3d9efa0eadf3fe21b4dc18221727c75e4e14f",
+  "url": "https://img.tacodataset.org/thumb/48693803663_640.jpg",
+  "crop_xyxy": [
+   121,
+   9,
+   226,
+   239
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/910.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-910",
+  "physical_group": "taco-image-910",
+  "subtype": "unannotated background region",
+  "sha256": "0b2556253ed7264400d6442ba2f049febccef372d08d819eca638f89b15e5cd8",
+  "url": "https://img.tacodataset.org/thumb/47803899312_640.jpg",
+  "crop_xyxy": [
+   274,
+   19,
+   504,
+   192
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/60.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-60",
+  "physical_group": "taco-image-60",
+  "subtype": "unannotated background region",
+  "sha256": "65e72720c7f37975c3434824ad960269a4de1cd1f812e7c912db1cfe5f3ca363",
+  "url": "https://img.tacodataset.org/thumb/33978216968_640.jpg",
+  "crop_xyxy": [
+   144,
+   136,
+   316,
+   367
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1474.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1474",
+  "physical_group": "taco-image-1474",
+  "subtype": "unannotated background region",
+  "sha256": "355ecde47b58ef13832b8e9160a718073d2a8d9cbfef37323ddb034ae0f93e37",
+  "url": "https://img.tacodataset.org/thumb/48701344242_640.jpg",
+  "crop_xyxy": [
+   129,
+   39,
+   234,
+   269
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1156.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1156",
+  "physical_group": "taco-image-1156",
+  "subtype": "unannotated background region",
+  "sha256": "5051e1881a3981d79b513181d10e3965c6c7c1b9130a98df1153833bd6c78ba1",
+  "url": "https://img.tacodataset.org/thumb/40889635963_640.jpg",
+  "crop_xyxy": [
+   29,
+   362,
+   202,
+   592
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1282.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1282",
+  "physical_group": "taco-image-1282",
+  "subtype": "unannotated background region",
+  "sha256": "dd5206c291d085d7f703938da95e29ebd687d71a1e04c8073ced79daa39a7ce9",
+  "url": "https://img.tacodataset.org/thumb/33979035628_640.jpg",
+  "crop_xyxy": [
+   22,
+   61,
+   253,
+   233
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/66.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-66",
+  "physical_group": "taco-image-66",
+  "subtype": "unannotated background region",
+  "sha256": "d5f405f8a72487d93593cb9ddbeed1423316a5acc2f1095e5098fe966d55bbd2",
+  "url": "https://img.tacodataset.org/thumb/47803356972_640.jpg",
+  "crop_xyxy": [
+   79,
+   353,
+   251,
+   583
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1149.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1149",
+  "physical_group": "taco-image-1149",
+  "subtype": "unannotated background region",
+  "sha256": "ca0301c07ef9be5e4584cbf6bcf333110c890abb9938bffc5c81fcda26145e3c",
+  "url": "https://img.tacodataset.org/thumb/32912127567_640.jpg",
+  "crop_xyxy": [
+   139,
+   153,
+   370,
+   326
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1201.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1201",
+  "physical_group": "taco-image-1201",
+  "subtype": "unannotated background region",
+  "sha256": "cede91edd148eabc6cfff6ac794ece8673600c158b3af129a0bc967194ed075d",
+  "url": "https://img.tacodataset.org/thumb/40889667643_640.jpg",
+  "crop_xyxy": [
+   287,
+   47,
+   460,
+   277
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1268.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1268",
+  "physical_group": "taco-image-1268",
+  "subtype": "unannotated background region",
+  "sha256": "c492758ede715c9dd48f58f8963dfadadcbaaf703e779e93ba973a7cde006c29",
+  "url": "https://img.tacodataset.org/thumb/46940068675_640.jpg",
+  "crop_xyxy": [
+   34,
+   21,
+   265,
+   193
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/885.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-885",
+  "physical_group": "taco-image-885",
+  "subtype": "unannotated background region",
+  "sha256": "bcc1a6b6c1fda9fac56491fcc0b989caf7e829bbf418c0dcc019e9d5fe9b9d7a",
+  "url": "https://img.tacodataset.org/thumb/40889456293_640.jpg",
+  "crop_xyxy": [
+   304,
+   406,
+   477,
+   637
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1336.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1336",
+  "physical_group": "taco-image-1336",
+  "subtype": "unannotated background region",
+  "sha256": "da4f8ba8ddecceda30cd5033d2aa7f0a64dd12a0d7e3560ee0575fcf53425256",
+  "url": "https://img.tacodataset.org/thumb/48580365266_640.jpg",
+  "crop_xyxy": [
+   282,
+   308,
+   455,
+   538
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1489.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1489",
+  "physical_group": "taco-image-1489",
+  "subtype": "unannotated background region",
+  "sha256": "40e416febab337cab7dd6c1baa50a7d95fe08454e6ad91bfd894d25c3f2a082d",
+  "url": "https://img.tacodataset.org/img/48701321702.jpg",
+  "crop_xyxy": [
+   1123,
+   640,
+   1779,
+   2080
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/163.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-163",
+  "physical_group": "taco-image-163",
+  "subtype": "unannotated background region",
+  "sha256": "02a465b248355540d883d646ece7e46da08dab65e4c5d7e7f16098709e07aa31",
+  "url": "https://img.tacodataset.org/thumb/48694295157_640.jpg",
+  "crop_xyxy": [
+   61,
+   180,
+   291,
+   285
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/845.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-845",
+  "physical_group": "taco-image-845",
+  "subtype": "unannotated background region",
+  "sha256": "d2f897a8b89e5dc1474bf6199e4ff9ae926ebef5896033234be45ca7cbea55ff",
+  "url": "https://img.tacodataset.org/thumb/32911699207_640.jpg",
+  "crop_xyxy": [
+   17,
+   266,
+   190,
+   496
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/874.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-874",
+  "physical_group": "taco-image-874",
+  "subtype": "unannotated background region",
+  "sha256": "19dad0069fff1399db64a42a22201f9753d5916f305de1393a01e89cad5f580d",
+  "url": "https://img.tacodataset.org/thumb/47855823771_640.jpg",
+  "crop_xyxy": [
+   360,
+   31,
+   590,
+   203
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/41.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-41",
+  "physical_group": "taco-image-41",
+  "subtype": "unannotated background region",
+  "sha256": "20117775cc2f814082843c98fee4acf82fdc2c6c3566a80c82d93f5a1e352056",
+  "url": "https://img.tacodataset.org/thumb/40888889263_640.jpg",
+  "crop_xyxy": [
+   48,
+   61,
+   220,
+   292
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/782.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-782",
+  "physical_group": "taco-image-782",
+  "subtype": "unannotated background region",
+  "sha256": "324ecefa53cb49bdea532401a1ba959887ffc7a0cc61d957b5aa04fea8971ab7",
+  "url": "https://img.tacodataset.org/thumb/32911642107_640.jpg",
+  "crop_xyxy": [
+   292,
+   393,
+   464,
+   623
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/776.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-776",
+  "physical_group": "taco-image-776",
+  "subtype": "unannotated background region",
+  "sha256": "b94909b4b5640dfb17354234994dfffb622a1b7bd89086b4621e8f9bf747e3ac",
+  "url": "https://img.tacodataset.org/thumb/33978388948_640.jpg",
+  "crop_xyxy": [
+   0,
+   253,
+   173,
+   483
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1011.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1011",
+  "physical_group": "taco-image-1011",
+  "subtype": "unannotated background region",
+  "sha256": "be7bef87228ac7bbd0f93c5fd0b67af9cc5c720141dc5947817eccdf05c761b3",
+  "url": "https://img.tacodataset.org/thumb/33978865458_640.jpg",
+  "crop_xyxy": [
+   113,
+   13,
+   286,
+   243
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1031.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1031",
+  "physical_group": "taco-image-1031",
+  "subtype": "unannotated background region",
+  "sha256": "f0c79ba0c49683b5b903e994ba5b106f542643b9414fdca553b758575eba307b",
+  "url": "https://img.tacodataset.org/thumb/40889571993_640.jpg",
+  "crop_xyxy": [
+   96,
+   19,
+   269,
+   249
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1462.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1462",
+  "physical_group": "taco-image-1462",
+  "subtype": "unannotated background region",
+  "sha256": "9b24158178002bd67f6df4492e2890340fcefda05c817b0512822977dacf335c",
+  "url": "https://img.tacodataset.org/thumb/48660791058_640.jpg",
+  "crop_xyxy": [
+   115,
+   71,
+   287,
+   302
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1395.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1395",
+  "physical_group": "taco-image-1395",
+  "subtype": "unannotated background region",
+  "sha256": "fda5e7d98e69a2baf94345b2a4fb6413c379a2cce44dbd677b8212e38bd1bca1",
+  "url": "https://img.tacodataset.org/img/48421576012.jpg",
+  "crop_xyxy": [
+   959,
+   651,
+   1776,
+   2103
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1082.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1082",
+  "physical_group": "taco-image-1082",
+  "subtype": "unannotated background region",
+  "sha256": "8819b29bf31cc6eb7469c24d40fc843da2733f5486251db7cb8ba556aa31bcd7",
+  "url": "https://img.tacodataset.org/thumb/47856222401_640.jpg",
+  "crop_xyxy": [
+   114,
+   84,
+   344,
+   257
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/164.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-164",
+  "physical_group": "taco-image-164",
+  "subtype": "unannotated background region",
+  "sha256": "82c7e3b95fa98910dba3bc04690db854169fbaaf92ca964a508892754bdd7b5b",
+  "url": "https://img.tacodataset.org/thumb/48694120661_640.jpg",
+  "crop_xyxy": [
+   387,
+   87,
+   617,
+   192
+  ]
+ }
+]

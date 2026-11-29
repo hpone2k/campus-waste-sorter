@@ -1,0 +1,67 @@
+{
+  "model": "SigLIP 2 B/16 waste classifier + YOLOE-26s localization",
+  "confidence": 0.38,
+  "manifest_sha256": "1a8d89e2e68e3b06daf1b18d27105eb832d211b25805ce55734d01bbccf120d2",
+  "predictions": "updated-angles.csv",
+  "totals": {
+    "total": 120,
+    "correct": 91,
+    "wrong": 0,
+    "review": 5,
+    "correct_rejection": 21,
+    "false_accept": 3
+  },
+  "median_inference_ms": 172.0,
+  "by_category": {
+    "Can": {
+      "total": 24,
+      "correct": 23,
+      "wrong": 0,
+      "review": 1,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "General waste": {
+      "total": 24,
+      "correct": 23,
+      "wrong": 0,
+      "review": 1,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "Paper": {
+      "total": 24,
+      "correct": 21,
+      "wrong": 0,
+      "review": 3,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "Plastic": {
+      "total": 24,
+      "correct": 24,
+      "wrong": 0,
+      "review": 0,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "unsupported": {
+      "total": 24,
+      "correct": 0,
+      "wrong": 0,
+      "review": 0,
+      "correct_rejection": 21,
+      "false_accept": 3
+    }
+  },
+  "by_source": {
+    "UW RGB-D": {
+      "total": 120,
+      "correct": 91,
+      "wrong": 0,
+      "review": 5,
+      "correct_rejection": 21,
+      "false_accept": 3
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "version": "closedset-four-field-v2-2026-11-28",
+  "state": "frozen experimental candidate",
+  "runtime_hashes": {
+    "vision/closedset_v2/weights/field-resnet18.pt": "586f50d82d0ddbf979560742cf4033e91af25de97287add0b27c16a78008c841",
+    "vision/closedset_v2/weights/calibration.json": "98b68049ccb88fdf457551bb113d33b7d17ecf1628d8a07a7a939d7e33ae1104",
+    "vision/closedset_v2/candidate.py": "3e22661040c9936623a0fcc6517bbb6d53f6b68c2e19dc45ab8abcab71a064de",
+    "vision/closedset_v2/serve.py": "e09bc4fbca505c589a51a114b91c1fbfa575e35f8b21efe88fcc116ccece2305",
+    "vision/closedset/detector.py": "a5752146beb0346d12f002e65d5404c288b1b3abb1dcf44dbc3a6def038a3a49",
+    "vision/closedset/network.py": "a278137487ef51ce756619c9e2ee9429bba149227bb2993998c34a7a29895cd9",
+    "vision/closedset/weights/yolo11s-waste.pt": "fa94e6e774c344228458533e13e7f314d7b0809e5746dea7c6580dbd88c55b30",
+    "vision/closedset/weights/efficientnet-v2s-waste.pt": "8f27f6ecb640f18fbb001f9bad9f90f6da737494fcbbacf98999ea53cdce6005"
+  },
+  "training_provenance": {
+    "hashes": {
+      "vision/closedset/train.json": "fe2fabb6ecba7b1722c6b0b9755ff41ee6d2fcce6a3a5548e45a9ab64323d1b9",
+      "vision/closedset/val.json": "6cd7ce5e1edf8ec6f38662ce716a3fb940cfd3419d5f2de565f2748e47060bf8",
+      "vision/closedset/data-field-cans.json": "b729862c230da56de4d57d0e5f43676ff69ce55d6f86f434bc1b40e5d56a1a77",
+      "vision/closedset/field-jl-plastic-controls.json": "4e70ccf61f0bc1f7216a79d3aa49aa2d2f144f8d0380fcdea174e4a94509d3b9",
+      "vision/closedset/field-packaging-fit.json": "3a8eb96ac45d10f1bc95c943f4b666277674db7cbed729725a547e3a8aac5d83",
+      "vision/closedset/field-packaging-calib.json": "515082b82867f324c3701b4e9439e7473df5ca9d7be82835e3218c924daef58a",
+      "vision/.runtime/fourclass-training/candidate-verifier.pt": "a42a20184b9e8e0ffacc28b15ff4bf5eb48cc795d78af0faef1d6eed05f1da99"
+    },
+    "fit_counts": {
+      "Paper": 955,
+      "Can": 867,
+      "Plastic": 1023,
+      "General waste": 1231,
+      "Background": 155
+    },
+    "field_fit": {
+      "Can": 58,
+      "Plastic": 116,
+      "Paper": 58
+    },
+    "field_val": {
+      "Can": 14,
+      "Plastic": 18,
+      "Paper": 5
+    },
+    "replay_counts": {
+      "Paper": 1097,
+      "Can": 1273,
+      "Plastic": 1187,
+      "General waste": 1231,
+      "Background": 155
+    }
+  },
+  "development_panel_sha256": "fb344b33d78eee0531563403e1eacd13ccc9936e167ee0bc92c8fee58ef764d3",
+  "optimizer_runs": 1,
+  "epochs": 4,
+  "selected_epoch": 3,
+  "expert_temperature": 1.0,
+  "expert_gate": 0.6,
+  "development_routing": {
+    "legacy": {
+      "v1": {
+        "correct": 313,
+        "n": 318,
+        "category": {
+          "Paper": {
+            "Paper": 67,
+            "Plastic": 2
+          },
+          "Can": {
+            "Can": 56,
+            "multiple": 1
+          },
+          "Plastic": {
+            "Plastic": 64
+          },
+          "General waste": {
+            "General waste": 107,
+            "multiple": 1
+          },
+          "none": {
+            "none": 19,
+            "General waste": 1
+          }
+        }
+      },
+      "v2": {
+        "correct": 311,
+        "n": 318,
+        "category": {
+          "Paper": {
+            "Paper": 67,
+            "Plastic": 2
+          },
+          "Can": {
+            "Can": 56,
+            "multiple": 1
+          },
+          "Plastic": {
+            "Plastic": 62,
+            "Can": 2
+          },
+          "General waste": {
+            "General waste": 107,
+            "multiple": 1
+          },
+          "none": {
+            "none": 19,
+            "General waste": 1
+          }
+        }
+      }
+    },
+    "field": {
+      "v1": {
+        "correct": 25,
+        "n": 37,
+        "category": {
+          "Can": {
+            "Plastic": 2,
+            "Can": 11,
+            "General waste": 1
+          },
+          "Plastic": {
+            "General waste": 7,
+            "Plastic": 11
+          },
+          "Paper": {
+            "Can": 1,
+            "General waste": 1,
+            "Paper": 3
+          }
+        }
+      },
+      "v2": {
+        "correct": 25,
+        "n": 37,
+        "category": {
+          "Can": {
+            "Plastic": 2,
+            "Can": 11,
+            "General waste": 1
+          },
+          "Plastic": {
+            "General waste": 6,
+            "Can": 1,
+            "Plastic": 11
+          },
+          "Paper": {
+            "Can": 1,
+            "General waste": 1,
+            "Paper": 3
+          }
+        }
+      }
+    },
+    "ground": {
+      "v1": {
+        "correct": 18,
+        "n": 42,
+        "category": {
+          "Can": {
+            "General waste": 12,
+            "Can": 12,
+            "Plastic": 8,
+            "multiple": 1,
+            "none": 1
+          },
+          "Plastic": {
+            "Plastic": 5,
+            "General waste": 1
+          },
+          "Paper": {
+            "General waste": 1,
+            "Paper": 1
+          }
+        }
+      },
+      "v2": {
+        "correct": 25,
+        "n": 42,
+        "category": {
+          "Can": {
+            "General waste": 7,
+            "Can": 19,
+            "Plastic": 6,
+            "multiple": 1,
+            "none": 1
+          },
+          "Plastic": {
+            "Plastic": 5,
+            "General waste": 1
+          },
+          "Paper": {
+            "General waste": 1,
+            "Paper": 1
+          }
+        }
+      }
+    },
+    "references": {
+      "v1": {
+        "correct": 16,
+        "n": 16,
+        "category": {
+          "Can": {
+            "Can": 4
+          },
+          "Paper": {
+            "Paper": 4
+          },
+          "Plastic": {
+            "Plastic": 4
+          },
+          "General waste": {
+            "General waste": 4
+          }
+        }
+      },
+      "v2": {
+        "correct": 16,
+        "n": 16,
+        "category": {
+          "Can": {
+            "Can": 4
+          },
+          "Paper": {
+            "Paper": 4
+          },
+          "Plastic": {
+            "Plastic": 4
+          },
+          "General waste": {
+            "General waste": 4
+          }
+        }
+      }
+    }
+  },
+  "assessment": "Annotated target crops with 12% context when boxes are available. Dashboard reference photos use the full image. All non-reference rows are development data."
+}

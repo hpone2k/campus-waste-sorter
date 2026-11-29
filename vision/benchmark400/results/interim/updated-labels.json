@@ -1,0 +1,67 @@
+{
+  "model": "SigLIP 2 B/16 waste classifier + YOLOE-26s localization",
+  "confidence": 0.38,
+  "manifest_sha256": "42d4ff9dc9f3f39cc3556625c696e6c1fea47869f7ab3b9532fe557430503ccd",
+  "predictions": "updated-labels.csv",
+  "totals": {
+    "total": 21,
+    "correct": 16,
+    "wrong": 1,
+    "review": 4,
+    "correct_rejection": 0,
+    "false_accept": 0
+  },
+  "median_inference_ms": 188,
+  "by_category": {
+    "Can": {
+      "total": 6,
+      "correct": 5,
+      "wrong": 0,
+      "review": 1,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "General waste": {
+      "total": 6,
+      "correct": 3,
+      "wrong": 0,
+      "review": 3,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "Paper": {
+      "total": 5,
+      "correct": 5,
+      "wrong": 0,
+      "review": 0,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "Plastic": {
+      "total": 4,
+      "correct": 3,
+      "wrong": 1,
+      "review": 0,
+      "correct_rejection": 0,
+      "false_accept": 0
+    }
+  },
+  "by_source": {
+    "Open Food Facts": {
+      "total": 15,
+      "correct": 13,
+      "wrong": 1,
+      "review": 1,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "Wikimedia Commons": {
+      "total": 6,
+      "correct": 3,
+      "wrong": 0,
+      "review": 3,
+      "correct_rejection": 0,
+      "false_accept": 0
+    }
+  }
+}

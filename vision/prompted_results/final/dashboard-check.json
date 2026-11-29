@@ -1,0 +1,164 @@
+{
+  "02-A15p1.jpg": [
+    {
+      "model": "YOLO-E 26s \u00b7 32 waste prompts",
+      "model_version": "prompted-yoloe-26s-four-v2-2026-11-28",
+      "sent": {
+        "Paper": 0.38,
+        "Can": 0.38,
+        "Plastic": 0.38,
+        "General waste": 0.38
+      },
+      "echo": {
+        "Plastic": 0.38,
+        "Paper": 0.38,
+        "Can": 0.38,
+        "General waste": 0.38
+      },
+      "response_status": "single",
+      "detections": [
+        {
+          "label": "Can",
+          "category": "Can",
+          "confidence": 0.4344027042388916,
+          "model_category": "Can",
+          "model_confidence": 0.4344027042388916,
+          "routing_reason": "classified",
+          "box": [
+            0.16069,
+            0,
+            1,
+            0.67383
+          ],
+          "matched_prompt": "opened food can"
+        }
+      ],
+      "screen": {
+        "item": "Opened food can",
+        "route": "Can",
+        "confidence": "43%",
+        "status": "Photo analyzed."
+      }
+    },
+    {
+      "model": "YOLO-E 26s \u00b7 32 waste prompts",
+      "model_version": "prompted-yoloe-26s-four-v2-2026-11-28",
+      "sent": {
+        "Paper": 0.38,
+        "Can": 1,
+        "Plastic": 0.38,
+        "General waste": 0.38
+      },
+      "echo": {
+        "Plastic": 0.38,
+        "Paper": 0.38,
+        "Can": 1,
+        "General waste": 0.38
+      },
+      "response_status": "single",
+      "detections": [
+        {
+          "label": "General waste",
+          "category": "General waste",
+          "confidence": 0,
+          "model_category": "Can",
+          "model_confidence": 0.4344027042388916,
+          "routing_reason": "below_threshold",
+          "box": [
+            0.16069,
+            0,
+            1,
+            0.67383
+          ]
+        }
+      ],
+      "screen": {
+        "item": "General waste",
+        "route": "General waste",
+        "confidence": "Fallback",
+        "status": "Can scored 43.44%, below its selected minimum. Routed to General waste."
+      }
+    }
+  ],
+  "03-A15p2.jpg": [
+    {
+      "model": "YOLO-E 26s \u00b7 32 waste prompts",
+      "model_version": "prompted-yoloe-26s-four-v2-2026-11-28",
+      "sent": {
+        "Paper": 0.38,
+        "Can": 0.38,
+        "Plastic": 0.38,
+        "General waste": 0.38
+      },
+      "echo": {
+        "Plastic": 0.38,
+        "Paper": 0.38,
+        "Can": 0.38,
+        "General waste": 0.38
+      },
+      "response_status": "single",
+      "detections": [
+        {
+          "label": "Can",
+          "category": "Can",
+          "confidence": 0.6371738910675049,
+          "model_category": "Can",
+          "model_confidence": 0.6371738910675049,
+          "routing_reason": "classified",
+          "box": [
+            0.17265,
+            0.14488,
+            0.81617,
+            0.71844
+          ],
+          "matched_prompt": "aluminum drink can"
+        }
+      ],
+      "screen": {
+        "item": "Aluminum drink can",
+        "route": "Can",
+        "confidence": "64%",
+        "status": "Photo analyzed."
+      }
+    },
+    {
+      "model": "YOLO-E 26s \u00b7 32 waste prompts",
+      "model_version": "prompted-yoloe-26s-four-v2-2026-11-28",
+      "sent": {
+        "Paper": 0.38,
+        "Can": 1,
+        "Plastic": 0.38,
+        "General waste": 0.38
+      },
+      "echo": {
+        "Plastic": 0.38,
+        "Paper": 0.38,
+        "Can": 1,
+        "General waste": 0.38
+      },
+      "response_status": "single",
+      "detections": [
+        {
+          "label": "General waste",
+          "category": "General waste",
+          "confidence": 0,
+          "model_category": "Can",
+          "model_confidence": 0.6371738910675049,
+          "routing_reason": "below_threshold",
+          "box": [
+            0.17265,
+            0.14488,
+            0.81617,
+            0.71844
+          ]
+        }
+      ],
+      "screen": {
+        "item": "General waste",
+        "route": "General waste",
+        "confidence": "Fallback",
+        "status": "Can scored 63.72%, below its selected minimum. Routed to General waste."
+      }
+    }
+  ]
+}

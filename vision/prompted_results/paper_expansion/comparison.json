@@ -1,0 +1,49 @@
+{
+  "panel_sha256": "73dd3b6573f0dc4e7aff4ef86141c1f265f7f553df7ec9e0c8e9a71282c7f30d",
+  "uniform_min_confidence": 0.38,
+  "photos": 16,
+  "baseline_model_version": "prompted-yoloe-26s-four-v2-2026-11-28",
+  "expanded_model_version": "prompted-yoloe-26s-paper-v3-2026-11-28",
+  "baseline_summary": {
+    "n": 16,
+    "statuses": {
+      "single": 13,
+      "none": 2,
+      "multiple": 1
+    },
+    "fallback": 2,
+    "correct": 1,
+    "wrong": 12,
+    "no_single": 3
+  },
+  "expanded_summary": {
+    "n": 16,
+    "statuses": {
+      "single": 13,
+      "none": 1,
+      "multiple": 2
+    },
+    "fallback": 1,
+    "correct": 6,
+    "wrong": 7,
+    "no_single": 3
+  },
+  "gained_correct": 6,
+  "lost_correct": 1,
+  "canonical_400_exact_matches": 0,
+  "minimum_perceptual_distance_from_canonical_400": 12,
+  "historic_semantic_model_membership": {
+    "train": 10,
+    "validation": 2
+  },
+  "expanded_routes": {
+    "Paper": 6,
+    "Plastic": 4,
+    "Can": 1,
+    "General waste": 2,
+    "none": 1,
+    "multiple": 2
+  },
+  "minimum_within_panel_perceptual_distance": 14,
+  "legacy_closedset_train_or_val_exact_matches": 0
+}

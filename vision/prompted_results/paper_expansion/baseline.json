@@ -1,0 +1,19 @@
+{
+  "model": "YOLO-E 26s \u00b7 32 waste prompts",
+  "threshold": 0.38,
+  "manifest_sha256": "73dd3b6573f0dc4e7aff4ef86141c1f265f7f553df7ec9e0c8e9a71282c7f30d",
+  "by_category": {
+    "Paper": {
+      "n": 16,
+      "statuses": {
+        "single": 13,
+        "none": 2,
+        "multiple": 1
+      },
+      "fallback": 2,
+      "correct": 1,
+      "wrong": 12,
+      "no_single": 3
+    }
+  }
+}

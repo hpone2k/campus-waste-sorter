@@ -1,0 +1,274 @@
+{
+  "labels": {
+    "fruit_on_packaging": {
+      "n": 14,
+      "correct": 2,
+      "wrong": 2,
+      "no_single": 10,
+      "fallback": 1,
+      "routes": {
+        "multiple": 10,
+        "Paper": 3,
+        "General waste": 1
+      }
+    },
+    "pear_fruit_on_packaging": {
+      "n": 9,
+      "correct": 0,
+      "wrong": 2,
+      "no_single": 7,
+      "fallback": 1,
+      "routes": {
+        "multiple": 7,
+        "Paper": 1,
+        "General waste": 1
+      }
+    },
+    "rear_view_control": {
+      "n": 1,
+      "correct": 1,
+      "wrong": 0,
+      "no_single": 0,
+      "fallback": 0,
+      "routes": {
+        "Can": 1
+      }
+    },
+    "pear_rear_view_control": {
+      "n": 1,
+      "correct": 1,
+      "wrong": 0,
+      "no_single": 0,
+      "fallback": 0,
+      "routes": {
+        "Can": 1
+      }
+    },
+    "real_food_control": {
+      "n": 6,
+      "correct": 2,
+      "wrong": 0,
+      "no_single": 4,
+      "fallback": 0,
+      "routes": {
+        "multiple": 4,
+        "General waste": 2
+      }
+    },
+    "pear_real_food_control": {
+      "n": 2,
+      "correct": 0,
+      "wrong": 0,
+      "no_single": 2,
+      "fallback": 0,
+      "routes": {
+        "multiple": 2
+      }
+    },
+    "all": {
+      "n": 21,
+      "correct": 5,
+      "wrong": 2,
+      "no_single": 14,
+      "fallback": 1,
+      "routes": {
+        "multiple": 14,
+        "Can": 1,
+        "Paper": 3,
+        "General waste": 3
+      }
+    }
+  },
+  "angles": {
+    "sortable": {
+      "n": 144,
+      "correct": 43,
+      "wrong": 19,
+      "no_single": 82,
+      "fallback": 9,
+      "routes": {
+        "General waste": 28,
+        "Paper": 5,
+        "multiple": 78,
+        "none": 4,
+        "Can": 19,
+        "Plastic": 10
+      }
+    },
+    "control_routes": {
+      "General waste": 9,
+      "Can": 14,
+      "Plastic": 5,
+      "multiple": 7,
+      "none": 5
+    },
+    "by_physical_object": {
+      "food_box_9": {
+        "n": 12,
+        "correct": 2,
+        "wrong": 1,
+        "no_single": 9,
+        "fallback": 1,
+        "routes": {
+          "General waste": 1,
+          "Paper": 2,
+          "multiple": 8,
+          "none": 1
+        }
+      },
+      "food_box_10": {
+        "n": 12,
+        "correct": 1,
+        "wrong": 0,
+        "no_single": 11,
+        "fallback": 0,
+        "routes": {
+          "multiple": 11,
+          "Paper": 1
+        }
+      },
+      "food_can_9": {
+        "n": 12,
+        "correct": 0,
+        "wrong": 0,
+        "no_single": 12,
+        "fallback": 0,
+        "routes": {
+          "multiple": 12
+        }
+      },
+      "food_can_10": {
+        "n": 12,
+        "correct": 2,
+        "wrong": 0,
+        "no_single": 10,
+        "fallback": 0,
+        "routes": {
+          "multiple": 10,
+          "Can": 2
+        }
+      },
+      "water_bottle_4": {
+        "n": 12,
+        "correct": 2,
+        "wrong": 1,
+        "no_single": 9,
+        "fallback": 1,
+        "routes": {
+          "multiple": 9,
+          "General waste": 1,
+          "Plastic": 2
+        }
+      },
+      "water_bottle_5": {
+        "n": 12,
+        "correct": 1,
+        "wrong": 3,
+        "no_single": 8,
+        "fallback": 0,
+        "routes": {
+          "multiple": 7,
+          "none": 1,
+          "Can": 3,
+          "Plastic": 1
+        }
+      },
+      "pear_1": {
+        "n": 12,
+        "correct": 10,
+        "wrong": 0,
+        "no_single": 2,
+        "fallback": 0,
+        "routes": {
+          "General waste": 10,
+          "multiple": 2
+        }
+      },
+      "bell_pepper_4": {
+        "n": 12,
+        "correct": 7,
+        "wrong": 0,
+        "no_single": 5,
+        "fallback": 0,
+        "routes": {
+          "General waste": 7,
+          "multiple": 5
+        }
+      },
+      "49": {
+        "n": 8,
+        "correct": 5,
+        "wrong": 0,
+        "no_single": 3,
+        "fallback": 0,
+        "routes": {
+          "multiple": 3,
+          "Can": 5
+        }
+      },
+      "62": {
+        "n": 8,
+        "correct": 5,
+        "wrong": 1,
+        "no_single": 2,
+        "fallback": 1,
+        "routes": {
+          "Can": 5,
+          "multiple": 2,
+          "General waste": 1
+        }
+      },
+      "31": {
+        "n": 8,
+        "correct": 1,
+        "wrong": 6,
+        "no_single": 1,
+        "fallback": 2,
+        "routes": {
+          "General waste": 2,
+          "Paper": 1,
+          "Can": 4,
+          "none": 1
+        }
+      },
+      "54": {
+        "n": 8,
+        "correct": 1,
+        "wrong": 4,
+        "no_single": 3,
+        "fallback": 2,
+        "routes": {
+          "General waste": 3,
+          "Paper": 1,
+          "multiple": 2,
+          "none": 1,
+          "Plastic": 1
+        }
+      },
+      "13": {
+        "n": 8,
+        "correct": 4,
+        "wrong": 2,
+        "no_single": 2,
+        "fallback": 1,
+        "routes": {
+          "Plastic": 4,
+          "General waste": 2,
+          "multiple": 2
+        }
+      },
+      "64": {
+        "n": 8,
+        "correct": 2,
+        "wrong": 1,
+        "no_single": 5,
+        "fallback": 1,
+        "routes": {
+          "General waste": 1,
+          "multiple": 5,
+          "Plastic": 2
+        }
+      }
+    }
+  }
+}

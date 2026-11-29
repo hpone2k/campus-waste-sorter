@@ -1,0 +1,34 @@
+#hardware { grid-column: 1 / -1; border-top: 1px solid var(--line); padding: 1.5rem 0; }
+.hardware-heading,.hardware-mode,.hardware-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1rem; }
+.hardware-heading { justify-content: space-between; }
+.hardware-heading p,#hardware-telemetry,.reading-source,#hardware .hardware-section p { color: var(--muted); font-size: .92rem; }
+#hardware-telemetry,.reading-source { margin-top: .55rem; }
+#controller-connection { font-weight: 600; }
+#controller-connection::before { content:""; display:inline-block; width:.55em; height:.55em; margin-right:.48em; border-radius:50%; background:#adbbb1; }
+#controller-connection[data-online=true]::before { background:var(--sun); }
+#hardware .hardware-section { border-top: 1px solid var(--hairline); margin-top: .85rem; }
+#hardware summary { cursor: pointer; padding: .8rem 0; font-size: 1.1rem; font-weight: 600; }
+.hardware-mode { margin: .85rem 0; }
+.hardware-fields,#hardware-assignments { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap: .7rem 1.1rem; }
+#hardware-assignments { margin-top: .7rem; grid-template-columns: repeat(4,minmax(0,1fr)); }
+#hardware label { display: grid; gap: .25rem; font-size: .92rem; color: var(--muted); }
+#hardware :is(input,select) { min-width: 0; width: 100%; border: 1px solid var(--line); color: var(--text); background: var(--inset); border-radius: .4rem; padding: .45rem .55rem; font: inherit; }
+#hardware select { appearance:auto; }
+#hardware button { border: 1px solid #77926b; border-radius: .45rem; background: #304d38; color: var(--text); font: 550 .9rem var(--sans); padding: .55rem .8rem; min-height: 38px; cursor: pointer; }
+#hardware button:disabled { opacity: .52; cursor: default; }
+#hardware form > button,#hardware .hardware-actions,#hardware .hardware-section p + .hardware-fields { margin-top: .75rem; }
+#hardware .assignment { display: grid; grid-template-columns: 1fr auto; align-items: end; gap:.4rem; }
+#hardware .hardware-section > label { max-width: 24rem; }
+#hardware-fullness { margin-top: 1rem; max-width:24rem; }
+#hardware :is(#gate-positions,#sensor-distances,#hardware-gas-reading) { margin-top: .6rem; font-variant-numeric: tabular-nums; }
+#hardware-feedback { min-height: 1.5em; color: var(--focus); margin-top: .9rem; }
+#campus-map [data-condition=unknown] { --pin-face:#a6b6ac; --pin-edge:#e0e7df; --pin-cut:#394b43; }
+#campus-map .marker[data-condition=urgent] .map-pin { animation: urgent-marker 2s ease-in-out infinite; }
+@keyframes urgent-marker { 0%,100% { box-shadow:0 0 0 1px #482821,0 0 0 1px #f7ae8380; } 55% { box-shadow:0 0 0 1px #482821,0 0 0 6px #f7ae833c; } }
+@media (prefers-reduced-motion:reduce) { #campus-map .marker[data-condition=urgent] .map-pin { animation:none; } }
+@media (max-width:900px) { #hardware-assignments { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width:480px) { #hardware-assignments { grid-template-columns: minmax(0,1fr); } }
+@media (max-width:420px) {
+  .masthead-inner { flex-wrap: wrap; row-gap: 0; padding-top: .6rem; }
+  .masthead nav { width: 100%; justify-content: space-between; }
+}

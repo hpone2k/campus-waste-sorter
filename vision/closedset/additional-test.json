@@ -1,0 +1,2790 @@
+[
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-cardboard_113",
+  "source_label": "Cardboard",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Cardboard/Cardboard_113.jpg",
+  "git_blob": "07594ca244b48d816f1e968b308434823ef647ef",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-cardboard_113.jpg",
+  "sha256": "7412bba76589c8d8d731f85e2389059f30fffd31d84f45b08dc9dc93dad70dd4",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "cardboard box, carton or paperboard packaging",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Cardboard:capture-block-011",
+  "group": "RealWaste:Cardboard:capture-block-011"
+ },
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-cardboard_111",
+  "source_label": "Cardboard",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Cardboard/Cardboard_111.jpg",
+  "git_blob": "8045f86cbd7d63160261cc4241a1938a82d083b3",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-cardboard_111.jpg",
+  "sha256": "f20631582731c59079cbce8a4fdd53a75475c3c4bff85d3997809088871ce531",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "cardboard box, carton or paperboard packaging",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Cardboard:capture-block-011",
+  "group": "RealWaste:Cardboard:capture-block-011"
+ },
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-cardboard_118",
+  "source_label": "Cardboard",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Cardboard/Cardboard_118.jpg",
+  "git_blob": "74f75a456d22b6d8bfb511f1260d673ffb3f1b9a",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-cardboard_118.jpg",
+  "sha256": "51bdb6ce48e7396e9d2fbd13141af50f7f73922b495435efe6a8d81624886f78",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "cardboard box, carton or paperboard packaging",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Cardboard:capture-block-011",
+  "group": "RealWaste:Cardboard:capture-block-011"
+ },
+ {
+  "category": "Paper",
+  "source": "Bangladesh recyclable waste, Zenodo 22043339",
+  "source_id": "img-20250321-wa0234",
+  "physical_group": "field:whatsapp:20250321:19",
+  "path": "vision/.runtime/closedset-data/bangladesh/d9a6580532e07ee674.jpg",
+  "sha256": "a1085b8a96ae0d49526b6dd26175f16d992a0fca08ef8d2d9b1cb239f8e84b22",
+  "boxes": [
+   [
+    0.2371875,
+    0.13125,
+    0.6803125,
+    0.68625
+   ]
+  ],
+  "source_box_classes": [
+   "Paper"
+  ],
+  "subtype": "paper sheet, paperboard or packaging",
+  "source_label": "Paper",
+  "source_page": "https://doi.org/10.5281/zenodo.22043339",
+  "url": "https://zenodo.org/api/records/22043339/files/bangladesh_recyclable_waste_dataset.zip/content",
+  "source_archive_sha256": "889d8d8fcae34a78777b24ed5ae15cce3e10a0aa122daa5839b6cfe9c532b43e",
+  "archive_member": "bangladesh_recyclable_waste_dataset/data_canonical_75-15-10/train/images/IMG-20250321-WA0234-copy_jpg.rf.4c384d596f768c1ebadaf4e8e30d578c.jpg",
+  "annotation_member": "bangladesh_recyclable_waste_dataset/data_canonical_75-15-10/train/labels/IMG-20250321-WA0234-copy_jpg.rf.4c384d596f768c1ebadaf4e8e30d578c.txt",
+  "split": "train",
+  "source_split": "canonical/train",
+  "license": "CC BY 4.0",
+  "creator": "Shazzad Hossain Mazumder",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "review_number": 34,
+  "group": "field:whatsapp:20250321:19"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-boxes/d10cc586b0c989cd.jpg",
+  "category": "Paper",
+  "source": "Open Images",
+  "source_id": "d10cc586b0c989cd",
+  "physical_group": "oi-photographer:kdeslandes",
+  "group": "oi-d10cc586b0c989cd",
+  "subtype": "paper envelope",
+  "boxes": [
+   [
+    0.00375,
+    0.002947,
+    0.999375,
+    0.996071
+   ]
+  ],
+  "sha256": "e4349ed3d201ae0677e2ff41083272dec369045412a4d880086b61085c8a4657",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/d10cc586b0c989cd.jpg",
+  "landing_url": "https://www.flickr.com/photos/kdeslandes/5998152390",
+  "flickr_id": "5998152390",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "author": "Kim.Deslandes",
+  "original_md5": "ulrrB1gfUiW9rOmZklB6vQ=="
+ },
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-paper_383",
+  "source_label": "Paper",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Paper/Paper_383.jpg",
+  "git_blob": "a37b2a627ad8b56a72b001113e741c3943b26fd3",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-paper_383.jpg",
+  "sha256": "f0794a92b0025c7467d2ba6d436daa3e33adcbdc39a9662631862a38ee50d35b",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "paper sheet, newspaper, envelope or print publication",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Paper:capture-block-038",
+  "group": "RealWaste:Paper:capture-block-038"
+ },
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-paper_381",
+  "source_label": "Paper",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Paper/Paper_381.jpg",
+  "git_blob": "d79775e3eba7a33fd3e76462ee0ed1565003d041",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-paper_381.jpg",
+  "sha256": "73f8e4212fd3751917aa751a78af0f9a79814512fafe3478b887c4b7f9020924",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "paper sheet, newspaper, envelope or print publication",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Paper:capture-block-038",
+  "group": "RealWaste:Paper:capture-block-038"
+ },
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-paper_390",
+  "source_label": "Paper",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Paper/Paper_390.jpg",
+  "git_blob": "ee1d19ce5033926861a4009dcecc4ac960206347",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-paper_390.jpg",
+  "sha256": "08c345d010e5b5b6b232e6ca7ee970c294e5a5fecac4c358e414d82ae6f0410d",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "paper sheet, newspaper, envelope or print publication",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Paper:capture-block-038",
+  "group": "RealWaste:Paper:capture-block-038"
+ },
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-paper_388",
+  "source_label": "Paper",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Paper/Paper_388.jpg",
+  "git_blob": "0b4276386b8a9c3246f4ef8c3d25fe7f7c73207a",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-paper_388.jpg",
+  "sha256": "e9c9dcc5a049c0539bb897130692502634f9b837cd2093aed0ebcd9f29c655b6",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "paper sheet, newspaper, envelope or print publication",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Paper:capture-block-038",
+  "group": "RealWaste:Paper:capture-block-038"
+ },
+ {
+  "category": "Paper",
+  "source": "Bangladesh recyclable waste, Zenodo 22043339",
+  "source_id": "img-20250403-wa0161",
+  "physical_group": "field:whatsapp:20250403:13",
+  "path": "vision/.runtime/closedset-data/bangladesh/4221435045048deb25.jpg",
+  "sha256": "456512bde628019b9aab0af5e5628f1adac13c4f29244716b0df49f6a2086c37",
+  "boxes": [
+   [
+    0.070625,
+    0.146875,
+    0.933125,
+    0.81625
+   ]
+  ],
+  "source_box_classes": [
+   "Paper"
+  ],
+  "subtype": "paper sheet, paperboard or packaging",
+  "source_label": "Paper",
+  "source_page": "https://doi.org/10.5281/zenodo.22043339",
+  "url": "https://zenodo.org/api/records/22043339/files/bangladesh_recyclable_waste_dataset.zip/content",
+  "source_archive_sha256": "889d8d8fcae34a78777b24ed5ae15cce3e10a0aa122daa5839b6cfe9c532b43e",
+  "archive_member": "bangladesh_recyclable_waste_dataset/data_canonical_75-15-10/train/images/IMG-20250403-WA0161_jpg.rf.a553257d60e890c93ff5afadc045dfac.jpg",
+  "annotation_member": "bangladesh_recyclable_waste_dataset/data_canonical_75-15-10/train/labels/IMG-20250403-WA0161_jpg.rf.a553257d60e890c93ff5afadc045dfac.txt",
+  "split": "train",
+  "source_split": "canonical/train",
+  "license": "CC BY 4.0",
+  "creator": "Shazzad Hossain Mazumder",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "review_number": 133,
+  "group": "field:whatsapp:20250403:13"
+ },
+ {
+  "category": "Paper",
+  "source": "Bangladesh recyclable waste, Zenodo 22043339",
+  "source_id": "img-20250403-wa0165",
+  "physical_group": "field:whatsapp:20250403:13",
+  "path": "vision/.runtime/closedset-data/bangladesh/c2e80a3d5267a75579.jpg",
+  "sha256": "7c04ca1549a38c29c4d25083b15d7c66eb70e54c3383d860b0100ed81ad1e3c3",
+  "boxes": [
+   [
+    0.275625,
+    0.226875,
+    0.8575,
+    0.793125
+   ]
+  ],
+  "source_box_classes": [
+   "Paper"
+  ],
+  "subtype": "paper sheet, paperboard or packaging",
+  "source_label": "Paper",
+  "source_page": "https://doi.org/10.5281/zenodo.22043339",
+  "url": "https://zenodo.org/api/records/22043339/files/bangladesh_recyclable_waste_dataset.zip/content",
+  "source_archive_sha256": "889d8d8fcae34a78777b24ed5ae15cce3e10a0aa122daa5839b6cfe9c532b43e",
+  "archive_member": "bangladesh_recyclable_waste_dataset/data_canonical_75-15-10/train/images/IMG-20250403-WA0165_jpg.rf.86a4569c97cd8861862958025c5f6379.jpg",
+  "annotation_member": "bangladesh_recyclable_waste_dataset/data_canonical_75-15-10/train/labels/IMG-20250403-WA0165_jpg.rf.86a4569c97cd8861862958025c5f6379.txt",
+  "split": "train",
+  "source_split": "canonical/train",
+  "license": "CC BY 4.0",
+  "creator": "Shazzad Hossain Mazumder",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "review_number": 51,
+  "group": "field:whatsapp:20250403:13"
+ },
+ {
+  "category": "Paper",
+  "source": "Bangladesh recyclable waste, Zenodo 22043339",
+  "source_id": "img-20250403-wa0167",
+  "physical_group": "field:whatsapp:20250403:13",
+  "path": "vision/.runtime/closedset-data/bangladesh/06037a3c5c134d1a9f.jpg",
+  "sha256": "dd8f5a217109f58b53f07fea44e06595946ad7dd9205fba20305e082ba5f2ab1",
+  "boxes": [
+   [
+    0.216875,
+    0.121875,
+    0.79875,
+    0.805625
+   ]
+  ],
+  "source_box_classes": [
+   "Paper"
+  ],
+  "subtype": "paper sheet, paperboard or packaging",
+  "source_label": "Paper",
+  "source_page": "https://doi.org/10.5281/zenodo.22043339",
+  "url": "https://zenodo.org/api/records/22043339/files/bangladesh_recyclable_waste_dataset.zip/content",
+  "source_archive_sha256": "889d8d8fcae34a78777b24ed5ae15cce3e10a0aa122daa5839b6cfe9c532b43e",
+  "archive_member": "bangladesh_recyclable_waste_dataset/data_canonical_75-15-10/train/images/IMG-20250403-WA0167_jpg.rf.f114b8a2b66e2eb2859b0136714fd7f8.jpg",
+  "annotation_member": "bangladesh_recyclable_waste_dataset/data_canonical_75-15-10/train/labels/IMG-20250403-WA0167_jpg.rf.f114b8a2b66e2eb2859b0136714fd7f8.txt",
+  "split": "train",
+  "source_split": "canonical/train",
+  "license": "CC BY 4.0",
+  "creator": "Shazzad Hossain Mazumder",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "review_number": 217,
+  "group": "field:whatsapp:20250403:13"
+ },
+ {
+  "category": "Paper",
+  "source": "Bangladesh recyclable waste, Zenodo 22043339",
+  "source_id": "img-20250403-wa0160",
+  "physical_group": "field:whatsapp:20250403:13",
+  "path": "vision/.runtime/closedset-data/bangladesh/88f63af13a103a4101.jpg",
+  "sha256": "4703b1ac09b34502af7ff5e2612ce9ad277c29be74a4aac383f016da6e2bcd9f",
+  "boxes": [
+   [
+    0.2675,
+    0.335625,
+    0.855,
+    0.760625
+   ]
+  ],
+  "source_box_classes": [
+   "Paper"
+  ],
+  "subtype": "paper sheet, paperboard or packaging",
+  "source_label": "Paper",
+  "source_page": "https://doi.org/10.5281/zenodo.22043339",
+  "url": "https://zenodo.org/api/records/22043339/files/bangladesh_recyclable_waste_dataset.zip/content",
+  "source_archive_sha256": "889d8d8fcae34a78777b24ed5ae15cce3e10a0aa122daa5839b6cfe9c532b43e",
+  "archive_member": "bangladesh_recyclable_waste_dataset/data_canonical_75-15-10/train/images/IMG-20250403-WA0160_jpg.rf.fda98caa831e468e99a2af65c6d15735.jpg",
+  "annotation_member": "bangladesh_recyclable_waste_dataset/data_canonical_75-15-10/train/labels/IMG-20250403-WA0160_jpg.rf.fda98caa831e468e99a2af65c6d15735.txt",
+  "split": "train",
+  "source_split": "canonical/train",
+  "license": "CC BY 4.0",
+  "creator": "Shazzad Hossain Mazumder",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "review_number": 245,
+  "group": "field:whatsapp:20250403:13"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-boxes/7dc04a2b45f08c98.jpg",
+  "category": "Paper",
+  "source": "Open Images",
+  "source_id": "7dc04a2b45f08c98",
+  "physical_group": "oi-photographer:charleskremenak",
+  "group": "oi-7dc04a2b45f08c98",
+  "subtype": "book",
+  "boxes": [
+   [
+    0.55,
+    0.7725,
+    0.843125,
+    0.960833
+   ]
+  ],
+  "sha256": "60c3d458a6d1031ed15e2af9f08b1c1cb0b1a119a8a7ea6eaf442531f7fa2b20",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/7dc04a2b45f08c98.jpg",
+  "landing_url": "https://www.flickr.com/photos/charleskremenak/21096188439",
+  "flickr_id": "21096188439",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "author": "Charles Kremenak",
+  "original_md5": "BPmSoX5gPz/JLIAm+6oOsQ=="
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-boxes/f92a0b01360d98ed.jpg",
+  "category": "Paper",
+  "source": "Open Images",
+  "source_id": "f92a0b01360d98ed",
+  "physical_group": "oi-photographer:indiebandswithamission",
+  "group": "oi-f92a0b01360d98ed",
+  "subtype": "paper envelope",
+  "boxes": [
+   [
+    0.074219,
+    0.123047,
+    0.78776,
+    0.873047
+   ]
+  ],
+  "sha256": "a29fd06ae7f860f2e91ea0266235d14eb4baf89ec42661cb23be7f3adaf303b4",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/f92a0b01360d98ed.jpg",
+  "landing_url": "https://www.flickr.com/photos/indiebandswithamission/4065272856",
+  "flickr_id": "4065272856",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "author": "Indie Bands With a Mission",
+  "original_md5": "iTWl7x4nMuw9N4lQGjAjjQ=="
+ },
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-cardboard_405",
+  "source_label": "Cardboard",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Cardboard/Cardboard_405.jpg",
+  "git_blob": "3cdde10e42deca9be85790b5f02ac5d8643873d1",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-cardboard_405.jpg",
+  "sha256": "b05361250879885b9080ec8d2120b4c9780a42103823b35a709634d9033ee9a8",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "cardboard box, carton or paperboard packaging",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Cardboard:capture-block-040",
+  "group": "RealWaste:Cardboard:capture-block-040"
+ },
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-cardboard_409",
+  "source_label": "Cardboard",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Cardboard/Cardboard_409.jpg",
+  "git_blob": "321915679a12557348bb88a0e74a530f5cc72a7a",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-cardboard_409.jpg",
+  "sha256": "4a637bce7d37ad5a913d34d03edddb26a3ceee83bd468df5c556286efcb80604",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "cardboard box, carton or paperboard packaging",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Cardboard:capture-block-040",
+  "group": "RealWaste:Cardboard:capture-block-040"
+ },
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-cardboard_403",
+  "source_label": "Cardboard",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Cardboard/Cardboard_403.jpg",
+  "git_blob": "09ccc6534b8805ce665db16ac6cc082c1b8c3762",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-cardboard_403.jpg",
+  "sha256": "74feb177c17316eb0736f6154db3fb908e10e463c941fda575d790482016a916",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "cardboard box, carton or paperboard packaging",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Cardboard:capture-block-040",
+  "group": "RealWaste:Cardboard:capture-block-040"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-boxes/acba6e992dac2a63.jpg",
+  "category": "Paper",
+  "source": "Open Images",
+  "source_id": "acba6e992dac2a63",
+  "physical_group": "oi-photographer:hanne_exurban",
+  "group": "oi-acba6e992dac2a63",
+  "subtype": "paper envelope",
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    0.999375,
+    0.999158
+   ]
+  ],
+  "sha256": "dd8105b1d615d9c9271412e36b481578d6adf3d377e8c480eb9e0b4f6e7541d4",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/acba6e992dac2a63.jpg",
+  "landing_url": "https://www.flickr.com/photos/hanne_exurban/4222488907",
+  "flickr_id": "4222488907",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "author": "H.Adam",
+  "original_md5": "hWDDmmasQMgOS6z7FgcFDA=="
+ },
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-cardboard_412",
+  "source_label": "Cardboard",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Cardboard/Cardboard_412.jpg",
+  "git_blob": "db6fd52f8914902af232b3f76cec3f624156a776",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-cardboard_412.jpg",
+  "sha256": "ed47200a337da79d3f8a22e2a1b6d1c2a7e479863bf55e2f74ed29ec06691d99",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "cardboard box, carton or paperboard packaging",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Cardboard:capture-block-041",
+  "group": "RealWaste:Cardboard:capture-block-041"
+ },
+ {
+  "category": "Paper",
+  "source": "RealWaste",
+  "source_id": "realwaste-cardboard_417",
+  "source_label": "Cardboard",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Cardboard/Cardboard_417.jpg",
+  "git_blob": "863d480d2859dcdca176f4dbcb34ea53961bcbe8",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-cardboard_417.jpg",
+  "sha256": "943d8a96be9d5869086ad2c8055c3cec6b5450bdb21ca7862392e3447752563f",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "cardboard box, carton or paperboard packaging",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Cardboard:capture-block-041",
+  "group": "RealWaste:Cardboard:capture-block-041"
+ },
+ {
+  "source_id": "1d50b92a8efe5e5d",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:jooon",
+  "source_page": "https://www.flickr.com/photos/jooon/853053992",
+  "creator": "Jon \u00c5slund",
+  "source_url": "https://c6.staticflickr.com/2/1179/853053992_fd5ba069a5_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/1d50b92a8efe5e5d.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Fyra sm\u00e5 l\u00e4tt\u00f6l",
+  "boxes": [
+   [
+    0.163125,
+    0.1725,
+    0.4175,
+    0.829167
+   ],
+   [
+    0.36875,
+    0.223333,
+    0.675625,
+    0.968333
+   ],
+   [
+    0.409375,
+    0.14,
+    0.62,
+    0.243333
+   ],
+   [
+    0.633125,
+    0.165833,
+    0.885,
+    0.830833
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/1d50b92a8efe5e5d.jpg",
+  "sha256": "30a7ab36ca6f927451883075a3da58e747075ace81d94c12d3b7db9db53203e8",
+  "size": [
+   1024,
+   768
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/jooon/",
+  "phash": "e89f5455232aaae5",
+  "target_phash": "ca8fed4c79711630"
+ },
+ {
+  "source_id": "8645ebf79093f187",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:carlos-pacheco",
+  "source_page": "https://www.flickr.com/photos/carlos-pacheco/16272693284",
+  "creator": "Carlos Pacheco",
+  "source_url": "https://farm8.staticflickr.com/7631/16272693284_4f5d3e040c_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/8645ebf79093f187.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Black and Blue Cold Coffee",
+  "boxes": [
+   [
+    0.176667,
+    0.25375,
+    0.761667,
+    0.954375
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/8645ebf79093f187.jpg",
+  "sha256": "0cba3e5f13fe5db91429c7162a32fc9e2c1eb35390cbb71d993e948fe61ded5a",
+  "size": [
+   768,
+   1024
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/carlos-pacheco/",
+  "phash": "cf1031e3f08a95af",
+  "target_phash": "ce1e396377c2a486"
+ },
+ {
+  "source_id": "230c632c9900df3d",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:xopherbrown",
+  "source_page": "https://www.flickr.com/photos/xopherbrown/9336013024",
+  "creator": "Christopher Brown",
+  "source_url": "https://c6.staticflickr.com/6/5496/9336013024_2155cd7a7a_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/230c632c9900df3d.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Nerd HQ 2013 - Waldo cosplayer",
+  "boxes": [
+   [
+    0.450094,
+    0.72,
+    0.607345,
+    0.98125
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/230c632c9900df3d.jpg",
+  "sha256": "c73a2c83b0d6c3d8179c8d8acd06bf87daa036b94c6a811e6e978a0577c90fce",
+  "size": [
+   680,
+   1024
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/xopherbrown/",
+  "phash": "e1b691d30f895395",
+  "target_phash": "9c62339c6a95f199"
+ },
+ {
+  "source_id": "88a69d618a50fc65",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:47514124@N02",
+  "source_page": "https://www.flickr.com/photos/47514124@N02/7048239351",
+  "creator": "Geoffrey Franklin",
+  "source_url": "https://farm6.staticflickr.com/7218/7048239351_0d23b297b9_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/88a69d618a50fc65.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Walnut Studiolo",
+  "boxes": [
+   [
+    0.431,
+    0.197289,
+    0.669,
+    0.89759
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/88a69d618a50fc65.jpg",
+  "sha256": "85f52328e4486f9097e7f7cd64580193508f9d2ec7f8569316a1096dba7c2f95",
+  "size": [
+   1024,
+   680
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/47514124@N02/",
+  "phash": "c3f31716562e2a2b",
+  "target_phash": "df8284afb76cc094"
+ },
+ {
+  "source_id": "46d41d4a5d2af0c7",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "food or pantry can",
+  "physical_group": "oi-photographer:borderlys",
+  "source_page": "https://www.flickr.com/photos/borderlys/3900767971",
+  "creator": "Lisa Cyr",
+  "source_url": "https://farm8.staticflickr.com/3496/3900767971_ee3ac47c6b_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/46d41d4a5d2af0c7.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Canned fish \u00e0 la Andy Warhol",
+  "boxes": [
+   [
+    0.145313,
+    0.806565,
+    0.183594,
+    0.847597
+   ],
+   [
+    0.149219,
+    0.705744,
+    0.203125,
+    0.754982
+   ],
+   [
+    0.15,
+    0.665885,
+    0.223438,
+    0.716295
+   ],
+   [
+    0.175781,
+    0.815944,
+    0.241406,
+    0.871043
+   ],
+   [
+    0.177344,
+    0.770223,
+    0.245312,
+    0.830012
+   ],
+   [
+    0.177344,
+    0.723329,
+    0.249219,
+    0.77374
+   ],
+   [
+    0.201562,
+    0.853458,
+    0.246875,
+    0.948417
+   ],
+   [
+    0.201562,
+    0.943728,
+    0.258594,
+    0.998828
+   ],
+   [
+    0.21875,
+    0.576788,
+    0.280469,
+    0.615475
+   ],
+   [
+    0.21875,
+    0.671747,
+    0.280469,
+    0.713951
+   ],
+   [
+    0.223438,
+    0.622509,
+    0.284375,
+    0.665885
+   ],
+   [
+    0.233594,
+    0.713951,
+    0.280469,
+    0.756155
+   ],
+   [
+    0.244531,
+    0.895662,
+    0.304688,
+    0.981243
+   ],
+   [
+    0.246875,
+    0.806565,
+    0.351562,
+    0.903869
+   ],
+   [
+    0.255469,
+    0.568581,
+    0.316406,
+    0.615475
+   ],
+   [
+    0.28125,
+    0.710434,
+    0.326562,
+    0.756155
+   ],
+   [
+    0.28125,
+    0.622509,
+    0.328125,
+    0.669402
+   ],
+   [
+    0.290625,
+    0.934349,
+    0.344531,
+    0.998828
+   ],
+   [
+    0.300781,
+    0.82415,
+    0.403125,
+    0.948417
+   ],
+   [
+    0.322656,
+    0.651817,
+    0.371875,
+    0.725674
+   ],
+   [
+    0.322656,
+    0.708089,
+    0.373437,
+    0.794842
+   ],
+   [
+    0.324219,
+    0.576788,
+    0.3875,
+    0.661196
+   ],
+   [
+    0.348437,
+    0.85932,
+    0.465625,
+    0.970692
+   ],
+   [
+    0.366406,
+    0.737397,
+    0.429688,
+    0.815944
+   ],
+   [
+    0.369531,
+    0.671747,
+    0.425,
+    0.743259
+   ],
+   [
+    0.373437,
+    0.592028,
+    0.427344,
+    0.672919
+   ],
+   [
+    0.407813,
+    0.898007,
+    0.532812,
+    0.998828
+   ],
+   [
+    0.421094,
+    0.528722,
+    0.46875,
+    0.567409
+   ],
+   [
+    0.421875,
+    0.473623,
+    0.46875,
+    0.526377
+   ],
+   [
+    0.421875,
+    0.684642,
+    0.480469,
+    0.77374
+   ],
+   [
+    0.423438,
+    0.400938,
+    0.469531,
+    0.466588
+   ],
+   [
+    0.425,
+    0.749121,
+    0.484375,
+    0.847597
+   ],
+   [
+    0.425,
+    0.615475,
+    0.485156,
+    0.699883
+   ],
+   [
+    0.427344,
+    0.538101,
+    0.491406,
+    0.63306
+   ],
+   [
+    0.469531,
+    0.466588,
+    0.524219,
+    0.545135
+   ],
+   [
+    0.472656,
+    0.40211,
+    0.532812,
+    0.470105
+   ],
+   [
+    0.476562,
+    0.776084,
+    0.564062,
+    0.882767
+   ],
+   [
+    0.480469,
+    0.705744,
+    0.566406,
+    0.799531
+   ],
+   [
+    0.482812,
+    0.638921,
+    0.574219,
+    0.728019
+   ],
+   [
+    0.486719,
+    0.545135,
+    0.598437,
+    0.63306
+   ],
+   [
+    0.504687,
+    0.344666,
+    0.557813,
+    0.410317
+   ],
+   [
+    0.50625,
+    0.240328,
+    0.553906,
+    0.297773
+   ],
+   [
+    0.508594,
+    0.303634,
+    0.55625,
+    0.356389
+   ],
+   [
+    0.525,
+    0.475967,
+    0.592188,
+    0.549824
+   ],
+   [
+    0.528125,
+    0.4068,
+    0.592188,
+    0.478312
+   ],
+   [
+    0.553906,
+    0.341149,
+    0.610156,
+    0.407972
+   ],
+   [
+    0.554688,
+    0.228605,
+    0.613281,
+    0.297773
+   ],
+   [
+    0.55625,
+    0.288394,
+    0.610156,
+    0.3517
+   ],
+   [
+    0.560156,
+    0.820633,
+    0.679688,
+    0.916764
+   ],
+   [
+    0.5625,
+    0.73857,
+    0.685156,
+    0.827667
+   ],
+   [
+    0.564062,
+    0.636577,
+    0.679688,
+    0.735053
+   ],
+   [
+    0.584375,
+    0.545135,
+    0.653906,
+    0.618992
+   ],
+   [
+    0.584375,
+    0.484174,
+    0.657812,
+    0.561547
+   ],
+   [
+    0.589844,
+    0.4068,
+    0.661719,
+    0.484174
+   ],
+   [
+    0.605469,
+    0.344666,
+    0.661719,
+    0.413834
+   ],
+   [
+    0.605469,
+    0.279015,
+    0.669531,
+    0.3517
+   ],
+   [
+    0.610156,
+    0.222743,
+    0.671875,
+    0.290739
+   ],
+   [
+    0.635938,
+    0.180539,
+    0.6875,
+    0.237984
+   ],
+   [
+    0.639063,
+    0.075029,
+    0.696875,
+    0.143025
+   ],
+   [
+    0.641406,
+    0.130129,
+    0.696875,
+    0.193435
+   ],
+   [
+    0.653125,
+    0.491208,
+    0.76875,
+    0.561547
+   ],
+   [
+    0.655469,
+    0.56272,
+    0.7625,
+    0.650645
+   ],
+   [
+    0.657031,
+    0.416178,
+    0.76875,
+    0.491208
+   ],
+   [
+    0.667188,
+    0.345838,
+    0.735156,
+    0.407972
+   ],
+   [
+    0.667188,
+    0.273154,
+    0.738281,
+    0.345838
+   ],
+   [
+    0.667969,
+    0.214537,
+    0.738281,
+    0.280188
+   ],
+   [
+    0.691406,
+    0.119578,
+    0.754687,
+    0.184056
+   ],
+   [
+    0.692969,
+    0.174678,
+    0.754687,
+    0.220399
+   ],
+   [
+    0.695312,
+    0.848769,
+    0.841406,
+    0.998828
+   ],
+   [
+    0.696875,
+    0.059789,
+    0.754687,
+    0.127784
+   ],
+   [
+    0.703125,
+    0.694021,
+    0.865625,
+    0.868699
+   ],
+   [
+    0.736719,
+    0.350528,
+    0.829687,
+    0.410317
+   ],
+   [
+    0.738281,
+    0.205158,
+    0.838281,
+    0.280188
+   ],
+   [
+    0.738281,
+    0.279015,
+    0.838281,
+    0.344666
+   ],
+   [
+    0.754687,
+    0.169988,
+    0.841406,
+    0.220399
+   ],
+   [
+    0.754687,
+    0.098476,
+    0.845312,
+    0.169988
+   ],
+   [
+    0.75625,
+    0.044549,
+    0.847656,
+    0.113716
+   ],
+   [
+    0.819531,
+    0.42204,
+    0.958594,
+    0.555686
+   ],
+   [
+    0.820312,
+    0.543962,
+    0.960938,
+    0.692849
+   ],
+   [
+    0.8375,
+    0.717468,
+    0.999219,
+    0.926143
+   ],
+   [
+    0.839844,
+    0.901524,
+    0.999219,
+    0.998828
+   ],
+   [
+    0.925,
+    0.174678,
+    0.999219,
+    0.305979
+   ],
+   [
+    0.925,
+    0.297773,
+    0.999219,
+    0.413834
+   ],
+   [
+    0.948438,
+    0.561547,
+    0.999219,
+    0.716295
+   ],
+   [
+    0.951563,
+    0.425557,
+    0.999219,
+    0.561547
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/46d41d4a5d2af0c7.jpg",
+  "sha256": "3d58264fa69541053382108d1187d67e46b9721de4528a810f494cdbf7e55322",
+  "size": [
+   1024,
+   682
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/borderlys/",
+  "phash": "9a32662d19dd938b",
+  "target_phash": "97e86989fc6cc183"
+ },
+ {
+  "source_id": "3328423ce1d575d3",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:borderlys",
+  "source_page": "https://www.flickr.com/photos/borderlys/517329404",
+  "creator": "Lisa Cyr",
+  "source_url": "https://farm4.staticflickr.com/213/517329404_352b8e4b85_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/3328423ce1d575d3.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Dali",
+  "boxes": [
+   [
+    0.221094,
+    0.749121,
+    0.342187,
+    0.996483
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/3328423ce1d575d3.jpg",
+  "sha256": "682a33a9c4fcfde1fdcdc05a076e22604e9c6282c424a66bbdb0488e04fbf70b",
+  "size": [
+   1024,
+   682
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/borderlys/",
+  "phash": "b53b18ccc2ec9c66",
+  "target_phash": "c93627e5702eb272"
+ },
+ {
+  "source_id": "a335bb2d0d89d241",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:cbaugh",
+  "source_page": "https://www.flickr.com/photos/cbaugh/7190962182",
+  "creator": "Christy",
+  "source_url": "https://farm2.staticflickr.com/7230/7190962182_cca3f1eb2a_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/a335bb2d0d89d241.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Untitled",
+  "boxes": [
+   [
+    0.348463,
+    0.785156,
+    0.50366,
+    0.984375
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/a335bb2d0d89d241.jpg",
+  "sha256": "8a1b74bad09d2fa142af9073b2721f37aad22f5c0cb68f7140b9a4cc36c70cc2",
+  "size": [
+   683,
+   1024
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/cbaugh/",
+  "phash": "94f35e57494a6a2c",
+  "target_phash": "86cb292d729ae9d2"
+ },
+ {
+  "source_id": "83c9d4b1951ca767",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:opie",
+  "source_page": "https://www.flickr.com/photos/opie/3680289216",
+  "creator": "theopie",
+  "source_url": "https://farm8.staticflickr.com/2460/3680289216_418c80f215_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/83c9d4b1951ca767.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "IMG_0615",
+  "boxes": [
+   [
+    0.755,
+    0.836667,
+    0.874375,
+    0.999167
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/83c9d4b1951ca767.jpg",
+  "sha256": "08607a2706821b0d4ba0ce884c795096d46434cff55c21c5a3027b0564b785d3",
+  "size": [
+   1024,
+   768
+  ],
+  "split": "val",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/opie/",
+  "phash": "936bce3c714f4306",
+  "target_phash": "cf386e83d46b2097"
+ },
+ {
+  "source_id": "74aaafad970c1fb4",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:seno",
+  "source_page": "https://www.flickr.com/photos/seno/4401961916",
+  "creator": "jarito",
+  "source_url": "https://farm5.staticflickr.com/2725/4401961916_7af06dfd98_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/74aaafad970c1fb4.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "IMG_1387",
+  "boxes": [
+   [
+    0.144375,
+    0.408333,
+    0.306875,
+    0.5475
+   ],
+   [
+    0.348125,
+    0.7475,
+    0.488125,
+    0.999167
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/74aaafad970c1fb4.jpg",
+  "sha256": "2b4ed0ee812263e3e643ae536b0b7c373bb4ae686a9ffa5376f3aecc9d77e5cd",
+  "size": [
+   1024,
+   768
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/seno/",
+  "phash": "e2f9ce08939f3126",
+  "target_phash": "d7222f797a9c8c30"
+ },
+ {
+  "source_id": "d6248f49494a911b",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:jolives",
+  "source_page": "https://www.flickr.com/photos/jolives/3117916653",
+  "creator": "Joel Olives",
+  "source_url": "https://c4.staticflickr.com/4/3131/3117916653_6ed638b176_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/d6248f49494a911b.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "New Can",
+  "boxes": [
+   [
+    0.159375,
+    0.417367,
+    0.35125,
+    0.961718
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/d6248f49494a911b.jpg",
+  "sha256": "fe4302969304e98242e79d0b64c4b19fdaf23c24193fda8d81495371553d0446",
+  "size": [
+   1024,
+   685
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/jolives/",
+  "phash": "9ee1633e0ceb08dc",
+  "target_phash": "bcc3c2d8676552b4"
+ },
+ {
+  "source_id": "5bd1f9aff8be55a4",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:purpleslog",
+  "source_page": "https://www.flickr.com/photos/purpleslog/4982495165/",
+  "creator": "Purple Slog",
+  "source_url": "https://farm5.staticflickr.com/4110/4982495165_9f4dff276b_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/5bd1f9aff8be55a4.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Productivity Tools",
+  "boxes": [
+   [
+    0.12,
+    0.306667,
+    0.301875,
+    0.666667
+   ],
+   [
+    0.525625,
+    0.1925,
+    0.724375,
+    0.5575
+   ],
+   [
+    0.760625,
+    0.290833,
+    0.930625,
+    0.5575
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/5bd1f9aff8be55a4.jpg",
+  "sha256": "71e228b50f3e66eca72f20153ddbe582ce573735e0ccc3fa537f16c4bf6f4421",
+  "size": [
+   1024,
+   768
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/purpleslog/",
+  "phash": "874e76327171531b",
+  "target_phash": "d77b2b3221338257"
+ },
+ {
+  "source_id": "1336a1d37891b02e",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:gonmi",
+  "source_page": "https://www.flickr.com/photos/gonmi/15594996262",
+  "creator": "Nacho",
+  "source_url": "https://c7.staticflickr.com/6/5614/15594996262_d059fbc60a_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/1336a1d37891b02e.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Cerveza",
+  "boxes": [
+   [
+    0.098333,
+    0.055,
+    0.449167,
+    0.899375
+   ],
+   [
+    0.404167,
+    0.02625,
+    0.8875,
+    0.97625
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/1336a1d37891b02e.jpg",
+  "sha256": "e303e24983d695027881b7107bdec66bc51e2b22c34b5691f60c7431dddebbea",
+  "size": [
+   768,
+   1024
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/gonmi/",
+  "phash": "efab83c1d9c324c4",
+  "target_phash": "afaadcd4c4cc10f1"
+ },
+ {
+  "source_id": "5bb6a16b2c9cad56",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:gonmi",
+  "source_page": "https://www.flickr.com/photos/gonmi/15408377637",
+  "creator": "Nacho",
+  "source_url": "https://farm7.staticflickr.com/3949/15408377637_c1ba890584_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/5bb6a16b2c9cad56.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Cerveza",
+  "boxes": [
+   [
+    0.0,
+    0.15625,
+    0.494167,
+    0.820625
+   ],
+   [
+    0.485833,
+    0.16625,
+    0.999167,
+    0.86125
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/5bb6a16b2c9cad56.jpg",
+  "sha256": "a9f9aa3f9b35b513f02c5da003deca819510aafff129fec74e72c4e81fbc3ad2",
+  "size": [
+   768,
+   1024
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/gonmi/",
+  "phash": "b9d3c7cd0e32b224",
+  "target_phash": "84c4b8f06b8f8f17"
+ },
+ {
+  "source_id": "b3bbf7d7df7836c3",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal beverage can",
+  "physical_group": "oi-photographer:gonmi",
+  "source_page": "https://www.flickr.com/photos/gonmi/14004272801",
+  "creator": "Nacho",
+  "source_url": "https://farm4.staticflickr.com/2913/14004272801_fc79bc0d41_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/b3bbf7d7df7836c3.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Pepsi",
+  "boxes": [
+   [
+    0.66,
+    0.098333,
+    0.885,
+    0.591667
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/b3bbf7d7df7836c3.jpg",
+  "sha256": "86925e8d08dea681399b2b163203ffea90fabd0b70bc0fd6ccc12f07cd223d12",
+  "size": [
+   1024,
+   768
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/gonmi/",
+  "phash": "8c1ef8c5472e9875",
+  "target_phash": "8d5ab02753752cec"
+ },
+ {
+  "source_id": "a42f3e8a312cabd5",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:gonmi",
+  "source_page": "https://www.flickr.com/photos/gonmi/6601531099",
+  "creator": "Nacho",
+  "source_url": "https://farm6.staticflickr.com/7165/6601531099_64d6c8d977_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/a42f3e8a312cabd5.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Diasin",
+  "boxes": [
+   [
+    0.124167,
+    0.153333,
+    0.424167,
+    0.785556
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/a42f3e8a312cabd5.jpg",
+  "sha256": "94cb2bd0838d8a36b134be448ca5420f891b22ea012eeb4d8c6445013f1f45af",
+  "size": [
+   1024,
+   768
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/gonmi/",
+  "phash": "91916e2f1b6cf0d8",
+  "target_phash": "c6c31c3c3961e5e6"
+ },
+ {
+  "source_id": "4dad48b6eee99c6a",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:36749444@N06",
+  "source_page": "https://www.flickr.com/photos/36749444@N06/17331085835",
+  "creator": "Kanesue",
+  "source_url": "https://c3.staticflickr.com/9/8786/17331085835_afaca7b786_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/4dad48b6eee99c6a.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "@hidekawano Huzzah\ud83c\udf7b\uff08\uff3e\uff2f\uff3e\uff09",
+  "boxes": [
+   [
+    0.2125,
+    0.0,
+    0.820312,
+    0.998438
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/4dad48b6eee99c6a.jpg",
+  "sha256": "78b4cddfb8c861484afa53360e19142900c2d536a20cdbcdc831944ac7d9fed2",
+  "size": [
+   1024,
+   1024
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/36749444@N06/",
+  "phash": "d4099f3dbce1a245",
+  "target_phash": "9d8a802fafeaf2c0"
+ },
+ {
+  "source_id": "396c460278e350a0",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:dps",
+  "source_page": "https://www.flickr.com/photos/dps/411774291",
+  "creator": "David Singleton",
+  "source_url": "https://farm1.staticflickr.com/169/411774291_3918ec9839_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/396c460278e350a0.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Barqs in London",
+  "boxes": [
+   [
+    0.477432,
+    0.0275,
+    0.959949,
+    0.97625
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/396c460278e350a0.jpg",
+  "sha256": "b43757c06f69836c73378898ac2c80d54483829a08d6668abc736df19e7c487f",
+  "size": [
+   1007,
+   1024
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/dps/",
+  "phash": "c67c1f0819263b3f",
+  "target_phash": "f8738169a339870f"
+ },
+ {
+  "source_id": "029e547c415d8362",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal beverage can",
+  "physical_group": "oi-photographer:dsf",
+  "source_page": "https://www.flickr.com/photos/dsf/89864379",
+  "creator": "Darren Foreman",
+  "source_url": "https://farm3.staticflickr.com/29/89864379_d7cae025a4_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/029e547c415d8362.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "polish beer cans",
+  "boxes": [
+   [
+    0.770625,
+    0.523333,
+    0.9175,
+    0.964167
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/029e547c415d8362.jpg",
+  "sha256": "1b694dcbd66babdb3b1c292b9adbe2d995453ae60c8cbdcd4b8b343cb110df52",
+  "size": [
+   1024,
+   768
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/dsf/",
+  "phash": "828799417ff4a713",
+  "target_phash": "8f45f45aa076db12"
+ },
+ {
+  "source_id": "480efc0a5f46be42",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal beverage can",
+  "physical_group": "oi-photographer:dsf",
+  "source_page": "https://www.flickr.com/photos/dsf/3916771777",
+  "creator": "Darren Foreman",
+  "source_url": "https://farm3.staticflickr.com/2573/3916771777_0a17a4fcef_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/480efc0a5f46be42.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "Thai Diet Coke",
+  "boxes": [
+   [
+    0.373125,
+    0.0,
+    0.76375,
+    0.868333
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/480efc0a5f46be42.jpg",
+  "sha256": "743a1eb76569a94ba9f254d30708c8765a7a962242ce30395e55c3daf79a5e91",
+  "size": [
+   1024,
+   768
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/dsf/",
+  "phash": "e523998c95db9926",
+  "target_phash": "ed3ecbc1a8d8c930"
+ },
+ {
+  "source_id": "bec1ad022988cd54",
+  "source": "Open Images",
+  "source_label": "Tin can",
+  "source_mid": "/m/02jnhm",
+  "category": "Can",
+  "subtype": "metal drink or food can",
+  "physical_group": "oi-photographer:dsf",
+  "source_page": "https://www.flickr.com/photos/dsf/7979061",
+  "creator": "Darren Foreman",
+  "source_url": "https://farm5.staticflickr.com/6/7979061_9eba943927_o.jpg",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/bec1ad022988cd54.jpg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "title": "00000000_G.jpg",
+  "boxes": [
+   [
+    0.144886,
+    0.045139,
+    0.482955,
+    0.888889
+   ],
+   [
+    0.477273,
+    0.090278,
+    0.860795,
+    0.913194
+   ]
+  ],
+  "path": "vision/.runtime/closedset-data/can/openimages/bec1ad022988cd54.jpg",
+  "sha256": "fd753de013af9cd04d6e0c94a11a40635b6c643c5eaec12175310a30c19ab00c",
+  "size": [
+   1024,
+   838
+  ],
+  "split": "train",
+  "review": "Source Tin can boxes, largest target visually reviewed as a physical metal can.",
+  "group": "openimages-author:https://www.flickr.com/people/dsf/",
+  "phash": "86dd5b0b290724f7",
+  "target_phash": "ddf64e4920a9339a"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_443",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_443.jpg",
+  "git_blob": "3a7fd3cbeda1a540e4e61647ce3c9b9ff978474f",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_443.jpg",
+  "sha256": "05583a6c560a645e2ca061f54382c37f0ea7808de90e8bb43493b038cfe56ff3",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "rigid plastic packaging or container",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-044",
+  "group": "RealWaste:Plastic:capture-block-044"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_444",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_444.jpg",
+  "git_blob": "6f2d9b504bc569c9ff37fe4735b56c182caf6294",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_444.jpg",
+  "sha256": "348d65680927a4350a97d0178aa3e77da41a6b5ac928db2543c7e4ef69c262ca",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "rigid plastic packaging or container",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-044",
+  "group": "RealWaste:Plastic:capture-block-044"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_445",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_445.jpg",
+  "git_blob": "dd632022600879a64947cef8f99e52475e41f2d1",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_445.jpg",
+  "sha256": "f6b4b78246c9b037a4eb220a01bb0cc2c4def5d6129091b02bd877af5983f1cf",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "bottle or jug",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-044",
+  "group": "RealWaste:Plastic:capture-block-044"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_421",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_421.jpg",
+  "git_blob": "29ec7345c523a81bcf677649bb0a967036ea5d28",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_421.jpg",
+  "sha256": "37837b7ccd7cd74811fa0e986128fc8dcbb6ac2eb5688402dde5b92a4c99ca58",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "bottle or jug",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-042",
+  "group": "RealWaste:Plastic:capture-block-042"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_427",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_427.jpg",
+  "git_blob": "6a2a466995954d19dd1d138d3213e0d629dc7fd6",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_427.jpg",
+  "sha256": "de9211556cc6c88aa5dcacca64fb06d17480e3dfc0138699c1eaf0d12e5c02ba",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "rigid plastic packaging or container",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-042",
+  "group": "RealWaste:Plastic:capture-block-042"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_429",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_429.jpg",
+  "git_blob": "3fbfabb742b59be50ecbb3e0d8a3c25bcfed41b9",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_429.jpg",
+  "sha256": "8fa48a89890177279d614144eb03d64e2d71e60242a7d8a7ba37349006b0cbee",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "rigid plastic packaging or container",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-042",
+  "group": "RealWaste:Plastic:capture-block-042"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_423",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_423.jpg",
+  "git_blob": "fa5c7b8fb45825e7d49efb433a573627abe4e9ea",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_423.jpg",
+  "sha256": "ccaa8e73665ca8e54b6181911fa5ac286c6c783b99aa17754e179a8fd55487c9",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "rigid plastic packaging or container",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-042",
+  "group": "RealWaste:Plastic:capture-block-042"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-boxes/9e9d47b3dcc9e10c.jpg",
+  "category": "Plastic",
+  "source": "Open Images",
+  "source_id": "9e9d47b3dcc9e10c",
+  "physical_group": "oi-photographer:brendan-c",
+  "group": "oi-9e9d47b3dcc9e10c",
+  "subtype": "plastic bag",
+  "boxes": [
+   [
+    0.30875,
+    0.096667,
+    0.745625,
+    0.9975
+   ]
+  ],
+  "sha256": "69594ca6ea3ab0c068cd7a6675040e7b03c1143dc989857166475cfb07917ab6",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/9e9d47b3dcc9e10c.jpg",
+  "landing_url": "https://www.flickr.com/photos/brendan-c/3849456552",
+  "flickr_id": "3849456552",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "author": "Brendan C",
+  "original_md5": "q23BR6RzbOvqiDyVBa/2DA=="
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_514",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_514.jpg",
+  "git_blob": "b2d2f6c7628fad4b4927fac1865293732cf67662",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_514.jpg",
+  "sha256": "05a3f16c4b91c37fa0b574a8f12c29d9713ef8c7a1a9f0d00b51cce6b8a6a2a3",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "bottle or jug",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-051",
+  "group": "RealWaste:Plastic:capture-block-051"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_512",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_512.jpg",
+  "git_blob": "1d0d058b688d84c5edc59e25c9cd33f0d93ced4c",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_512.jpg",
+  "sha256": "d63eb7d9e38e91c4d4226980eaca572888711d4b6f398e7487f4b8e150321ed4",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "bottle or jug",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-051",
+  "group": "RealWaste:Plastic:capture-block-051"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_517",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_517.jpg",
+  "git_blob": "1520e86dfae393d9e81049ce261ade777e672c55",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_517.jpg",
+  "sha256": "8674e8f13b4829b91c77c4cb75710367133caa04be265cd938f29c0458f23c66",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "bottle or jug",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-051",
+  "group": "RealWaste:Plastic:capture-block-051"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-boxes/a8b17d203d9eea1a.jpg",
+  "category": "Plastic",
+  "source": "Open Images",
+  "source_id": "a8b17d203d9eea1a",
+  "physical_group": "oi-photographer:bakaotaku",
+  "group": "oi-a8b17d203d9eea1a",
+  "subtype": "plastic bag",
+  "boxes": [
+   [
+    0.043333,
+    0.74,
+    0.321667,
+    0.99875
+   ],
+   [
+    0.2,
+    0.4525,
+    0.375,
+    0.65375
+   ],
+   [
+    0.283333,
+    0.7375,
+    0.578333,
+    0.99875
+   ],
+   [
+    0.533333,
+    0.45625,
+    0.708333,
+    0.675
+   ],
+   [
+    0.601667,
+    0.7575,
+    0.916667,
+    0.99875
+   ],
+   [
+    0.766667,
+    0.46625,
+    0.953333,
+    0.6925
+   ]
+  ],
+  "sha256": "67a0ad154681bbe949d3f22360014d6488b15d640bf8cd55823f56c1dcdbdcf8",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/a8b17d203d9eea1a.jpg",
+  "landing_url": "https://www.flickr.com/photos/bakaotaku/8281235434",
+  "flickr_id": "8281235434",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "author": "Charlie",
+  "original_md5": "AhkIHRcEvfEKxoyV5iFlnw=="
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_223",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_223.jpg",
+  "git_blob": "86b52cd6b4c462fbc995b28d632400240877fb66",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_223.jpg",
+  "sha256": "59ee84eb2668c028fa51d49a82f7af6a5a96a103dcfd8a0eb77ef4c82609ae35",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "bottle or jug",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-022",
+  "group": "RealWaste:Plastic:capture-block-022"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_222",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_222.jpg",
+  "git_blob": "da4d74e9e23690bdc532a26e28a0639be447c3f0",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_222.jpg",
+  "sha256": "f8b60ef0538d993756d7d2b215a3b3918bfcf818888879437c06f5df2afed29e",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "lid, closure or cap",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-022",
+  "group": "RealWaste:Plastic:capture-block-022"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_225",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_225.jpg",
+  "git_blob": "e2f0f4933115ca48bf1f8b3568ea4869df84852d",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_225.jpg",
+  "sha256": "e2b572e8e8a29ca9a247257015e17180c98f9d03433e73b665afd195f3a2c658",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "lid, closure or cap",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-022",
+  "group": "RealWaste:Plastic:capture-block-022"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-boxes/c043ea3b7c47f8b3.jpg",
+  "category": "Plastic",
+  "source": "Open Images",
+  "source_id": "c043ea3b7c47f8b3",
+  "physical_group": "oi-photographer:qfi",
+  "group": "oi-c043ea3b7c47f8b3",
+  "subtype": "plastic bag",
+  "boxes": [
+   [
+    0.58875,
+    0.218456,
+    0.93125,
+    0.698682
+   ]
+  ],
+  "sha256": "c733432e13728dbc378d73132a953798ae45f783a5eebca6d7dc844982d1bd3a",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/c043ea3b7c47f8b3.jpg",
+  "landing_url": "https://www.flickr.com/photos/qfi/6030008801",
+  "flickr_id": "6030008801",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "author": "Qatar Foundation International",
+  "original_md5": "SBDr1h1wiq1wmXc/hBv8iw=="
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_794",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_794.jpg",
+  "git_blob": "201fbe855ddda3945078ab753cfa9e3869a5ee27",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_794.jpg",
+  "sha256": "95c9eab4c09287255310f9f149d720d63df7a1298f6f5aa163bb139ca4f72092",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "bottle or jug",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-079",
+  "group": "RealWaste:Plastic:capture-block-079"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_792",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_792.jpg",
+  "git_blob": "71d9bb63c496d2eac0edbdba59ef1b9297a63088",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_792.jpg",
+  "sha256": "f021b2db2b43438de3f831015e2cfd39ed0bfe1cc8b7dc4fb71aa6347c59175c",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "bottle or jug",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-079",
+  "group": "RealWaste:Plastic:capture-block-079"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_798",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_798.jpg",
+  "git_blob": "ac37e417113df0f6f8926dca05953ce8335e821c",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_798.jpg",
+  "sha256": "694daa58a902a9790bdaf5bdad7662b46af879c614131223e232ae5ddc0f8950",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "lid, closure or cap",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-079",
+  "group": "RealWaste:Plastic:capture-block-079"
+ },
+ {
+  "category": "Plastic",
+  "source": "RealWaste",
+  "source_id": "realwaste-plastic_797",
+  "source_label": "Plastic",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Plastic/Plastic_797.jpg",
+  "git_blob": "5e2e1a67a7977712eb4d395bf5eff7405739c92c",
+  "path": "vision/.runtime/closedset-data/realwaste/realwaste-plastic_797.jpg",
+  "sha256": "16cda6ee6aac0840cc4ff943eba2310b4cf5b688bee7cdac6d272764077d6721",
+  "license": "CC BY-NC-SA 4.0 (author repository)",
+  "license_url": "https://github.com/sam-single/realwaste/blob/156e8e9154eeb163df30fcfd767f55b19633bb06/README.md",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "subtype": "bottle or jug",
+  "boxes": [],
+  "split": "train",
+  "physical_group": "RealWaste:Plastic:capture-block-079",
+  "group": "RealWaste:Plastic:capture-block-079"
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-food-organics_136",
+  "physical_group": "realwaste-food-organics_136",
+  "path": "vision/.runtime/closedset-data/general/realwaste-food-organics_136.jpg",
+  "sha256": "992c79996caa0456ae40b3a487bebcf7ca41234ed3ab6cfe4b2830503d978981",
+  "subtype": "discarded food",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Food%20Organics/Food%20Organics_136.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "category": "General waste",
+  "source": "Open Images",
+  "source_id": "489f1c02b8601b0a",
+  "physical_group": "oi-489f1c02b8601b0a",
+  "path": "vision/.runtime/closedset-data/general/oi-489f1c02b8601b0a.jpg",
+  "sha256": "1c79370380c2b3f507a79bee10781dd4a9360fed6dc75f36afcbbf4ad52c5099",
+  "subtype": "food: Vegetable",
+  "url": "https://open-images-dataset.s3.amazonaws.com/validation/489f1c02b8601b0a.jpg",
+  "crop": [
+   0.234375,
+   0.09375,
+   0.778125,
+   0.5416667
+  ],
+  "license": "CC BY 2.0; see original attribution",
+  "source_group": "489f1c02b8601b0a",
+  "scene_path": "vision/.runtime/closedset-data/general-scenes/oi-489f1c02b8601b0a.jpg",
+  "scene_sha256": "337eae2405bb57bdd4e224a6ae40c0730eeea6cecd0532bcedb0b667ea132b02",
+  "scene_boxes": [
+   [
+    0.234375,
+    0.09375,
+    0.778125,
+    0.5416667
+   ]
+  ]
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-misc-261",
+  "physical_group": "rw-misc-soiled wipes and rags-11",
+  "path": "vision/.runtime/closedset-data/general/realwaste-misc-261.jpg",
+  "sha256": "9c356bb9457bc32ff84ee868cf364b8b95e12bfc4032c862cff3070b039b94de",
+  "subtype": "soiled wipes and rags",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Miscellaneous%20Trash/Miscellaneous%20Trash_261.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-misc-255",
+  "physical_group": "rw-misc-soiled wipes and rags-11",
+  "path": "vision/.runtime/closedset-data/general/realwaste-misc-255.jpg",
+  "sha256": "d51a78ecac30c8ea1ecd2180e9246ee03c56061ccbfe7e9809a7b7eaf0db0e18",
+  "subtype": "soiled wipes and rags",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Miscellaneous%20Trash/Miscellaneous%20Trash_255.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-misc-256",
+  "physical_group": "rw-misc-soiled wipes and rags-11",
+  "path": "vision/.runtime/closedset-data/general/realwaste-misc-256.jpg",
+  "sha256": "a4e397d095f4a609c0e829866378e525b9cccc02bbdff07bc7f5ef5c5df27f6d",
+  "subtype": "soiled wipes and rags",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Miscellaneous%20Trash/Miscellaneous%20Trash_256.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "category": "General waste",
+  "source": "TACO",
+  "source_id": "taco-image-256",
+  "physical_group": "taco-image-256",
+  "path": "vision/.runtime/closedset-data/general/taco-image-256.jpg",
+  "sha256": "6579e4d14982e41f36a1addd6cd9b539f18f0ab6d753d1a4adec2373047f08ef",
+  "subtype": "Styrofoam piece",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/IXw9vStOuoi6WrFp032YvqTUk9recvYVcbmWM2Vo.jpeg",
+  "annotation_id": 805,
+  "annotation_bbox": [
+   926.0,
+   2200.0,
+   986.0,
+   627.0
+  ],
+  "license_reference": "https://github.com/pedropro/TACO",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "scene_path": "vision/.runtime/closedset-data/general-scenes/taco-image-256.jpg",
+  "scene_sha256": "9d0b65e7c7b5f278073de5cb1482f71f3660b283a3f839ae37e85db532be23c6",
+  "scene_boxes": [
+   [
+    0.3062169312169312,
+    0.5456349206349206,
+    0.6322751322751323,
+    0.701140873015873
+   ]
+  ]
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-food-organics_111",
+  "physical_group": "realwaste-food-organics_111",
+  "path": "vision/.runtime/closedset-data/general/realwaste-food-organics_111.jpg",
+  "sha256": "7a728e727362563f41b999d06f358041187ad520585c228e266eee9cc0b3280e",
+  "subtype": "discarded food",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Food%20Organics/Food%20Organics_111.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-food-organics_401",
+  "physical_group": "realwaste-food-organics_401",
+  "path": "vision/.runtime/closedset-data/general/realwaste-food-organics_401.jpg",
+  "sha256": "c1e4da69fdc832aa8f409cf69d8770df4cc47f382783d20801489c748fde414c",
+  "subtype": "discarded food",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Food%20Organics/Food%20Organics_401.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-misc-339",
+  "physical_group": "rw-misc-soiled wipes and rags-15",
+  "path": "vision/.runtime/closedset-data/general/realwaste-misc-339.jpg",
+  "sha256": "214856f243362b255d53d617b94b94bdb548b54f6e6b0db44017bfdc07803af7",
+  "subtype": "soiled wipes and rags",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Miscellaneous%20Trash/Miscellaneous%20Trash_339.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-misc-336",
+  "physical_group": "rw-misc-soiled wipes and rags-15",
+  "path": "vision/.runtime/closedset-data/general/realwaste-misc-336.jpg",
+  "sha256": "467d7bed29b4ea65efcbf17156a6aa73fb3c597b10634926d2e3db90e5909c7e",
+  "subtype": "soiled wipes and rags",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Miscellaneous%20Trash/Miscellaneous%20Trash_336.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-misc-330",
+  "physical_group": "rw-misc-soiled wipes and rags-15",
+  "path": "vision/.runtime/closedset-data/general/realwaste-misc-330.jpg",
+  "sha256": "2aa6cad3d495c2a21938ebb049661a33a61b53d1b7ae00bad2f3e2533885d662",
+  "subtype": "soiled wipes and rags",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Miscellaneous%20Trash/Miscellaneous%20Trash_330.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-food-organics_132",
+  "physical_group": "realwaste-food-organics_132",
+  "path": "vision/.runtime/closedset-data/general/realwaste-food-organics_132.jpg",
+  "sha256": "933fe52d0c27c1d38990e787853b4b84811c0341f544090f84743385a5943c70",
+  "subtype": "discarded food",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Food%20Organics/Food%20Organics_132.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/aebeabbed504796a.jpg",
+  "source": "Open Images",
+  "source_id": "aebeabbed504796a",
+  "physical_group": "oi-photographer:tedkerwin",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.340625,
+    0.543933,
+    0.999375,
+    0.903766
+   ]
+  ],
+  "sha256": "af497c6275eff79a6d9d87322ab80b347249ea286a8aa8afa4136c6d44b5f577",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/aebeabbed504796a.jpg",
+  "photo_page": "https://www.flickr.com/photos/tedkerwin/2121098173",
+  "creator": "Ted Kerwin",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/513653011731ea0b.jpg",
+  "source": "Open Images",
+  "source_id": "513653011731ea0b",
+  "physical_group": "oi-photographer:gotovan",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.219375,
+    0.439962,
+    0.473125,
+    0.692308
+   ]
+  ],
+  "sha256": "572d434f08ecaaab84d87f9bb20a347555ee716e3901412cfb00c6c3ab836e90",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/513653011731ea0b.jpg",
+  "photo_page": "https://www.flickr.com/photos/gotovan/15127621559",
+  "creator": "GoToVan",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "category": "General waste",
+  "source": "TACO",
+  "source_id": "taco-image-879",
+  "physical_group": "taco-image-879",
+  "path": "vision/.runtime/closedset-data/general/taco-image-879.jpg",
+  "sha256": "ce1ba579414441608807dda699d4a08e70fdecaab1aad395057782e52cfe1ac1",
+  "subtype": "Cigarette",
+  "url": "https://img.tacodataset.org/img/47066625094.jpg",
+  "annotation_id": 2906,
+  "annotation_bbox": [
+   1452.0,
+   2750.0,
+   36.0,
+   30.0
+  ],
+  "license_reference": "https://github.com/pedropro/TACO",
+  "license": null,
+  "scene_path": "vision/.runtime/closedset-data/general-scenes/taco-image-879.jpg",
+  "scene_sha256": "7e61a2238246c4d75fde7d4c292b1996642c5d624b5291f75cf57108050a842e",
+  "scene_boxes": [
+   [
+    0.5931372549019608,
+    0.8425245098039216,
+    0.6078431372549019,
+    0.8517156862745098
+   ]
+  ]
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-food-organics_141",
+  "physical_group": "realwaste-food-organics_141",
+  "path": "vision/.runtime/closedset-data/general/realwaste-food-organics_141.jpg",
+  "sha256": "88129f7a376a60fcd387818396f26b309f49fd8e486670ae0dd159cbd03fe542",
+  "subtype": "discarded food",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Food%20Organics/Food%20Organics_141.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "category": "General waste",
+  "source": "Open Images",
+  "source_id": "699b9f6707e8ef53",
+  "physical_group": "oi-699b9f6707e8ef53",
+  "path": "vision/.runtime/closedset-data/general/oi-699b9f6707e8ef53.jpg",
+  "sha256": "b65f6956c80247ccc6d2fc3ec4120269cf80db045446c13965d60bd2ab154d0c",
+  "subtype": "food: Cake",
+  "url": "https://open-images-dataset.s3.amazonaws.com/validation/699b9f6707e8ef53.jpg",
+  "crop": [
+   0.12324493,
+   0.23221758,
+   0.875195,
+   0.87238497
+  ],
+  "license": "CC BY 2.0; see original attribution",
+  "source_group": "699b9f6707e8ef53",
+  "scene_path": "vision/.runtime/closedset-data/general-scenes/oi-699b9f6707e8ef53.jpg",
+  "scene_sha256": "44bad5981f8b9affc2dadacb8bc5b0ef5b5ce58b74f8f3015ab0a3b7c3f6c989",
+  "scene_boxes": [
+   [
+    0.12324493,
+    0.23221758,
+    0.875195,
+    0.87238497
+   ]
+  ]
+ },
+ {
+  "category": "General waste",
+  "source": "TACO",
+  "source_id": "taco-image-559",
+  "physical_group": "taco-image-559",
+  "path": "vision/.runtime/closedset-data/general/taco-image-559.jpg",
+  "sha256": "e2dbc6be4fa3a970fbbbf5fb92f7382b93abc84e9703b9119d3efdc9fed151ef",
+  "subtype": "Styrofoam piece",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/04/i6kkFTDBNIuOJ9a9jscGPclJ48XhU8CPHSdfXe23.jpeg",
+  "annotation_id": 1789,
+  "annotation_bbox": [
+   1037.1904,
+   945.4286999999999,
+   1453.6668,
+   1170.3809
+  ],
+  "license_reference": "https://github.com/pedropro/TACO",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "scene_path": "vision/.runtime/closedset-data/general-scenes/taco-image-559.jpg",
+  "scene_sha256": "41727f8a62ad3747f78c7ee9900c5a037bf85ccadf5d00a5384d06906537344e",
+  "scene_boxes": [
+   [
+    0.25723968253968255,
+    0.31264176587301584,
+    0.617772123015873,
+    0.6996724867724868
+   ]
+  ]
+ },
+ {
+  "category": "General waste",
+  "source": "RealWaste",
+  "source_id": "realwaste-food-organics_61",
+  "physical_group": "realwaste-food-organics_61",
+  "path": "vision/.runtime/closedset-data/general/realwaste-food-organics_61.jpg",
+  "sha256": "f0ce9b8f9c4e8858bffa6caf115a0e73e7c818d8fd2eeba9442276470bc18977",
+  "subtype": "discarded food",
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Food%20Organics/Food%20Organics_61.jpg",
+  "license": "CC BY-NC-SA 4.0 (author repository)"
+ },
+ {
+  "category": "General waste",
+  "source": "Open Images",
+  "source_id": "c0a32ea06e59d966",
+  "physical_group": "oi-c0a32ea06e59d966",
+  "path": "vision/.runtime/closedset-data/general/oi-c0a32ea06e59d966.jpg",
+  "sha256": "47a037adbaab394d64d81eccfaed58b3ef67f26e1f83e19156223ea129d71716",
+  "subtype": "food: Apple",
+  "url": "https://open-images-dataset.s3.amazonaws.com/validation/c0a32ea06e59d966.jpg",
+  "crop": [
+   0.1696751,
+   0.0018050541,
+   0.36462092,
+   0.19675091
+  ],
+  "license": "CC BY 2.0; see original attribution",
+  "source_group": "c0a32ea06e59d966",
+  "scene_path": "vision/.runtime/closedset-data/general-scenes/oi-c0a32ea06e59d966.jpg",
+  "scene_sha256": "aa446ff6942c917c578740663d2904bebe913fbc293aa67951f0350ec378c078",
+  "scene_boxes": [
+   [
+    0.1696751,
+    0.0018050541,
+    0.36462092,
+    0.19675091
+   ]
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/780.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-780",
+  "physical_group": "taco-image-780",
+  "subtype": "unannotated background region",
+  "sha256": "2047945809bf465f5b9c03875df843499ff76522bbe44161dc371aaf2a3aa2c7",
+  "url": "https://img.tacodataset.org/thumb/46939486395_640.jpg",
+  "crop_xyxy": [
+   257,
+   397,
+   430,
+   627
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/155.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-155",
+  "physical_group": "taco-image-155",
+  "subtype": "unannotated background region",
+  "sha256": "40a9a22eb9b8e85cb5f31e77ea62ac156d5440f062085ea3397b95053ee729f9",
+  "url": "https://img.tacodataset.org/thumb/48694123876_640.jpg",
+  "crop_xyxy": [
+   108,
+   113,
+   213,
+   343
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/877.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-877",
+  "physical_group": "taco-image-877",
+  "subtype": "unannotated background region",
+  "sha256": "730e321e3d98b12a55542fea39427023a8fff8e827bb0ca166de2a04f685bab7",
+  "url": "https://img.tacodataset.org/thumb/47803873092_640.jpg",
+  "crop_xyxy": [
+   91,
+   261,
+   321,
+   434
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1444.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1444",
+  "physical_group": "taco-image-1444",
+  "subtype": "unannotated background region",
+  "sha256": "09b4a1e6ed8409c9a8a90f3ceccee99d34daade71fb8fa4c34fc4dbb93bdcaff",
+  "url": "https://img.tacodataset.org/thumb/48661610782_640.jpg",
+  "crop_xyxy": [
+   211,
+   365,
+   384,
+   595
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1447.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1447",
+  "physical_group": "taco-image-1447",
+  "subtype": "unannotated background region",
+  "sha256": "7c2af56f53cbf086c69ce5a4da077eb0a6a5fd146da0e988d6e72d8539b6a0b7",
+  "url": "https://img.tacodataset.org/thumb/48661107683_640.jpg",
+  "crop_xyxy": [
+   291,
+   178,
+   463,
+   409
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/171.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-171",
+  "physical_group": "taco-image-171",
+  "subtype": "unannotated background region",
+  "sha256": "46d3263fadf25b49c041a04d8b45ba4133a4f4ed6e9fef1c1b80ca46ea7e995d",
+  "url": "https://img.tacodataset.org/thumb/48693778298_640.jpg",
+  "crop_xyxy": [
+   320,
+   105,
+   551,
+   210
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1262.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1262",
+  "physical_group": "taco-image-1262",
+  "subtype": "unannotated background region",
+  "sha256": "f78236e239b12a1339fb1e8f7c4cf5805ee20bb8a512920c56baf0aff788d59a",
+  "url": "https://img.tacodataset.org/thumb/46940065505_640.jpg",
+  "crop_xyxy": [
+   79,
+   67,
+   309,
+   239
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1180.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1180",
+  "physical_group": "taco-image-1180",
+  "subtype": "unannotated background region",
+  "sha256": "2fefb16f09710af467ecc482b5773f8b71fd10cfce57f0ab6f149cc3ed174f5e",
+  "url": "https://img.tacodataset.org/thumb/47066829914_640.jpg",
+  "crop_xyxy": [
+   392,
+   31,
+   622,
+   184
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/117.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-117",
+  "physical_group": "taco-image-117",
+  "subtype": "unannotated background region",
+  "sha256": "e6d396ac788e8cb55689cec863623ac8b180bcb88dc98ac3a66de35388cc22eb",
+  "url": "https://img.tacodataset.org/thumb/48693808013_640.jpg",
+  "crop_xyxy": [
+   98,
+   31,
+   329,
+   136
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1498.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1498",
+  "physical_group": "taco-image-1498",
+  "subtype": "unannotated background region",
+  "sha256": "b69aba9d5ed237d29a0bf02c34faaca648405eb6cdedc591b34cc06015f49c35",
+  "url": "https://img.tacodataset.org/thumb/48693804538_640.jpg",
+  "crop_xyxy": [
+   51,
+   363,
+   156,
+   593
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/190.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-190",
+  "physical_group": "taco-image-190",
+  "subtype": "unannotated background region",
+  "sha256": "2cc9a2453970f602b7e5657ad6d510004d007003a2af1a6ee2430f690a508b94",
+  "url": "https://img.tacodataset.org/img/48694107166.jpg",
+  "crop_xyxy": [
+   87,
+   1924,
+   744,
+   3364
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/701.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-701",
+  "physical_group": "taco-image-701",
+  "subtype": "unannotated background region",
+  "sha256": "16d23c16b2ebf5d66a9c5b00ad870682ccc0292dabc5ac78438533c1bce40233",
+  "url": "https://img.tacodataset.org/thumb/33978361098_640.jpg",
+  "crop_xyxy": [
+   45,
+   169,
+   276,
+   342
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1224.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1224",
+  "physical_group": "taco-image-1224",
+  "subtype": "unannotated background region",
+  "sha256": "72495eec18848154412429929db5b1e60e3695f4d4d6b3bcca2d753513f2c953",
+  "url": "https://img.tacodataset.org/thumb/32912172357_640.jpg",
+  "crop_xyxy": [
+   272,
+   264,
+   444,
+   495
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1418.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1418",
+  "physical_group": "taco-image-1418",
+  "subtype": "unannotated background region",
+  "sha256": "e5730045aa32a447c0ae19ef77790a17664717f20fd7761dcbb50b147e1798de",
+  "url": "https://img.tacodataset.org/thumb/48661120728_640.jpg",
+  "crop_xyxy": [
+   240,
+   7,
+   412,
+   238
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1149.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1149",
+  "physical_group": "taco-image-1149",
+  "subtype": "unannotated background region",
+  "sha256": "ca0301c07ef9be5e4584cbf6bcf333110c890abb9938bffc5c81fcda26145e3c",
+  "url": "https://img.tacodataset.org/thumb/32912127567_640.jpg",
+  "crop_xyxy": [
+   139,
+   153,
+   370,
+   326
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1474.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1474",
+  "physical_group": "taco-image-1474",
+  "subtype": "unannotated background region",
+  "sha256": "355ecde47b58ef13832b8e9160a718073d2a8d9cbfef37323ddb034ae0f93e37",
+  "url": "https://img.tacodataset.org/thumb/48701344242_640.jpg",
+  "crop_xyxy": [
+   129,
+   39,
+   234,
+   269
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1186.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1186",
+  "physical_group": "taco-image-1186",
+  "subtype": "unannotated background region",
+  "sha256": "0bdab23246b40da46f69fba52cd3fadc730a80a55b4737cd55de544fc9b21d54",
+  "url": "https://img.tacodataset.org/thumb/46940022135_640.jpg",
+  "crop_xyxy": [
+   207,
+   40,
+   380,
+   271
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/1082.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-1082",
+  "physical_group": "taco-image-1082",
+  "subtype": "unannotated background region",
+  "sha256": "8819b29bf31cc6eb7469c24d40fc843da2733f5486251db7cb8ba556aa31bcd7",
+  "url": "https://img.tacodataset.org/thumb/47856222401_640.jpg",
+  "crop_xyxy": [
+   114,
+   84,
+   344,
+   257
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/242.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-242",
+  "physical_group": "taco-image-242",
+  "subtype": "unannotated background region",
+  "sha256": "e5a505676d78eaad4d84fa53c62310e23c459412bd1c5ef5176c6e3ab88003c0",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/20/ALnICVxL90ptC3WjmPPdBeYUCnhwhixbcLadLx4P.jpeg",
+  "crop_xyxy": [
+   2132,
+   1846,
+   3379,
+   3508
+  ]
+ },
+ {
+  "path": "vision/.runtime/closedset-data/background/149.jpg",
+  "category": "Background",
+  "source": "TACO",
+  "source_id": "taco-image-149",
+  "physical_group": "taco-image-149",
+  "subtype": "unannotated background region",
+  "sha256": "387cf935585845cd012dc77dfdebaa45bd8208f2ef3f4afd9f62685e00fdd21e",
+  "url": "https://img.tacodataset.org/thumb/48693786348_640.jpg",
+  "crop_xyxy": [
+   88,
+   399,
+   194,
+   630
+  ]
+ }
+]

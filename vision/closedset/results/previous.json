@@ -1,0 +1,35 @@
+{
+  "model": "SigLIP 2 B/16 waste classifier + YOLOE-26s localization",
+  "threshold": 0.38,
+  "manifest_sha256": "c04c1cdba46602cedcc58cfddee8caaca347f599954a34dda6d2dce7aa8b15c2",
+  "by_category": {
+    "Can": {
+      "n": 100,
+      "correct": 90,
+      "wrong": 7,
+      "no_single": 3,
+      "fallback": 0
+    },
+    "General waste": {
+      "n": 100,
+      "correct": 46,
+      "wrong": 33,
+      "no_single": 21,
+      "fallback": 0
+    },
+    "Paper": {
+      "n": 100,
+      "correct": 80,
+      "wrong": 12,
+      "no_single": 8,
+      "fallback": 0
+    },
+    "Plastic": {
+      "n": 100,
+      "correct": 88,
+      "wrong": 6,
+      "no_single": 6,
+      "fallback": 0
+    }
+  }
+}

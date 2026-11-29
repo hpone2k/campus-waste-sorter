@@ -1,0 +1,3774 @@
+[
+ {
+  "source": "TACO",
+  "source_id": "taco-image-7",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4031234748657882,
+    0.4840598568640208,
+    0.6295754026354319,
+    0.6174365647364997
+   ]
+  ],
+  "annotation_id": 18,
+  "path": "vision/.runtime/closedset-data/field-packaging/7.jpg",
+  "sha256": "8b1bd14eec3af6b1319610a7f86c4a86f2d43add6c18ef7ad10e20e4da63806a",
+  "physical_group": "taco-capture:batch_1::0",
+  "url": "https://img.tacodataset.org/img/33978202498.jpg",
+  "photo_page": "https://img.tacodataset.org/img/33978202498.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000001.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-12",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.7452415812591509,
+    0.2992843201040989,
+    0.9477794045876037,
+    0.9713728041639558
+   ]
+  ],
+  "annotation_id": 32,
+  "path": "vision/.runtime/closedset-data/field-packaging/12.jpg",
+  "sha256": "c46df16ee3c088dc3abd24573c4eb5596045cc0405dd04a3259da9897f3c2bde",
+  "physical_group": "taco-capture:batch_1::16",
+  "url": "https://img.tacodataset.org/img/47803337262.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47803337262.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000048.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-13",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.25894599869876384,
+    0.2000976085895559,
+    0.9967469095640858,
+    0.6871644704734017
+   ]
+  ],
+  "annotation_id": 42,
+  "path": "vision/.runtime/closedset-data/field-packaging/13.jpg",
+  "sha256": "b9df50154706c11d83b4ff24bc0706eb5dd5da3453aac2ed62cbc0e944bf9139",
+  "physical_group": "taco-capture:batch_1::17",
+  "url": "https://img.tacodataset.org/img/47066067064.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066067064.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000053.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-15",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.09759271307742355,
+    0.1600780868716447,
+    0.4671437865972674,
+    0.7964860907759883
+   ]
+  ],
+  "annotation_id": 47,
+  "path": "vision/.runtime/closedset-data/field-packaging/15.jpg",
+  "sha256": "5c16cea73b487eed23ae348e22251319bc3f7504490fc9f58ab9806db321f121",
+  "physical_group": "taco-capture:batch_1::19",
+  "url": "https://img.tacodataset.org/img/46939252345.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939252345.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000058.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-36",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.46193884189980483,
+    0.5978526110297706,
+    0.5614834092387768,
+    0.6944851146900928
+   ]
+  ],
+  "annotation_id": 97,
+  "path": "vision/.runtime/closedset-data/field-packaging/36.jpg",
+  "sha256": "e5675dd148bf8683f94590b802255852e25d660b0a17c6df24c919310bc1890e",
+  "physical_group": "taco-capture:batch_1::0",
+  "url": "https://img.tacodataset.org/img/47066071374.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066071374.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000000.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-43",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5250487963565387,
+    0.050268423621278674,
+    0.9869876382563435,
+    0.8374816983894583
+   ]
+  ],
+  "annotation_id": 108,
+  "path": "vision/.runtime/closedset-data/field-packaging/43.jpg",
+  "sha256": "60f607eda373587a8e94607a566c30a0483877427a367a46ebfbad3c67a6c537",
+  "physical_group": "taco-capture:batch_1::11",
+  "url": "https://img.tacodataset.org/img/46939259475.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939259475.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000035.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-48",
+  "source_label": "Egg carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.12653186274509803,
+    0.45751633986928103,
+    0.47671568627450983,
+    0.8341503267973857
+   ]
+  ],
+  "annotation_id": 131,
+  "path": "vision/.runtime/closedset-data/field-packaging/48.jpg",
+  "sha256": "f659cde1f9ee614680a7d1d85d68ecab1e0613efcaa0584b90e9f9e4052d9367",
+  "physical_group": "taco-capture:batch_1::22",
+  "url": "https://img.tacodataset.org/img/47066073914.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066073914.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000066.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-49",
+  "source_label": "Egg carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.012663398692810458,
+    0.05943627450980392,
+    0.7071078431372549,
+    0.7049632352941176
+   ]
+  ],
+  "annotation_id": 132,
+  "path": "vision/.runtime/closedset-data/field-packaging/49.jpg",
+  "sha256": "ff020e2faf7d89d8bde9ec47f27f4556cb201c9de2075a7977d2cded4cc258a1",
+  "physical_group": "taco-capture:batch_1::22",
+  "url": "https://img.tacodataset.org/img/32911405727.jpg",
+  "photo_page": "https://img.tacodataset.org/img/32911405727.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000067.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-58",
+  "source_label": "Paper bag",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.17197712418300654,
+    0.3091299019607843,
+    0.7283496732026143,
+    0.9053308823529411
+   ]
+  ],
+  "annotation_id": 142,
+  "path": "vision/.runtime/closedset-data/field-packaging/58.jpg",
+  "sha256": "d6c5b1a9d3ab082641020b38058c359626d5e0f9c8a0264181096aff116e3f90",
+  "physical_group": "taco-capture:batch_1::26",
+  "url": "https://img.tacodataset.org/img/32911411497.jpg",
+  "photo_page": "https://img.tacodataset.org/img/32911411497.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000078.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-59",
+  "source_label": "Paper bag",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.10498366013071896,
+    0.3336397058823529,
+    0.8043300653594772,
+    0.8792892156862745
+   ]
+  ],
+  "annotation_id": 143,
+  "path": "vision/.runtime/closedset-data/field-packaging/59.jpg",
+  "sha256": "1f2705435d1b99f1e8d3cc62a23339fef80a08ef692355bef336b61615b8a19b",
+  "physical_group": "taco-capture:batch_1::26",
+  "url": "https://img.tacodataset.org/img/47803352692.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47803352692.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000079.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-62",
+  "source_label": "Plastic lid",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5678104575163399,
+    0.2803308823529412,
+    0.6813725490196079,
+    0.453125
+   ]
+  ],
+  "annotation_id": 148,
+  "path": "vision/.runtime/closedset-data/field-packaging/62.jpg",
+  "sha256": "c538ca4e729e0fdf73c2d10a1eb13846ab9ab4811212f48d572cf7f01524882b",
+  "physical_group": "taco-capture:batch_1::27",
+  "url": "https://img.tacodataset.org/img/33978218448.jpg",
+  "photo_page": "https://img.tacodataset.org/img/33978218448.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000083.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-70",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.11315359477124183,
+    0.21017156862745098,
+    0.5759803921568627,
+    0.5772058823529411
+   ]
+  ],
+  "annotation_id": 166,
+  "path": "vision/.runtime/closedset-data/field-packaging/70.jpg",
+  "sha256": "9a16fa58bc18c0a4ce2d0b70053af3ccbd37f56e2e0665466bd844bf11b67d68",
+  "physical_group": "taco-capture:batch_1::30",
+  "url": "https://img.tacodataset.org/img/40888908063.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40888908063.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000092.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-71",
+  "source_label": "Spread tub",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5220588235294118,
+    0.5640318627450981,
+    0.7679738562091504,
+    0.7643995098039216
+   ]
+  ],
+  "annotation_id": 169,
+  "path": "vision/.runtime/closedset-data/field-packaging/71.jpg",
+  "sha256": "a993363fc82f9930e2d27e51a1a5197783bd11802a42a60c6c816557f9d8c4c6",
+  "physical_group": "taco-capture:batch_1::31",
+  "url": "https://img.tacodataset.org/img/47066085544.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066085544.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000093.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-73",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.25326797385620914,
+    0.3164828431372549,
+    0.9677287581699346,
+    0.9785539215686274
+   ]
+  ],
+  "annotation_id": 172,
+  "path": "vision/.runtime/closedset-data/field-packaging/73.jpg",
+  "sha256": "0577f50d8c7ac44a34f8f618c85f22bc757830f6c0be1068161df3464ee778f0",
+  "physical_group": "taco-capture:batch_1::31",
+  "url": "https://img.tacodataset.org/img/46939275485.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939275485.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000095.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-76",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.2332516339869281,
+    0.3017769607843137,
+    0.4158496732026144,
+    0.5511642156862745
+   ]
+  ],
+  "annotation_id": 189,
+  "path": "vision/.runtime/closedset-data/field-packaging/76.jpg",
+  "sha256": "8502f90b495c6ed5ec0831cac825bfabae25e0abc9bdb8f7949725b0d62cfbc3",
+  "physical_group": "taco-capture:batch_1::32",
+  "url": "https://img.tacodataset.org/img/32911423797.jpg",
+  "photo_page": "https://img.tacodataset.org/img/32911423797.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000098.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-77",
+  "source_label": "Plastic lid",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3472222222222222,
+    0.5428921568627451,
+    0.5204248366013072,
+    0.6709558823529411
+   ]
+  ],
+  "annotation_id": 195,
+  "path": "vision/.runtime/closedset-data/field-packaging/77.jpg",
+  "sha256": "20bfbae37d63240123b1a631cc978a0208d144159b02e1fb9afb12d91020aba6",
+  "physical_group": "taco-capture:batch_1::33",
+  "url": "https://img.tacodataset.org/img/33978227058.jpg",
+  "photo_page": "https://img.tacodataset.org/img/33978227058.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000099.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-81",
+  "source_label": "Corrugated carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.33169934640522875,
+    0.3587622549019608,
+    0.8235294117647058,
+    0.6115196078431373
+   ]
+  ],
+  "annotation_id": 200,
+  "path": "vision/.runtime/closedset-data/field-packaging/81.jpg",
+  "sha256": "c048992d82dc82acad683ed486de4c3b86b4bcb0aab67dedd95d13546a35b932",
+  "physical_group": "taco-capture:batch_1::34",
+  "url": "https://img.tacodataset.org/img/47803367282.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47803367282.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000102.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-84",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.829248366013072,
+    0.7469362745098039,
+    0.9995915032679739,
+    0.9414828431372549
+   ]
+  ],
+  "annotation_id": 218,
+  "path": "vision/.runtime/closedset-data/field-packaging/84.jpg",
+  "sha256": "0eb71095b9143c8276550ef3cc9fae1a11dd34cf6f6b4664fde37f65358e3948",
+  "physical_group": "taco-capture:batch_1::35",
+  "url": "https://img.tacodataset.org/img/40888914233.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40888914233.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000106.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-90",
+  "source_label": "Plastic lid",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.6499183006535948,
+    0.24479166666666666,
+    0.7953431372549019,
+    0.3425245098039216
+   ]
+  ],
+  "annotation_id": 240,
+  "path": "vision/.runtime/closedset-data/field-packaging/90.jpg",
+  "sha256": "397546c4f5ff41235907f9077e8d5c0ba23089e15355131e74ffc45031d40c44",
+  "physical_group": "taco-capture:batch_1::39",
+  "url": "https://img.tacodataset.org/img/40888917783.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40888917783.jpg",
+  "source_license_id": null,
+  "source_file": "batch_1/000117.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-102",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.06175,
+    0.055398908991228075,
+    0.17625,
+    0.2736006578947368
+   ]
+  ],
+  "annotation_id": 310,
+  "path": "vision/.runtime/closedset-data/field-packaging/102.jpg",
+  "sha256": "73bddf0abd77dd8eb98d59dd124e5d51127e1d6d3549612b15380b739a125bce",
+  "physical_group": "taco-capture:batch_10::0",
+  "url": "https://img.tacodataset.org/img/48700809463.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48700809463.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_10/000001.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-103",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.306,
+    0.5449561403508771,
+    0.4075,
+    0.6546052631578947
+   ]
+  ],
+  "annotation_id": 325,
+  "path": "vision/.runtime/closedset-data/field-packaging/103.jpg",
+  "sha256": "801636fdcfbbad4655fd517c76aed78f191277be96783ef2acc3b85ef8fb578d",
+  "physical_group": "taco-capture:batch_10::0",
+  "url": "https://img.tacodataset.org/img/48701146481.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48701146481.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_10/000002.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-207",
+  "source_label": "Corrugated carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.35252192982456143,
+    0.45025,
+    0.7028508771929824,
+    0.6715
+   ]
+  ],
+  "annotation_id": 703,
+  "path": "vision/.runtime/closedset-data/field-packaging/207.jpg",
+  "sha256": "0a1d1e27b69fe4f40dea67c2ce8bc578c9d853da7f67016670ba4db74aafe271",
+  "physical_group": "taco-capture:batch_11::2",
+  "url": "https://img.tacodataset.org/img/48694037276.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48694037276.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_11/000006.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-227",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4098333333333333,
+    0.35699155,
+    0.576,
+    0.6211386
+   ]
+  ],
+  "annotation_id": 751,
+  "path": "vision/.runtime/closedset-data/field-packaging/227.jpg",
+  "sha256": "71c737b61ae0515f54911b455983f5a79acc4866df602c90f9d83324bbe63d96",
+  "physical_group": "taco-capture:batch_11::8",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/1048/NGJChI8EE2bifY13rXYHC8OVoIZ6PpdVpZvNRYBq.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/1048/NGJChI8EE2bifY13rXYHC8OVoIZ6PpdVpZvNRYBq.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000026.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-232",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.36304909560723514,
+    0.5048449612403101,
+    0.6602067183462532,
+    0.6363856589147286
+   ]
+  ],
+  "annotation_id": 769,
+  "path": "vision/.runtime/closedset-data/field-packaging/232.jpg",
+  "sha256": "4195e08793440f2be850aacbd9e852442032eab793dafb84ec36504c832dd95b",
+  "physical_group": "taco-capture:batch_11::10",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/25/XUXe0STwG1ytcyIypo3x0uB1xTfyXFGy40Fi4NK4.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/25/XUXe0STwG1ytcyIypo3x0uB1xTfyXFGy40Fi4NK4.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000031.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-235",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.02369281045751634,
+    0.11366421568627451,
+    0.9648692810457516,
+    0.8829656862745098
+   ]
+  ],
+  "annotation_id": 772,
+  "path": "vision/.runtime/closedset-data/field-packaging/235.jpg",
+  "sha256": "fd4ca5cacd9df9c09746185898b58ecf3f332a253769199a622017218fc4929f",
+  "physical_group": "taco-capture:batch_11::11",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/1043/GT9QQVorw1u1OkGEPJcZmM4ti3kp4hVYP8FMRB7e.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/1043/GT9QQVorw1u1OkGEPJcZmM4ti3kp4hVYP8FMRB7e.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000034.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-253",
+  "source_label": "Plastic lid",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.30257936507936506,
+    0.46106150793650796,
+    0.41104497354497355,
+    0.6354166666666666
+   ]
+  ],
+  "annotation_id": 799,
+  "path": "vision/.runtime/closedset-data/field-packaging/253.jpg",
+  "sha256": "a6f20916a1916c77daee5f3cec2e1c5f3810790bfda2fefa776f6801e06ce704",
+  "physical_group": "taco-capture:batch_11::17",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/EUcxGhJPjKvhneqM5tqmaclI0kW1WyisjfpgK2kZ.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/EUcxGhJPjKvhneqM5tqmaclI0kW1WyisjfpgK2kZ.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000052.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-254",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.22098214285714285,
+    0.23082010582010581,
+    0.5793650793650794,
+    0.6656746031746031
+   ]
+  ],
+  "annotation_id": 801,
+  "path": "vision/.runtime/closedset-data/field-packaging/254.jpg",
+  "sha256": "0b75731c01a4c22e099a4ea07239b6d6f3c8932b85ef07643bf17d23e65e04d6",
+  "physical_group": "taco-capture:batch_11::17",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/PGIfCEn9zpZbmmYq9Awjh1Dwiw6tpQSI6R5dnqKw.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/PGIfCEn9zpZbmmYq9Awjh1Dwiw6tpQSI6R5dnqKw.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000053.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-261",
+  "source_label": "Polypropylene bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.32142857142857145,
+    0.5756448412698413,
+    0.7238756613756614,
+    0.8923611111111112
+   ]
+  ],
+  "annotation_id": 812,
+  "path": "vision/.runtime/closedset-data/field-packaging/261.jpg",
+  "sha256": "53e808045d606df1fd163c29cd1d99a61029b35c7fcfeca62f3232d6b56a6c73",
+  "physical_group": "taco-capture:batch_11::20",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/eRWseaOmaQxv5FkPSi6vBRKhDytuRC1oYSWlzHB1.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/eRWseaOmaQxv5FkPSi6vBRKhDytuRC1oYSWlzHB1.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000060.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-264",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4444444444444444,
+    0.703125,
+    0.6980820105820106,
+    0.8308531746031746
+   ]
+  ],
+  "annotation_id": 817,
+  "path": "vision/.runtime/closedset-data/field-packaging/264.jpg",
+  "sha256": "aabc28ff9a515be52b3c2fd6857ef27f77c4a955e21c9188a94f89a1801a3888",
+  "physical_group": "taco-capture:batch_11::21",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/eeSOjE0rnJDqIASs3SO4m7JWkBGWYwxm6pw4ohmK.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/eeSOjE0rnJDqIASs3SO4m7JWkBGWYwxm6pw4ohmK.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000063.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-266",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4322089947089947,
+    0.5414186507936508,
+    0.52744708994709,
+    0.6502976190476191
+   ]
+  ],
+  "annotation_id": 823,
+  "path": "vision/.runtime/closedset-data/field-packaging/266.jpg",
+  "sha256": "467201d7258fddc2445481d8243fc7fffcad26083af820a01e9df41a46fb4dd5",
+  "physical_group": "taco-capture:batch_11::21",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/m46QJ9HV5MEIiOnfgsH7lHq7QvVp5Ahd8wXEeMdC.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/m46QJ9HV5MEIiOnfgsH7lHq7QvVp5Ahd8wXEeMdC.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000065.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-268",
+  "source_label": "Drink carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.38425925925925924,
+    0.4935515873015873,
+    0.5509259259259259,
+    0.6937003968253969
+   ]
+  ],
+  "annotation_id": 825,
+  "path": "vision/.runtime/closedset-data/field-packaging/268.jpg",
+  "sha256": "a2863ea8e7f1868887e6ecfb9725f286ef21404a8619b07b385d8fdaf30ba492",
+  "physical_group": "taco-capture:batch_11::22",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/DPDoVKAZBXm0HjTTZ5T1rSvaBQH6VOpZXmVqH2u6.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/DPDoVKAZBXm0HjTTZ5T1rSvaBQH6VOpZXmVqH2u6.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000067.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-271",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.31977513227513227,
+    0.466765873015873,
+    0.6997354497354498,
+    0.5543154761904762
+   ]
+  ],
+  "annotation_id": 830,
+  "path": "vision/.runtime/closedset-data/field-packaging/271.jpg",
+  "sha256": "012bc85f119071f5435ad60a324c56c456a0f64d9ac5f01ee17ea9f49aeb562f",
+  "physical_group": "taco-capture:batch_11::23",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/qsVObW14EAkHdteGVorNIWcgUJT13lhYnYYLBZVC.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/qsVObW14EAkHdteGVorNIWcgUJT13lhYnYYLBZVC.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000070.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-295",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.2680722891566265,
+    0.17827560240963855,
+    0.6810575635876841,
+    0.6844879518072289
+   ]
+  ],
+  "annotation_id": 891,
+  "path": "vision/.runtime/closedset-data/field-packaging/295.jpg",
+  "sha256": "5f21be05ea9864b5d29b69e313e136bc6333d32507b18365c262b6a0728f33a0",
+  "physical_group": "taco-capture:batch_11::31",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/09/RpiPgVm4PukVyfLcpLegcgsHiVzyTYxYqUdOoord.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/09/RpiPgVm4PukVyfLcpLegcgsHiVzyTYxYqUdOoord.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000094.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-296",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5555555555555556,
+    0.44088855421686746,
+    0.678714859437751,
+    0.6236822289156626
+   ]
+  ],
+  "annotation_id": 893,
+  "path": "vision/.runtime/closedset-data/field-packaging/296.jpg",
+  "sha256": "5313b75cfc94db0982544a73c2b53a160dc6ed194946c2cfac27bf41972c5af8",
+  "physical_group": "taco-capture:batch_11::31",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/BJDDNwumFrPp7fI43zddmdEzSHlM7rNafD00Wx2Z.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/BJDDNwumFrPp7fI43zddmdEzSHlM7rNafD00Wx2Z.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000095.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-300",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4963186077643909,
+    0.4659262048192771,
+    0.6248326639892905,
+    0.5476280120481928
+   ]
+  ],
+  "annotation_id": 919,
+  "path": "vision/.runtime/closedset-data/field-packaging/300.jpg",
+  "sha256": "926a485448712d7b4d5198b7f193364171524086ded42ec49edfa865354ba838",
+  "physical_group": "taco-capture:batch_11::33",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/01/y5A3l6LUzhWEkRac2NfxIYAlhFnA8HSzDl8nyqsZ.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/01/y5A3l6LUzhWEkRac2NfxIYAlhFnA8HSzDl8nyqsZ.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_11/000099.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-305",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.29296875,
+    0.24444444444444444,
+    0.80703125,
+    0.85
+   ]
+  ],
+  "annotation_id": 931,
+  "path": "vision/.runtime/closedset-data/field-packaging/305.jpg",
+  "sha256": "a8c985916493e06f847e314404989ca83eb93ae1812ba94142436644cb8ed528",
+  "physical_group": "taco-capture:batch_12::1",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/25/k9LpyfVAzuRMxBcZoEwP36TI160wQmYN6PHxJeYB.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/25/k9LpyfVAzuRMxBcZoEwP36TI160wQmYN6PHxJeYB.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000004.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-330",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.17436412315930389,
+    0.5304969879518072,
+    0.4183400267737617,
+    0.5877259036144579
+   ]
+  ],
+  "annotation_id": 1066,
+  "path": "vision/.runtime/closedset-data/field-packaging/330.jpg",
+  "sha256": "ea6c75195ba2bedbc0fc2707248ed0869fe1f86e8f2c16d3fa46b24eefb7575e",
+  "physical_group": "taco-capture:batch_12::9",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/OLA65kyUBC5xdP4ziWzeJVztuBXUtEdEYMRa7aFe.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/OLA65kyUBC5xdP4ziWzeJVztuBXUtEdEYMRa7aFe.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000029.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-334",
+  "source_label": "Drink carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.3895582329317269,
+    0.6160579819277109,
+    0.5287817938420348,
+    0.7318335843373494
+   ]
+  ],
+  "annotation_id": 1091,
+  "path": "vision/.runtime/closedset-data/field-packaging/334.jpg",
+  "sha256": "f8bbb6ea4b756dbf4f731d4611afc80ac8aad3fbe56399ee480ffab766fa1ca5",
+  "physical_group": "taco-capture:batch_12::11",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/OjL5cSpFqZFWDkHOi5aF1zvQ6IjIA2WcAT5qRmqD.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/OjL5cSpFqZFWDkHOi5aF1zvQ6IjIA2WcAT5qRmqD.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000033.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-336",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.6506024096385542,
+    0.6528614457831325,
+    0.7988621151271754,
+    0.7228915662650602
+   ]
+  ],
+  "annotation_id": 1104,
+  "path": "vision/.runtime/closedset-data/field-packaging/336.jpg",
+  "sha256": "45dc3d690e8245314ca34d1fcd15950ced36a322d18bddbdf080b39cb406c1f2",
+  "physical_group": "taco-capture:batch_12::11",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/e1OZaxt6h7NCM9XpVL7zNZfTrCQWjjfuJzOPhzHE.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/e1OZaxt6h7NCM9XpVL7zNZfTrCQWjjfuJzOPhzHE.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000035.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-340",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.00033467202141900936,
+    0.07944277108433735,
+    1,
+    0.7722138554216867
+   ]
+  ],
+  "annotation_id": 1122,
+  "path": "vision/.runtime/closedset-data/field-packaging/340.jpg",
+  "sha256": "b5bd9e57e681cefb5c975a97781fdd5e7cf644c4925eeb0f7531c886bff7a4ef",
+  "physical_group": "taco-capture:batch_12::13",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/22/ZgeMqmZ6TI7wf788sxy9EQkKQz7Ae8kCLRJB4epB.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/22/ZgeMqmZ6TI7wf788sxy9EQkKQz7Ae8kCLRJB4epB.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000039.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-350",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4274193548387097,
+    0.42993951612903225,
+    0.5604838709677419,
+    0.5602318548387096
+   ]
+  ],
+  "annotation_id": 1159,
+  "path": "vision/.runtime/closedset-data/field-packaging/350.jpg",
+  "sha256": "abbc288abe72a56c48155077c74c6995af4e138d1aaa7481b054149fe71b7e96",
+  "physical_group": "taco-capture:batch_12::16",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/10/fYYiRuIqgnYR5RV0grR5i7pMQ4PNWd9otUVlMPEQ.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/10/fYYiRuIqgnYR5RV0grR5i7pMQ4PNWd9otUVlMPEQ.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000049.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-355",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3273092369477912,
+    0.3040286144578313,
+    0.6559571619812584,
+    0.45331325301204817
+   ]
+  ],
+  "annotation_id": 1196,
+  "path": "vision/.runtime/closedset-data/field-packaging/355.jpg",
+  "sha256": "5f45e021018dfd54d211951099c77b3900593ed7877d457bf0d0f1896fedb51f",
+  "physical_group": "taco-capture:batch_12::18",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/28/2VHMNU66Sw6BqRxctfRBKj0tzsbIoiN7jwlOtb4I.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/28/2VHMNU66Sw6BqRxctfRBKj0tzsbIoiN7jwlOtb4I.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000054.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-368",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3060016469594595,
+    0.7298003802281369,
+    0.7358409206081081,
+    0.9130228136882129
+   ]
+  ],
+  "annotation_id": 1308,
+  "path": "vision/.runtime/closedset-data/field-packaging/368.jpg",
+  "sha256": "c467498b138d84fc1005b1b69959296d20ab4df6865b64edd72b25406051d7b1",
+  "physical_group": "taco-capture:batch_12::22",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/05/RID8pyZawNNpGfU3C8IZ3um6CT8zvURSRNQ6E4BK.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/05/RID8pyZawNNpGfU3C8IZ3um6CT8zvURSRNQ6E4BK.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000067.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-373",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3330128205128205,
+    0.309375,
+    0.6794871794871795,
+    0.6699519230769231
+   ]
+  ],
+  "annotation_id": 1313,
+  "path": "vision/.runtime/closedset-data/field-packaging/373.jpg",
+  "sha256": "e640e1da8962ce555493ac2cd7caf7e8b12f48615f8456f38ba6a317f20edbeb",
+  "physical_group": "taco-capture:batch_12::24",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/D4GB3pt5YtfRGTuHm0ivQn6s8dPasRvqGmvqeWG5.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/D4GB3pt5YtfRGTuHm0ivQn6s8dPasRvqGmvqeWG5.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000072.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-375",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.7400641025641026,
+    0.3764423076923077,
+    0.8567307692307692,
+    0.4548076923076923
+   ]
+  ],
+  "annotation_id": 1320,
+  "path": "vision/.runtime/closedset-data/field-packaging/375.jpg",
+  "sha256": "f690538fe055ce6b9c9078f2bc8df77fd2f47c68d25aa7af593108f26df69cbf",
+  "physical_group": "taco-capture:batch_12::24",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/HXN1anqPrZtsJYQ0in3QnyIT1xxo5FXSF9GnDl2d.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/HXN1anqPrZtsJYQ0in3QnyIT1xxo5FXSF9GnDl2d.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000074.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-380",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.23974358974358975,
+    0.20793269230769232,
+    0.5391025641025641,
+    0.8908653846153847
+   ]
+  ],
+  "annotation_id": 1330,
+  "path": "vision/.runtime/closedset-data/field-packaging/380.jpg",
+  "sha256": "0654433bde590d93d7c4aef3fc2e01ddcc418f9b4f765542e909c9eb33c1a4fe",
+  "physical_group": "taco-capture:batch_12::26",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/JMk6XOQaECF6enF59z7cLFlhuedKzgucu0iw0kkJ.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/JMk6XOQaECF6enF59z7cLFlhuedKzgucu0iw0kkJ.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000079.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-381",
+  "source_label": "Normal paper",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.38046875,
+    0.39791666666666664,
+    0.85703125,
+    0.7458333333333333
+   ]
+  ],
+  "annotation_id": 1332,
+  "path": "vision/.runtime/closedset-data/field-packaging/381.jpg",
+  "sha256": "5f59d7043d74b11bbd6e1734cdb6bb9ce54a7d3e382c5f8de50fc04389071f61",
+  "physical_group": "taco-capture:batch_12::26",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/PL5IyeUwj7Lb58A19cO8geQkmmrCM1Or686PzgHE.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/PL5IyeUwj7Lb58A19cO8geQkmmrCM1Or686PzgHE.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000080.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-388",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5875,
+    0.73125,
+    0.857051282051282,
+    0.9944711538461538
+   ]
+  ],
+  "annotation_id": 1366,
+  "path": "vision/.runtime/closedset-data/field-packaging/388.jpg",
+  "sha256": "f49380e4e02dbf7c225a9b6966ff3edc59e205f48fbc96689f1eda8a732cdb0a",
+  "physical_group": "taco-capture:batch_12::29",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/uFsqGDfhU6FV3x59vPvMw8q23r6XMM9EUWdCrcDa.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/uFsqGDfhU6FV3x59vPvMw8q23r6XMM9EUWdCrcDa.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000087.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-390",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.1782051282051282,
+    0.4971153846153846,
+    0.6791666666666667,
+    0.7115384615384616
+   ]
+  ],
+  "annotation_id": 1385,
+  "path": "vision/.runtime/closedset-data/field-packaging/390.jpg",
+  "sha256": "ebf39c03bb8f335e9c45102d4fb3445bd7921fec63230593687861a4995ff97e",
+  "physical_group": "taco-capture:batch_12::29",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/2hrcvLZ3emCIQWEYa2aewcrnNtqbxewvCcSGsAWx.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/2hrcvLZ3emCIQWEYa2aewcrnNtqbxewvCcSGsAWx.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000089.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-394",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.26009615384615387,
+    0.7227564102564102,
+    0.7495192307692308,
+    0.9592948717948718
+   ]
+  ],
+  "annotation_id": 1408,
+  "path": "vision/.runtime/closedset-data/field-packaging/394.jpg",
+  "sha256": "921270ca2b38a8362d0921f94df96c92c27efdfa1ac68e0495f440e395ad4968",
+  "physical_group": "taco-capture:batch_12::31",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/KEH02hdjJnGRgBkM12GkUwgDr4QE1m29hLAL178V.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/KEH02hdjJnGRgBkM12GkUwgDr4QE1m29hLAL178V.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000093.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-395",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4166666666666667,
+    0.33605769230769234,
+    0.6576923076923077,
+    0.9442307692307692
+   ]
+  ],
+  "annotation_id": 1414,
+  "path": "vision/.runtime/closedset-data/field-packaging/395.jpg",
+  "sha256": "fe07fc8151921659182126d67991e9a03b97d85ca1562b66e6f7d47539bd5479",
+  "physical_group": "taco-capture:batch_12::31",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/yPrzUi7fDe7YqBuzo4Xm7I2OajULEKn6rAuC5mXX.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/yPrzUi7fDe7YqBuzo4Xm7I2OajULEKn6rAuC5mXX.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000094.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-397",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.183974358974359,
+    0.24495192307692307,
+    0.7522435897435897,
+    0.7091346153846154
+   ]
+  ],
+  "annotation_id": 1420,
+  "path": "vision/.runtime/closedset-data/field-packaging/397.jpg",
+  "sha256": "1114d695b49ace2b4fa122764de56b6886563c342cef138a2bd0b377576f6a12",
+  "physical_group": "taco-capture:batch_12::32",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/21/sDup0ZtDT6PDPNHhAelQhtuDzKJol0QtTnBqOEvZ.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/21/sDup0ZtDT6PDPNHhAelQhtuDzKJol0QtTnBqOEvZ.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000096.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-399",
+  "source_label": "Normal paper",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.271875,
+    0.375,
+    0.8859375,
+    0.8270833333333333
+   ]
+  ],
+  "annotation_id": 1424,
+  "path": "vision/.runtime/closedset-data/field-packaging/399.jpg",
+  "sha256": "d2da460bf25296a51c201033603558c2973f58559e7539d7303ba4ed8fdaea2f",
+  "physical_group": "taco-capture:batch_12::32",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/29/D9Y4QPI6NghHxY25QeUk04RUcBFBRlUBOpelgkvT.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/29/D9Y4QPI6NghHxY25QeUk04RUcBFBRlUBOpelgkvT.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_12/000098.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-404",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.15384615384615385,
+    0.7286057692307693,
+    0.6740384615384616,
+    0.9706730769230769
+   ]
+  ],
+  "annotation_id": 1429,
+  "path": "vision/.runtime/closedset-data/field-packaging/404.jpg",
+  "sha256": "f05d2133382819c765a7cd43f01f81b168a0e4d1ec0d11cc9d0fa30a06975a02",
+  "physical_group": "taco-capture:batch_13::1",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/05/pwz2wRyRDmdNarGLn1FBvKYcnMZnZhUE4pqKtH3k.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/05/pwz2wRyRDmdNarGLn1FBvKYcnMZnZhUE4pqKtH3k.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000003.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-405",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.23249391025641025,
+    0.4446199519230769,
+    0.5754426282051281,
+    0.6595238221153846
+   ]
+  ],
+  "annotation_id": 1433,
+  "path": "vision/.runtime/closedset-data/field-packaging/405.jpg",
+  "sha256": "ff7c676a92b2bafbfd625fe8924083d1ac8b39314a53d7fb65b51dec4b4fed31",
+  "physical_group": "taco-capture:batch_13::1",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/22/LJ2FxsFQAcscJuTfQ7vZWe34JQXXwl1oISuUu0TK.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/22/LJ2FxsFQAcscJuTfQ7vZWe34JQXXwl1oISuUu0TK.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000004.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-406",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.5525641025641026,
+    0.5185096153846154,
+    0.6605769230769231,
+    0.6411057692307692
+   ]
+  ],
+  "annotation_id": 1438,
+  "path": "vision/.runtime/closedset-data/field-packaging/406.jpg",
+  "sha256": "340bbad7e469fe6d861e1a10aa9992e4cffa515916bcf8e2624e9d1996a1683f",
+  "physical_group": "taco-capture:batch_13::1",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/22/kHdEVoM91KqjKDPft0FIKFqq7KtELEpV2aAnuUEe.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/22/kHdEVoM91KqjKDPft0FIKFqq7KtELEpV2aAnuUEe.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000005.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-409",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.19230769230769232,
+    0.18461538461538463,
+    0.6557692307692308,
+    0.7961538461538461
+   ]
+  ],
+  "annotation_id": 1444,
+  "path": "vision/.runtime/closedset-data/field-packaging/409.jpg",
+  "sha256": "fa517803fef2149b54430c238a8824d3545c05d213422f7d5011d13e2c792ba6",
+  "physical_group": "taco-capture:batch_13::2",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/20/dRFSjMiVKv6YSR7QOHBY61qRnZXIjQsJ4pFdCnN0.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/20/dRFSjMiVKv6YSR7QOHBY61qRnZXIjQsJ4pFdCnN0.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000008.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-420",
+  "source_label": "Drink carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.06570512820512821,
+    0.6552884615384615,
+    0.4657051282051282,
+    0.8375
+   ]
+  ],
+  "annotation_id": 1486,
+  "path": "vision/.runtime/closedset-data/field-packaging/420.jpg",
+  "sha256": "8d78440b7d65ba46f5e05f860f7a22706f1ce8a0bf6a2908c8c74727ace1c436",
+  "physical_group": "taco-capture:batch_13::6",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/15/ldITUWXg9DIuiX1cI4ifDEUS9tou2UueBnqVgHd1.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/15/ldITUWXg9DIuiX1cI4ifDEUS9tou2UueBnqVgHd1.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000019.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-423",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.12403846153846154,
+    0.2503205128205128,
+    0.28197115384615384,
+    0.5586538461538462
+   ]
+  ],
+  "annotation_id": 1499,
+  "path": "vision/.runtime/closedset-data/field-packaging/423.jpg",
+  "sha256": "b2e51b4469d201c9d12e7493251fa78020715f12703412a2ae912b6f0a4894b8",
+  "physical_group": "taco-capture:batch_13::7",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/12/Ad2U6aToTl3Gjau7gAvEMd8NCpAYejqg02MkwEHB.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/12/Ad2U6aToTl3Gjau7gAvEMd8NCpAYejqg02MkwEHB.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000022.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-433",
+  "source_label": "Plastic lid",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.1907051282051282,
+    0.5300480769230769,
+    0.6089743589743589,
+    0.8
+   ]
+  ],
+  "annotation_id": 1555,
+  "path": "vision/.runtime/closedset-data/field-packaging/433.jpg",
+  "sha256": "3947795816f40b97c45f6f16b865466d367b863e984fb0badb71f5671995069e",
+  "physical_group": "taco-capture:batch_13::10",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/20Hh1RUyzc26AM0OCdygr5YNZQyGL03eFJmdhRCn.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/20Hh1RUyzc26AM0OCdygr5YNZQyGL03eFJmdhRCn.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000032.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-435",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.27692307692307694,
+    0.3173076923076923,
+    0.6291666666666667,
+    0.5572115384615385
+   ]
+  ],
+  "annotation_id": 1557,
+  "path": "vision/.runtime/closedset-data/field-packaging/435.jpg",
+  "sha256": "7fad1db6b7da3067b384892284dee4b7d68b0ee44585175eb2af3d7bae873f54",
+  "physical_group": "taco-capture:batch_13::11",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/nWPU2pgxWXM2IjAdFD4b9iV3pUcxfOV3L8f7Wwwr.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/nWPU2pgxWXM2IjAdFD4b9iV3pUcxfOV3L8f7Wwwr.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000034.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-443",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.31159951923076923,
+    0.2736263461538461,
+    0.5978174358974359,
+    0.8135875000000001
+   ]
+  ],
+  "annotation_id": 1571,
+  "path": "vision/.runtime/closedset-data/field-packaging/443.jpg",
+  "sha256": "8bf09281b319b2ca05796bfc9ae9ddb8a6aceb82f34c1f577f09bd6b7350590f",
+  "physical_group": "taco-capture:batch_13::14",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/Gb5sE4mb3DZWXHF5WGmY9mFadmwLx95UuZsLAngj.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/05/05/Gb5sE4mb3DZWXHF5WGmY9mFadmwLx95UuZsLAngj.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000042.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-444",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3842948717948718,
+    0.1579326923076923,
+    0.6471153846153846,
+    0.5846153846153846
+   ]
+  ],
+  "annotation_id": 1572,
+  "path": "vision/.runtime/closedset-data/field-packaging/444.jpg",
+  "sha256": "6715d4c6b1ede7985e2329ab79c86b8dcb721e18cafbca81c9ffcd9f88dbb663",
+  "physical_group": "taco-capture:batch_13::14",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/17/0fb36NSU5KbLHR2pGlVkzb3k5a87u7fzBGemYvNk.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/17/0fb36NSU5KbLHR2pGlVkzb3k5a87u7fzBGemYvNk.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000043.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-449",
+  "source_label": "Drink carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.2980769230769231,
+    0.40576923076923077,
+    0.5272435897435898,
+    0.7790865384615384
+   ]
+  ],
+  "annotation_id": 1584,
+  "path": "vision/.runtime/closedset-data/field-packaging/449.jpg",
+  "sha256": "f8d208d3cc2c4b857e6e05006be42610865b6cbe22b1500b2bbd15e793baeef4",
+  "physical_group": "taco-capture:batch_13::16",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/17/bk5exsPeRCjlacFArWzJr4919oKg4flViBpdNn1G.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/17/bk5exsPeRCjlacFArWzJr4919oKg4flViBpdNn1G.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000048.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-465",
+  "source_label": "Tupperware",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.13966346153846154,
+    0.29903846153846153,
+    0.8459134615384616,
+    0.9996794871794872
+   ]
+  ],
+  "annotation_id": 1642,
+  "path": "vision/.runtime/closedset-data/field-packaging/465.jpg",
+  "sha256": "c3eaa28687d1918bb3c80d8ef48f0cda2ae96ee1c0828a88ea817048f4004526",
+  "physical_group": "taco-capture:batch_13::21",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/09/CmsvujpIv5JHIESjldsPPAnlKVWEtow9KhOeVdFB.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/09/CmsvujpIv5JHIESjldsPPAnlKVWEtow9KhOeVdFB.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000064.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-472",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.3717948717948718,
+    0.3608173076923077,
+    0.7923076923076923,
+    0.7680288461538461
+   ]
+  ],
+  "annotation_id": 1649,
+  "path": "vision/.runtime/closedset-data/field-packaging/472.jpg",
+  "sha256": "a882f57c9ee151b5d86afb62ee461b2b5354e30eb57fe84ecd2fccedc842adce",
+  "physical_group": "taco-capture:batch_13::23",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/07/NCVLkVkn08Q3bM3sEKEOiUJ8jvbGag1KxuPg3UFp.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/07/NCVLkVkn08Q3bM3sEKEOiUJ8jvbGag1KxuPg3UFp.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000071.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-479",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.1,
+    0.18990384615384615,
+    0.8455128205128205,
+    0.74375
+   ]
+  ],
+  "annotation_id": 1656,
+  "path": "vision/.runtime/closedset-data/field-packaging/479.jpg",
+  "sha256": "7dc225f8e79906c888caa7fc0ad1efd32ccb03f5a8f64d6a816df15ea575fa1c",
+  "physical_group": "taco-capture:batch_13::26",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/eSkr49ELHroS42V2mgHOJRpEn2pWzHHzNrzSQeX0.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/eSkr49ELHroS42V2mgHOJRpEn2pWzHHzNrzSQeX0.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000078.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-481",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.015384615384615385,
+    0.26346153846153847,
+    0.9987179487179487,
+    0.8629807692307693
+   ]
+  ],
+  "annotation_id": 1659,
+  "path": "vision/.runtime/closedset-data/field-packaging/481.jpg",
+  "sha256": "b88ce48b1766d3466d72bb0480918ea9d5f469bded896733f73dae6e1f9eb4f6",
+  "physical_group": "taco-capture:batch_13::26",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/Sw8gYz3I3aIDlIeOpXmKymsjfJtuMO5m5lqpTMGE.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/20/Sw8gYz3I3aIDlIeOpXmKymsjfJtuMO5m5lqpTMGE.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000080.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-487",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3173076923076923,
+    0.15096153846153845,
+    0.7532051282051282,
+    0.7326923076923076
+   ]
+  ],
+  "annotation_id": 1677,
+  "path": "vision/.runtime/closedset-data/field-packaging/487.jpg",
+  "sha256": "74f7e20bdf3d71202031cbfee27f6becd67b2356294880032e356a270fbf7aba",
+  "physical_group": "taco-capture:batch_13::28",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/20/jBeYE4Wpn4QCr3ae93lPE3Zw4cep79bRZtyhcCf2.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/20/jBeYE4Wpn4QCr3ae93lPE3Zw4cep79bRZtyhcCf2.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000086.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-492",
+  "source_label": "Plastic lid",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.0003205128205128205,
+    0.13173076923076923,
+    0.9743589743589743,
+    0.8685096153846154
+   ]
+  ],
+  "annotation_id": 1686,
+  "path": "vision/.runtime/closedset-data/field-packaging/492.jpg",
+  "sha256": "def816befb809955b9bd210e64456335b7cbaa9fd31458bdc6a071b9f1bed2e5",
+  "physical_group": "taco-capture:batch_13::30",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/06/8DQC1wTJrf35DBUHRotBxSU5KkCE1E6ONSmKUe7u.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/06/8DQC1wTJrf35DBUHRotBxSU5KkCE1E6ONSmKUe7u.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000091.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-493",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3126602564102564,
+    0.08822115384615385,
+    0.6533653846153846,
+    0.9502403846153846
+   ]
+  ],
+  "annotation_id": 1687,
+  "path": "vision/.runtime/closedset-data/field-packaging/493.jpg",
+  "sha256": "ded14c42c75acb95e5219d93818323620ce9574e2da3613179b364248612e499",
+  "physical_group": "taco-capture:batch_13::30",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/06/Kzj1YLhfJSJ3zA9gcIaowfQoqtseC9k4lSHJy7Ol.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/06/Kzj1YLhfJSJ3zA9gcIaowfQoqtseC9k4lSHJy7Ol.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_13/000092.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-502",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.30528846153846156,
+    0.253525641025641,
+    0.7396634615384615,
+    0.8272435897435897
+   ]
+  ],
+  "annotation_id": 1701,
+  "path": "vision/.runtime/closedset-data/field-packaging/502.jpg",
+  "sha256": "5040976740f8453104ae1720c462b53248b86773b733de724ce03fc2b1db50ec",
+  "physical_group": "taco-capture:batch_14::0",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/03/NEpK7xmKhVP0P5O5DuQariSO9lyCTTScis6MoABH.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/03/NEpK7xmKhVP0P5O5DuQariSO9lyCTTScis6MoABH.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_14/000001.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-514",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.11177884615384616,
+    0.3685897435897436,
+    0.9706730769230769,
+    0.7506410256410256
+   ]
+  ],
+  "annotation_id": 1718,
+  "path": "vision/.runtime/closedset-data/field-packaging/514.jpg",
+  "sha256": "9611178715d3ab7149fff796601de2d76633c9c4e57ec46ce9cb9912e90ac45f",
+  "physical_group": "taco-capture:batch_14::4",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/10/Hvs8MNxDjBRH5NvKGAMyfWPXB03VswOBFccl8iER.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/10/Hvs8MNxDjBRH5NvKGAMyfWPXB03VswOBFccl8iER.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_14/000013.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-549",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.203125,
+    0,
+    0.8187500000000001,
+    0.8694444514767933
+   ]
+  ],
+  "annotation_id": 1777,
+  "path": "vision/.runtime/closedset-data/field-packaging/549.jpg",
+  "sha256": "02d25ed8d6788e616b422a58a7c18997571a36d28b0b3db29a382675900eda28",
+  "physical_group": "taco-capture:batch_14::16",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/376/GUuRh52FfBsDEVLpa1hIpbS4fSoMqjVwxBWn6D8o.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/376/GUuRh52FfBsDEVLpa1hIpbS4fSoMqjVwxBWn6D8o.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_14/000048.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-562",
+  "source_label": "Normal paper",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.210978835978836,
+    0.4439484126984127,
+    0.6960978835978836,
+    0.7455357142857143
+   ]
+  ],
+  "annotation_id": 1792,
+  "path": "vision/.runtime/closedset-data/field-packaging/562.jpg",
+  "sha256": "4027d7a1b3faf84e4d087fcde1481aa95ea981a08ae9f7bbd8f7c0b489e200ea",
+  "physical_group": "taco-capture:batch_14::20",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/700/d8XRalFOJqDlFSFCVfdjghoQJvmHxQrZ6KmB7QCr.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/700/d8XRalFOJqDlFSFCVfdjghoQJvmHxQrZ6KmB7QCr.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_14/000061.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-563",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.27645502645502645,
+    0.3898809523809524,
+    0.5284391534391535,
+    0.4801587301587302
+   ]
+  ],
+  "annotation_id": 1794,
+  "path": "vision/.runtime/closedset-data/field-packaging/563.jpg",
+  "sha256": "da16b6f2ac303aa00535c66bea8b2ec8cf65d4ffc0323a5f87554d5769b531ad",
+  "physical_group": "taco-capture:batch_14::20",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/08/qUkbVbFIdp1GALezUAeE4Bvmxg7nJgSMqF9evxvf.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/08/qUkbVbFIdp1GALezUAeE4Bvmxg7nJgSMqF9evxvf.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_14/000062.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-573",
+  "source_label": "Normal paper",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.07308201058201058,
+    0.5548115079365079,
+    0.3373015873015873,
+    0.8462301587301587
+   ]
+  ],
+  "annotation_id": 1808,
+  "path": "vision/.runtime/closedset-data/field-packaging/573.jpg",
+  "sha256": "a29343632819c166a965dd8443d18c700df81f79334af41ffcdfe583511343b9",
+  "physical_group": "taco-capture:batch_14::24",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/700/MwbyFjAhX01Z38d6KthL9bFcJbcXQhGMirJAqUrN.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/700/MwbyFjAhX01Z38d6KthL9bFcJbcXQhGMirJAqUrN.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_14/000072.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-578",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3740079365079365,
+    0.5575396825396826,
+    0.794973544973545,
+    0.7574404761904762
+   ]
+  ],
+  "annotation_id": 1813,
+  "path": "vision/.runtime/closedset-data/field-packaging/578.jpg",
+  "sha256": "c2e756bc4ab390049f103a4ebb3fb598896cb502c6df3879514c4341cf449cf2",
+  "physical_group": "taco-capture:batch_14::25",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/pxx7Jdo9IYOZEH49Aqpj12iCJ3yEKcKGd0eWaXxW.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/pxx7Jdo9IYOZEH49Aqpj12iCJ3yEKcKGd0eWaXxW.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_14/000077.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-593",
+  "source_label": "Meal carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.3578042328042328,
+    0.4732142857142857,
+    0.5677910052910053,
+    0.578125
+   ]
+  ],
+  "annotation_id": 1841,
+  "path": "vision/.runtime/closedset-data/field-packaging/593.jpg",
+  "sha256": "89ae88f031959b2d0a215f80eb644c1612e1f61b137564561fcdccd18b12fc6f",
+  "physical_group": "taco-capture:batch_14::30",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/dL2HGE4Y3kRoSWZyNNQfJN4QIeQEubZBSjSV3mx1.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/dL2HGE4Y3kRoSWZyNNQfJN4QIeQEubZBSjSV3mx1.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_14/000092.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-600",
+  "source_label": "Plastic lid",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4086639880952381,
+    0.5359126984126985,
+    0.5845238095238094,
+    0.6668650793650794
+   ]
+  ],
+  "annotation_id": 1878,
+  "path": "vision/.runtime/closedset-data/field-packaging/600.jpg",
+  "sha256": "43fea3226a8a6f68a83ca89d227e1b1ac27425d080519348a6ff4d78e5c5d3f7",
+  "physical_group": "taco-capture:batch_14::33",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/AxssZDpU4GPrsB4AqWVneQmSjUpMkAzSbYXHaXN1.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/AxssZDpU4GPrsB4AqWVneQmSjUpMkAzSbYXHaXN1.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_14/000099.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-604",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3994708994708995,
+    0.5505952380952381,
+    0.5003306878306878,
+    0.6790674603174603
+   ]
+  ],
+  "annotation_id": 1892,
+  "path": "vision/.runtime/closedset-data/field-packaging/604.jpg",
+  "sha256": "e2ec5918a59abf0db2eb756e55e7047f2fbfde0293e57dfdafac76545e042a73",
+  "physical_group": "taco-capture:batch_15::1",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/i3w07uOxYXwtVnraXIeVnfixBntNdhOTYHd4yZmB.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/i3w07uOxYXwtVnraXIeVnfixBntNdhOTYHd4yZmB.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_15/000003.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-606",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.31283068783068785,
+    0.5859375,
+    0.5701058201058201,
+    0.7206101190476191
+   ]
+  ],
+  "annotation_id": 1895,
+  "path": "vision/.runtime/closedset-data/field-packaging/606.jpg",
+  "sha256": "09f8eea658aa3632879b67870d2fddbdbe6d51df7bc6efefffc277e55c2cd9ee",
+  "physical_group": "taco-capture:batch_15::1",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/C94h0jsQAd6HO5qBqDsumETAVTLv07v3TaglBdn4.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/C94h0jsQAd6HO5qBqDsumETAVTLv07v3TaglBdn4.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_15/000005.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-618",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.49264705882352944,
+    0.48713235294117646,
+    0.5878267973856209,
+    0.6966911764705882
+   ]
+  ],
+  "annotation_id": 1948,
+  "path": "vision/.runtime/closedset-data/field-packaging/618.jpg",
+  "sha256": "409a4d25aae58cec83c3872c172c31cacea7dd115c53d36fe9a49d093456ac37",
+  "physical_group": "taco-capture:batch_15::5",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/21/6GL5V0YjsgMCtnb6Eb50HRk2WFq78lteGqjTUGn0.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/21/6GL5V0YjsgMCtnb6Eb50HRk2WFq78lteGqjTUGn0.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_15/000017.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-649",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4117063492063492,
+    0.34970238095238093,
+    0.7516534391534392,
+    0.7824900793650794
+   ]
+  ],
+  "annotation_id": 2097,
+  "path": "vision/.runtime/closedset-data/field-packaging/649.jpg",
+  "sha256": "d293717f1c64aa9b22a33075b1bad33cf1eedc72a6a17ec6b02fff0c77eb5d83",
+  "physical_group": "taco-capture:batch_15::16",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/gWCEkivbkjMctYnCFqD1NaV8UWreSrTTxE4D1swx.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/gWCEkivbkjMctYnCFqD1NaV8UWreSrTTxE4D1swx.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_15/000048.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-650",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5062830687830688,
+    0.24776785714285715,
+    0.7791005291005291,
+    0.748015873015873
+   ]
+  ],
+  "annotation_id": 2099,
+  "path": "vision/.runtime/closedset-data/field-packaging/650.jpg",
+  "sha256": "e5262ee6fffd3b9d2ce923fc99fe1a7382a25cbbbe7efa26294b0257402e9cdd",
+  "physical_group": "taco-capture:batch_15::16",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/TcZ0wQGfNnPAQPVz5ckhYjQ7Th7DNsWvAA7LOWNt.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/TcZ0wQGfNnPAQPVz5ckhYjQ7Th7DNsWvAA7LOWNt.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_15/000049.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-654",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.43915343915343913,
+    0.3177083333333333,
+    0.7020502645502645,
+    0.685515873015873
+   ]
+  ],
+  "annotation_id": 2115,
+  "path": "vision/.runtime/closedset-data/field-packaging/654.jpg",
+  "sha256": "c47fc66e838221f2b1cde0d6e36b8e6d5ab72c28f88ac8ba256767956c641e55",
+  "physical_group": "taco-capture:batch_15::17",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/TDnMeqRXg7B4sayyCPdFhQWaHfHMsGtubhwUxq55.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/TDnMeqRXg7B4sayyCPdFhQWaHfHMsGtubhwUxq55.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_15/000053.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-663",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3046875,
+    0.07877604166666667,
+    0.462890625,
+    0.13932291666666666
+   ]
+  ],
+  "annotation_id": 2131,
+  "path": "vision/.runtime/closedset-data/field-packaging/663.jpg",
+  "sha256": "27a838647f3087154a1ff9d81ba4b5983a5d0ec0e63d7d3a2d8090ec0291a2d3",
+  "physical_group": "taco-capture:batch_15::20",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/21/alWpJ8mZtZ3kbgMBb1fn1R7l5hQdSQBX7BCUo5kF.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/08/21/alWpJ8mZtZ3kbgMBb1fn1R7l5hQdSQBX7BCUo5kF.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_15/000062.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-672",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4035096405228758,
+    0.2614549172794118,
+    0.5084933006535948,
+    0.38400392156862745
+   ]
+  ],
+  "annotation_id": 2160,
+  "path": "vision/.runtime/closedset-data/field-packaging/672.jpg",
+  "sha256": "0664b2785e087c7c2fcc7ce4179720beed925777941c93eea119716248735bd3",
+  "physical_group": "taco-capture:batch_15::23",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/31/wTMf2X4zPFkhKQdYuGRmMobqa6p9qtVuUaq2Qaek.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/31/wTMf2X4zPFkhKQdYuGRmMobqa6p9qtVuUaq2Qaek.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_15/000071.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-673",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3639322916666667,
+    0.4658203125,
+    0.6822916666666666,
+    0.5908203125
+   ]
+  ],
+  "annotation_id": 2164,
+  "path": "vision/.runtime/closedset-data/field-packaging/673.jpg",
+  "sha256": "0cf3c5a091ff4ad2ea75addcdf2bc4391da9dc10300c4b28ae1a5c018dcf3045",
+  "physical_group": "taco-capture:batch_15::24",
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/12/iFNAA7JnYGdx9tx315GcZQZUf6dH0E7khiRjkfJO.jpeg",
+  "photo_page": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/12/iFNAA7JnYGdx9tx315GcZQZUf6dH0E7khiRjkfJO.jpeg",
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "source_file": "batch_15/000072.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-692",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.176062091503268,
+    0.2702205882352941,
+    0.6507352941176471,
+    0.6121323529411765
+   ]
+  ],
+  "annotation_id": 2214,
+  "path": "vision/.runtime/closedset-data/field-packaging/692.jpg",
+  "sha256": "c1fb6363ffc3904a3945f17a26158b2821e8413a60b357a96f7bbbdd1cf86157",
+  "physical_group": "taco-capture:batch_2::2",
+  "url": "https://img.tacodataset.org/img/33978354478.jpg",
+  "photo_page": "https://img.tacodataset.org/img/33978354478.jpg",
+  "source_license_id": null,
+  "source_file": "batch_2/000008.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-694",
+  "source_label": "Plastic lid",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4209558823529412,
+    0.5343137254901961,
+    0.5520833333333334,
+    0.681781045751634
+   ]
+  ],
+  "annotation_id": 2221,
+  "path": "vision/.runtime/closedset-data/field-packaging/694.jpg",
+  "sha256": "c3ec6e81775bdd068be9927af4faec589b82af6aa3eb2fb2d7f89590c104e2ac",
+  "physical_group": "taco-capture:batch_2::3",
+  "url": "https://img.tacodataset.org/img/46939418515.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939418515.jpg",
+  "source_license_id": null,
+  "source_file": "batch_2/000010.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-697",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.5061274509803921,
+    0.522671568627451,
+    0.701797385620915,
+    0.6262254901960784
+   ]
+  ],
+  "annotation_id": 2227,
+  "path": "vision/.runtime/closedset-data/field-packaging/697.jpg",
+  "sha256": "8de2ea9b3e86b77e0e42517915c34f5bc00554ff77f335f94789b779147803f0",
+  "physical_group": "taco-capture:batch_2::5",
+  "url": "https://img.tacodataset.org/img/46939420395.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939420395.jpg",
+  "source_license_id": null,
+  "source_file": "batch_2/000015.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-699",
+  "source_label": "Wrapping paper",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.33251633986928103,
+    0.5738357843137255,
+    0.47181372549019607,
+    0.7037377450980392
+   ]
+  ],
+  "annotation_id": 2229,
+  "path": "vision/.runtime/closedset-data/field-packaging/699.jpg",
+  "sha256": "88ae3151b7ce0fc51df4d15488a7668a7205f541d04c266957e83d866e14f2a0",
+  "physical_group": "taco-capture:batch_2::5",
+  "url": "https://img.tacodataset.org/img/33978359458.jpg",
+  "photo_page": "https://img.tacodataset.org/img/33978359458.jpg",
+  "source_license_id": null,
+  "source_file": "batch_2/000017.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-732",
+  "source_label": "Plastic lid",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4113562091503268,
+    0.5278799019607843,
+    0.5571895424836601,
+    0.6360294117647058
+   ]
+  ],
+  "annotation_id": 2306,
+  "path": "vision/.runtime/closedset-data/field-packaging/732.jpg",
+  "sha256": "6917d9f477ece13d3b7dcd034e0ba50d9af9541fe0df6c31c9ccaeccbd0c39e2",
+  "physical_group": "taco-capture:batch_2::18",
+  "url": "https://img.tacodataset.org/img/47855707671.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47855707671.jpg",
+  "source_license_id": null,
+  "source_file": "batch_2/000054.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-742",
+  "source_label": "Normal paper",
+  "category": "Paper",
+  "boxes": [
+   [
+    0,
+    0.6139705882352942,
+    0.12071078431372549,
+    0.7691993464052288
+   ]
+  ],
+  "annotation_id": 2325,
+  "path": "vision/.runtime/closedset-data/field-packaging/742.jpg",
+  "sha256": "eef93afee05b1f03f6278267a4570a9efd1100101a323ba3418c013417cd6820",
+  "physical_group": "taco-capture:batch_2::21",
+  "url": "https://img.tacodataset.org/img/46939446335.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939446335.jpg",
+  "source_license_id": null,
+  "source_file": "batch_2/000064.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-745",
+  "source_label": "Corrugated carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.23488562091503268,
+    0.507046568627451,
+    0.3684640522875817,
+    0.6170343137254902
+   ]
+  ],
+  "annotation_id": 2328,
+  "path": "vision/.runtime/closedset-data/field-packaging/745.jpg",
+  "sha256": "d5218f7ce15c4748b520d745a1596f318b0d00801212ff5e1a22923331498288",
+  "physical_group": "taco-capture:batch_2::22",
+  "url": "https://img.tacodataset.org/img/32911590747.jpg",
+  "photo_page": "https://img.tacodataset.org/img/32911590747.jpg",
+  "source_license_id": null,
+  "source_file": "batch_2/000068.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-750",
+  "source_label": "Meal carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.3762254901960784,
+    0.5238970588235294,
+    0.5441176470588235,
+    0.663296568627451
+   ]
+  ],
+  "annotation_id": 2335,
+  "path": "vision/.runtime/closedset-data/field-packaging/750.jpg",
+  "sha256": "6b09ca7509753299084e5230bfb3ff02a0b85bbca0f6eb20afd945cd39820d61",
+  "physical_group": "taco-capture:batch_2::24",
+  "url": "https://img.tacodataset.org/img/40889078143.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889078143.jpg",
+  "source_license_id": null,
+  "source_file": "batch_2/000073.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-753",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.49019607843137253,
+    0.37745098039215685,
+    0.6338848039215687,
+    0.6156045751633987
+   ]
+  ],
+  "annotation_id": 2342,
+  "path": "vision/.runtime/closedset-data/field-packaging/753.jpg",
+  "sha256": "62250fbbc93a895737a6ede0f18260448dd632b65b2fdfc1ca82b3e7fe603c48",
+  "physical_group": "taco-capture:batch_2::25",
+  "url": "https://img.tacodataset.org/img/40889079733.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889079733.jpg",
+  "source_license_id": null,
+  "source_file": "batch_2/000076.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-765",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.6078431372549019,
+    0.43106617647058826,
+    0.7892156862745098,
+    0.5738357843137255
+   ]
+  ],
+  "annotation_id": 2376,
+  "path": "vision/.runtime/closedset-data/field-packaging/765.jpg",
+  "sha256": "e077410ff53263b36285983fabbdfdfc8edace24300cda6a34a604af691f64bb",
+  "physical_group": "taco-capture:batch_2::29",
+  "url": "https://img.tacodataset.org/img/47066278964.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066278964.jpg",
+  "source_license_id": null,
+  "source_file": "batch_2/000088.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-783",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.23447712418300654,
+    0.42800245098039214,
+    0.37745098039215685,
+    0.5603553921568627
+   ]
+  ],
+  "annotation_id": 2493,
+  "path": "vision/.runtime/closedset-data/field-packaging/783.jpg",
+  "sha256": "29c3ec8a5401ee89891b75f130ae2fb9248b32a2f9806ea7cee847fd937e3bc8",
+  "physical_group": "taco-capture:batch_3:IMG_:1664",
+  "url": "https://img.tacodataset.org/img/40889122913.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889122913.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_4994.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-794",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.15645424836601307,
+    0.38357843137254904,
+    0.7352941176470589,
+    0.5977328431372549
+   ]
+  ],
+  "annotation_id": 2514,
+  "path": "vision/.runtime/closedset-data/field-packaging/794.jpg",
+  "sha256": "3c4b84ec09c94e1b72e658721f4722064c17576a62ebd5caddc44566b2977b88",
+  "physical_group": "taco-capture:batch_3:IMG_:1681",
+  "url": "https://img.tacodataset.org/img/47066317984.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066317984.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_5043.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-795",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.46200980392156865,
+    0.649203431372549,
+    0.7099673202614379,
+    0.9362745098039216
+   ]
+  ],
+  "annotation_id": 2515,
+  "path": "vision/.runtime/closedset-data/field-packaging/795.jpg",
+  "sha256": "c951f718fcc52318adfb7e4fed6bd8a30d61c1367291f380276763be2cf82d29",
+  "physical_group": "taco-capture:batch_3:IMG_:1681",
+  "url": "https://img.tacodataset.org/img/32911652517.jpg",
+  "photo_page": "https://img.tacodataset.org/img/32911652517.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_5044.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-796",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.47671568627450983,
+    0.42769607843137253,
+    0.9485294117647058,
+    0.7760416666666666
+   ]
+  ],
+  "annotation_id": 2516,
+  "path": "vision/.runtime/closedset-data/field-packaging/796.jpg",
+  "sha256": "6080b873fce601df3d4d9a219da6983234e8385c136e6cd6e08999abdd71861b",
+  "physical_group": "taco-capture:batch_3:IMG_:1681",
+  "url": "https://img.tacodataset.org/img/47855760881.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47855760881.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_5045.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-802",
+  "source_label": "Meal carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.5465686274509803,
+    0.3431372549019608,
+    0.8308823529411765,
+    0.7613357843137255
+   ]
+  ],
+  "annotation_id": 2527,
+  "path": "vision/.runtime/closedset-data/field-packaging/802.jpg",
+  "sha256": "d4d7eb1ae78ca75cf948986cc25c5fccbb931f09f3a9c2345ff53e6d3f31589b",
+  "physical_group": "taco-capture:batch_3:IMG_:1684",
+  "url": "https://img.tacodataset.org/img/47855767551.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47855767551.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_5052.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-803",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.6511437908496732,
+    0.29105392156862747,
+    0.7524509803921569,
+    0.47579656862745096
+   ]
+  ],
+  "annotation_id": 2528,
+  "path": "vision/.runtime/closedset-data/field-packaging/803.jpg",
+  "sha256": "c97f248ee0e56c1304712681111537b76ca750babdf948e90c0ac5a972ffd2ca",
+  "physical_group": "taco-capture:batch_3:IMG_:1684",
+  "url": "https://img.tacodataset.org/img/46939499105.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939499105.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_5053.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-806",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.37540849673202614,
+    0.4742647058823529,
+    0.5334967320261438,
+    0.5943627450980392
+   ]
+  ],
+  "annotation_id": 2540,
+  "path": "vision/.runtime/closedset-data/field-packaging/806.jpg",
+  "sha256": "75207e1aa54258762334404e36dfddd6fbd24b77c0d7b032cf4f2fdb2d9de863",
+  "physical_group": "taco-capture:batch_3:IMG_:1685",
+  "url": "https://img.tacodataset.org/img/46939500395.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939500395.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_5056.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-817",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.45955882352941174,
+    0.5143995098039216,
+    0.826797385620915,
+    0.7708333333333334
+   ]
+  ],
+  "annotation_id": 2557,
+  "path": "vision/.runtime/closedset-data/field-packaging/817.jpg",
+  "sha256": "b327c8fb22289e1bd1831dd876aaf8059f85df2ce56b7bec5e8e405fa2271363",
+  "physical_group": "taco-capture:batch_3:IMG_:1621",
+  "url": "https://img.tacodataset.org/img/40889152403.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889152403.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_4865.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-820",
+  "source_label": "Corrugated carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.10130718954248366,
+    0.4319852941176471,
+    0.994281045751634,
+    0.9298406862745098
+   ]
+  ],
+  "annotation_id": 2563,
+  "path": "vision/.runtime/closedset-data/field-packaging/820.jpg",
+  "sha256": "6a7dac5e33bbf0a60b49b576be7111db31edd68478cc6b2fdb36d3c1f7c69ccd",
+  "physical_group": "taco-capture:batch_3:IMG_:1624",
+  "url": "https://img.tacodataset.org/img/40889157373.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889157373.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_4874.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-821",
+  "source_label": "Corrugated carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.06954656862745098,
+    0.16258169934640523,
+    0.7377450980392157,
+    0.9983660130718954
+   ]
+  ],
+  "annotation_id": 2564,
+  "path": "vision/.runtime/closedset-data/field-packaging/821.jpg",
+  "sha256": "46434ac37a67cc5b5fe39be7e369568bff9fd55fbd80f03f5077078aaced7179",
+  "physical_group": "taco-capture:batch_3:IMG_:1625",
+  "url": "https://img.tacodataset.org/img/40889158193.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889158193.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_4875.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-823",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.13194444444444445,
+    0.21568627450980393,
+    0.8884803921568627,
+    0.6020220588235294
+   ]
+  ],
+  "annotation_id": 2568,
+  "path": "vision/.runtime/closedset-data/field-packaging/823.jpg",
+  "sha256": "476e4cb08063ff2ce4ff0d2cddd89f1a73e3796a021ae338e639f34fe6b75403",
+  "physical_group": "taco-capture:batch_3:IMG_:1625",
+  "url": "https://img.tacodataset.org/img/47066341784.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066341784.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_4877.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-824",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.17647058823529413,
+    0.012254901960784314,
+    0.6381740196078431,
+    0.3553921568627451
+   ]
+  ],
+  "annotation_id": 2570,
+  "path": "vision/.runtime/closedset-data/field-packaging/824.jpg",
+  "sha256": "f99acbe9eab8c91b6bc9a1ee2bb101667538524b8bd7d2484e603bcb0e550db5",
+  "physical_group": "taco-capture:batch_3:IMG_:1626",
+  "url": "https://img.tacodataset.org/img/47803620622.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47803620622.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_4878.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-825",
+  "source_label": "Spread tub",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.29534313725490197,
+    0.2107843137254902,
+    0.8366013071895425,
+    0.7757352941176471
+   ]
+  ],
+  "annotation_id": 2572,
+  "path": "vision/.runtime/closedset-data/field-packaging/825.jpg",
+  "sha256": "4c8d491a6eea2e98ba8e56f23b2a55f96ec25effc9c7a8f4ef49474ee244798f",
+  "physical_group": "taco-capture:batch_3:IMG_:1626",
+  "url": "https://img.tacodataset.org/img/47803621202.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47803621202.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_4879.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-850",
+  "source_label": "Normal paper",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.042483660130718956,
+    0.16758578431372548,
+    0.8913398692810458,
+    0.725796568627451
+   ]
+  ],
+  "annotation_id": 2628,
+  "path": "vision/.runtime/closedset-data/field-packaging/850.jpg",
+  "sha256": "c65b69dd3f7459c10fd7b8b6c55bb1342ef8838f37a71d4213e70b89a1d1954a",
+  "physical_group": "taco-capture:batch_3:IMG_:1644",
+  "url": "https://img.tacodataset.org/img/33978469938.jpg",
+  "photo_page": "https://img.tacodataset.org/img/33978469938.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_4934.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-852",
+  "source_label": "Paper bag",
+  "category": "Paper",
+  "boxes": [
+   [
+    0,
+    0.28278186274509803,
+    0.8566176470588235,
+    0.9984681372549019
+   ]
+  ],
+  "annotation_id": 2634,
+  "path": "vision/.runtime/closedset-data/field-packaging/852.jpg",
+  "sha256": "f123d63a826c9a035d1933ab56b7a07b72770adf96029592642ac05e6d53c092",
+  "physical_group": "taco-capture:batch_3:IMG_:1646",
+  "url": "https://img.tacodataset.org/img/47855808451.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47855808451.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_4939.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-869",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.17738970588235295,
+    0.34558823529411764,
+    0.6669730392156863,
+    0.9162581699346405
+   ]
+  ],
+  "annotation_id": 2708,
+  "path": "vision/.runtime/closedset-data/field-packaging/869.jpg",
+  "sha256": "c6fae119e6a2794dd9bb6bcfe641d21e51edcb1184d01b876b1ab496ddc0bd53",
+  "physical_group": "taco-capture:batch_3:IMG_:1687",
+  "url": "https://img.tacodataset.org/img/47803646592.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47803646592.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_5063.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-870",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.43167892156862747,
+    0.44362745098039214,
+    0.8560049019607843,
+    0.7973856209150327
+   ]
+  ],
+  "annotation_id": 2709,
+  "path": "vision/.runtime/closedset-data/field-packaging/870.jpg",
+  "sha256": "55a66eefc7ad8374619492e9a36c4f52819effed4f180d008ef4c04afb2668ca",
+  "physical_group": "taco-capture:batch_3:IMG_:1688",
+  "url": "https://img.tacodataset.org/img/32911713097.jpg",
+  "photo_page": "https://img.tacodataset.org/img/32911713097.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_5064.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-872",
+  "source_label": "Tupperware",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.0004084967320261438,
+    0.2034313725490196,
+    0.4987745098039216,
+    0.6121323529411765
+   ]
+  ],
+  "annotation_id": 2713,
+  "path": "vision/.runtime/closedset-data/field-packaging/872.jpg",
+  "sha256": "47539d3c21d536acfb08732ca3012ce5a0e85b072921d6e09081f8566a458a34",
+  "physical_group": "taco-capture:batch_3:IMG_:1688",
+  "url": "https://img.tacodataset.org/img/47066377524.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066377524.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_5066.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-873",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.625,
+    0.13725490196078433,
+    0.9934640522875817,
+    0.32996323529411764
+   ]
+  ],
+  "annotation_id": 2715,
+  "path": "vision/.runtime/closedset-data/field-packaging/873.jpg",
+  "sha256": "70fd19b2da03e39d60ca577e8f0a4852b405fbcbde168d8f5aff951e19c65d1b",
+  "physical_group": "taco-capture:batch_3:IMG_:1689",
+  "url": "https://img.tacodataset.org/img/47855823101.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47855823101.jpg",
+  "source_license_id": null,
+  "source_file": "batch_3/IMG_5067.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-911",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4750816993464052,
+    0.6323529411764706,
+    0.6274509803921569,
+    0.7818627450980392
+   ]
+  ],
+  "annotation_id": 2819,
+  "path": "vision/.runtime/closedset-data/field-packaging/911.jpg",
+  "sha256": "02d65b2c3fd76f38e99c8532e8b0b953f35068d1be09742165479c4cb40ff721",
+  "physical_group": "taco-capture:batch_4::13",
+  "url": "https://img.tacodataset.org/img/40889471933.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889471933.jpg",
+  "source_license_id": null,
+  "source_file": "batch_4/000040.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-928",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.6090686274509803,
+    0.48080065359477125,
+    0.8848039215686274,
+    0.6348039215686274
+   ]
+  ],
+  "annotation_id": 2842,
+  "path": "vision/.runtime/closedset-data/field-packaging/928.jpg",
+  "sha256": "39236011190bf93b1b21212fb23630ba72c66ab6dfd01c024bf4efdcdcd45b18",
+  "physical_group": "taco-capture:batch_4::19",
+  "url": "https://img.tacodataset.org/img/40889487943.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889487943.jpg",
+  "source_license_id": null,
+  "source_file": "batch_4/000058.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-983",
+  "source_label": "Paper bag",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.2520424836601307,
+    0.4420955882352941,
+    0.47875816993464054,
+    0.6155024509803921
+   ]
+  ],
+  "annotation_id": 2957,
+  "path": "vision/.runtime/closedset-data/field-packaging/983.jpg",
+  "sha256": "46abca215b4017a6e585a48aed278b794409d62143a1ec50fd707a75a9e82892",
+  "physical_group": "taco-capture:batch_5::30",
+  "url": "https://img.tacodataset.org/img/46939881055.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939881055.jpg",
+  "source_license_id": null,
+  "source_file": "batch_5/000092.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-987",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5110294117647058,
+    0.4362745098039216,
+    0.6455269607843137,
+    0.5800653594771242
+   ]
+  ],
+  "annotation_id": 2965,
+  "path": "vision/.runtime/closedset-data/field-packaging/987.jpg",
+  "sha256": "e8455f28d6952b3146fd7eca2e846acb9d6094d0b83e57f0678e47fc69998ae4",
+  "physical_group": "taco-capture:batch_5::32",
+  "url": "https://img.tacodataset.org/img/47066694544.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066694544.jpg",
+  "source_license_id": null,
+  "source_file": "batch_5/000096.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1001",
+  "source_label": "Drink carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.46292892156862747,
+    0.3014705882352941,
+    0.5765931372549019,
+    0.4035947712418301
+   ]
+  ],
+  "annotation_id": 2988,
+  "path": "vision/.runtime/closedset-data/field-packaging/1001.jpg",
+  "sha256": "5927ed1a6badec81dca5135c2754270d85e6df2fbb1945a7fdbf4ad104fc419d",
+  "physical_group": "taco-capture:batch_5::34",
+  "url": "https://img.tacodataset.org/img/40889560513.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889560513.jpg",
+  "source_license_id": null,
+  "source_file": "batch_5/000102.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1003",
+  "source_label": "Corrugated carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.2193627450980392,
+    0.5428921568627451,
+    0.5726102941176471,
+    0.8423202614379085
+   ]
+  ],
+  "annotation_id": 2991,
+  "path": "vision/.runtime/closedset-data/field-packaging/1003.jpg",
+  "sha256": "a5ad0fa06d382fa55a9e54dee6bef44fe96bc608703544ce8dbda894da72fa93",
+  "physical_group": "taco-capture:batch_5::34",
+  "url": "https://img.tacodataset.org/img/40889561193.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889561193.jpg",
+  "source_license_id": null,
+  "source_file": "batch_5/000104.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1008",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5089869281045751,
+    0.3753063725490196,
+    0.627859477124183,
+    0.49387254901960786
+   ]
+  ],
+  "annotation_id": 3008,
+  "path": "vision/.runtime/closedset-data/field-packaging/1008.jpg",
+  "sha256": "4a6646e0577626e02de2a28b3d1c529a2aa8095db83309c96e6f376a8ebe9637",
+  "physical_group": "taco-capture:batch_5::40",
+  "url": "https://img.tacodataset.org/img/47803956702.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47803956702.jpg",
+  "source_license_id": null,
+  "source_file": "batch_5/000120.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1015",
+  "source_label": "Meal carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.34558823529411764,
+    0.7397875816993464,
+    0.4966299019607843,
+    0.8541666666666666
+   ]
+  ],
+  "annotation_id": 3025,
+  "path": "vision/.runtime/closedset-data/field-packaging/1015.jpg",
+  "sha256": "4595bb8fa68c3e15297cd841983b81b966f07284d1bef94cddfa2b46b1eed7e7",
+  "physical_group": "taco-capture:batch_5::38",
+  "url": "https://img.tacodataset.org/img/40889567233.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889567233.jpg",
+  "source_license_id": null,
+  "source_file": "batch_5/000116.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1041",
+  "source_label": "Paper bag",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.1715686274509804,
+    0.5275735294117647,
+    0.5294117647058824,
+    0.8072916666666666
+   ]
+  ],
+  "annotation_id": 3100,
+  "path": "vision/.runtime/closedset-data/field-packaging/1041.jpg",
+  "sha256": "da038a8879f724b1f0c8319a51dfc57fdc7c5eaa44e1ba5a62fd5001c05f5111",
+  "physical_group": "taco-capture:batch_5::8",
+  "url": "https://img.tacodataset.org/img/32912047857.jpg",
+  "photo_page": "https://img.tacodataset.org/img/32912047857.jpg",
+  "source_license_id": null,
+  "source_file": "batch_5/000024.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1064",
+  "source_label": "Corrugated carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.3227124183006536,
+    0.34589460784313725,
+    0.6303104575163399,
+    0.5520833333333334
+   ]
+  ],
+  "annotation_id": 3159,
+  "path": "vision/.runtime/closedset-data/field-packaging/1064.jpg",
+  "sha256": "7ea9abdd6e713b25bc9bdf66dae5b319ba1022a7ad817847e0d12becdac59fe4",
+  "physical_group": "taco-capture:batch_5::16",
+  "url": "https://img.tacodataset.org/img/33978899298.jpg",
+  "photo_page": "https://img.tacodataset.org/img/33978899298.jpg",
+  "source_license_id": null,
+  "source_file": "batch_5/000049.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1065",
+  "source_label": "Meal carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.2708333333333333,
+    0.5603553921568627,
+    0.4133986928104575,
+    0.7193627450980392
+   ]
+  ],
+  "annotation_id": 3164,
+  "path": "vision/.runtime/closedset-data/field-packaging/1065.jpg",
+  "sha256": "f2404ca5af142b088e72bab8f74ba1c65df8ce6d3a55c7d6609894b49b67ecd6",
+  "physical_group": "taco-capture:batch_5::16",
+  "url": "https://img.tacodataset.org/img/47066742954.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066742954.jpg",
+  "source_license_id": null,
+  "source_file": "batch_5/000050.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1077",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.20465686274509803,
+    0.27818627450980393,
+    0.46200980392156865,
+    0.45618872549019607
+   ]
+  ],
+  "annotation_id": 3230,
+  "path": "vision/.runtime/closedset-data/field-packaging/1077.jpg",
+  "sha256": "dac21b11d1d96549c28d679e3469023b4b90e905031d484df0e4bd86899bd141",
+  "physical_group": "taco-capture:batch_6::34",
+  "url": "https://img.tacodataset.org/img/40889605713.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889605713.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000104.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1096",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.2610294117647059,
+    0.4341299019607843,
+    0.48447712418300654,
+    0.5965073529411765
+   ]
+  ],
+  "annotation_id": 3275,
+  "path": "vision/.runtime/closedset-data/field-packaging/1096.jpg",
+  "sha256": "2e9457ee34e3040699af6bba66159b527a630df3582d58024473cb240e993a14",
+  "physical_group": "taco-capture:batch_6::28",
+  "url": "https://img.tacodataset.org/img/47856229231.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47856229231.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000085.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1103",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5054945054945055,
+    0.3975270479134467,
+    0.6206593406593407,
+    0.5697063369397218
+   ]
+  ],
+  "annotation_id": 3290,
+  "path": "vision/.runtime/closedset-data/field-packaging/1103.jpg",
+  "sha256": "ca5740addcd96f7aa52371396c0d02a42a7e82d8179b6d7932308fe9dc29bc94",
+  "physical_group": "taco-capture:batch_6::25",
+  "url": "https://img.tacodataset.org/img/47856232351.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47856232351.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000076.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1104",
+  "source_label": "Corrugated carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.20261437908496732,
+    0.49019607843137253,
+    0.49550653594771243,
+    0.8079044117647058
+   ]
+  ],
+  "annotation_id": 3293,
+  "path": "vision/.runtime/closedset-data/field-packaging/1104.jpg",
+  "sha256": "ff25d0baaa269139d4899e45806e1a628b6152c5e59614eadb98a2bf1d5f4b0a",
+  "physical_group": "taco-capture:batch_6::25",
+  "url": "https://img.tacodataset.org/img/32912101467.jpg",
+  "photo_page": "https://img.tacodataset.org/img/32912101467.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000075.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1105",
+  "source_label": "Corrugated carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.13970588235294118,
+    0.2769607843137255,
+    0.4169730392156863,
+    0.497140522875817
+   ]
+  ],
+  "annotation_id": 3295,
+  "path": "vision/.runtime/closedset-data/field-packaging/1105.jpg",
+  "sha256": "8a336b9e3846ac85d9e117c0c98d8db49992dcadbadee48a816bbe1bffc303d8",
+  "physical_group": "taco-capture:batch_6::24",
+  "url": "https://img.tacodataset.org/img/46939966745.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939966745.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000074.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1106",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.6305147058823529,
+    0.35866013071895425,
+    0.7104779411764706,
+    0.6781045751633987
+   ]
+  ],
+  "annotation_id": 3296,
+  "path": "vision/.runtime/closedset-data/field-packaging/1106.jpg",
+  "sha256": "9cf01bf17283671d5cc6eeeee72fdad8246b318cd1e0a7ce9148cf910ba0f3d3",
+  "physical_group": "taco-capture:batch_6::24",
+  "url": "https://img.tacodataset.org/img/46939967325.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939967325.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000073.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1109",
+  "source_label": "Tupperware",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.41958841463414637,
+    0.7484756097560976,
+    0.5201981707317073,
+    0.8734756097560976
+   ]
+  ],
+  "annotation_id": 3390,
+  "path": "vision/.runtime/closedset-data/field-packaging/1109.jpg",
+  "sha256": "b0ee48c5f3b5b0652f8d7a4f1c6bc49dfe7e68deefce58c72176cb73b0264822",
+  "physical_group": "taco-capture:batch_6::23",
+  "url": "https://img.tacodataset.org/img/47804024302.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47804024302.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000070.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1118",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3541666666666667,
+    0.38756127450980393,
+    0.47671568627450983,
+    0.5732230392156863
+   ]
+  ],
+  "annotation_id": 3416,
+  "path": "vision/.runtime/closedset-data/field-packaging/1118.jpg",
+  "sha256": "bfbf0c4be0220d4a28fa37bba67c5a9ea9187417b3fc7c98a047d5aa559cf951",
+  "physical_group": "taco-capture:batch_6::20",
+  "url": "https://img.tacodataset.org/img/47856242471.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47856242471.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000060.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1119",
+  "source_label": "Corrugated carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.35784313725490197,
+    0.3084150326797386,
+    0.5370710784313726,
+    0.7593954248366013
+   ]
+  ],
+  "annotation_id": 3418,
+  "path": "vision/.runtime/closedset-data/field-packaging/1119.jpg",
+  "sha256": "ee0fad4cd97e934bcc774a0face5080f18feb78fe01e0705ec28def1c4653764",
+  "physical_group": "taco-capture:batch_6::19",
+  "url": "https://img.tacodataset.org/img/47066782704.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066782704.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000059.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1120",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.1744281045751634,
+    0.09068627450980392,
+    0.5306372549019608,
+    0.19332107843137256
+   ]
+  ],
+  "annotation_id": 3420,
+  "path": "vision/.runtime/closedset-data/field-packaging/1120.jpg",
+  "sha256": "c8c2cda9b752e66274d00093b18d575e1dbc59cf25c8ed9d69397d4ee92809fe",
+  "physical_group": "taco-capture:batch_6::19",
+  "url": "https://img.tacodataset.org/img/33978931598.jpg",
+  "photo_page": "https://img.tacodataset.org/img/33978931598.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000058.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1121",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.35263480392156865,
+    0.49264705882352944,
+    0.5640318627450981,
+    0.8026960784313726
+   ]
+  ],
+  "annotation_id": 3425,
+  "path": "vision/.runtime/closedset-data/field-packaging/1121.jpg",
+  "sha256": "408175ca9d85c6bd5e0ebc979c04dac6c010ff8bd3e6c0a6155fb5460251fc2e",
+  "physical_group": "taco-capture:batch_6::18",
+  "url": "https://img.tacodataset.org/img/47066783694.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066783694.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000056.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1129",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3415032679738562,
+    0.40778186274509803,
+    0.6388888888888888,
+    0.6470588235294118
+   ]
+  ],
+  "annotation_id": 3461,
+  "path": "vision/.runtime/closedset-data/field-packaging/1129.jpg",
+  "sha256": "ff58a6311d6d72269c60351703581a5945f2406341b364e4e092777cee106667",
+  "physical_group": "taco-capture:batch_6::16",
+  "url": "https://img.tacodataset.org/img/47804027952.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47804027952.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000049.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1131",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.28829656862745096,
+    0.3263888888888889,
+    0.5674019607843137,
+    0.5755718954248366
+   ]
+  ],
+  "annotation_id": 3464,
+  "path": "vision/.runtime/closedset-data/field-packaging/1131.jpg",
+  "sha256": "a8e122cd4313064c881cb0148e113e7df0492fb3c527b235cd1eb094e93026f0",
+  "physical_group": "taco-capture:batch_6::15",
+  "url": "https://img.tacodataset.org/img/47066789274.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066789274.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000047.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1133",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.19117647058823528,
+    0.5400326797385621,
+    0.2601102941176471,
+    0.7843137254901961
+   ]
+  ],
+  "annotation_id": 3467,
+  "path": "vision/.runtime/closedset-data/field-packaging/1133.jpg",
+  "sha256": "8ee0b6db70f7e0f75c33de18100496860c389d6f0b7649b0b673f285b3d5d76c",
+  "physical_group": "taco-capture:batch_6::15",
+  "url": "https://img.tacodataset.org/img/47066790184.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066790184.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000045.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1143",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5265522875816994,
+    0.6182598039215687,
+    0.6127450980392157,
+    0.7787990196078431
+   ]
+  ],
+  "annotation_id": 3506,
+  "path": "vision/.runtime/closedset-data/field-packaging/1143.jpg",
+  "sha256": "09da3a2a4ab762818d96de292f9473b51f94a22a088af68c6d4b8bfde5578280",
+  "physical_group": "taco-capture:batch_6::11",
+  "url": "https://img.tacodataset.org/img/46939984435.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46939984435.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000034.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1151",
+  "source_label": "Corrugated carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.43045343137254904,
+    0.36519607843137253,
+    0.821078431372549,
+    0.8480392156862745
+   ]
+  ],
+  "annotation_id": 3529,
+  "path": "vision/.runtime/closedset-data/field-packaging/1151.jpg",
+  "sha256": "699ec065ab7e240749cf9d4a401ae844ca67ca0de3fc911232157553d27f19e0",
+  "physical_group": "taco-capture:batch_6::8",
+  "url": "https://img.tacodataset.org/img/40889633543.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889633543.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000025.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1154",
+  "source_label": "Paper bag",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.32598039215686275,
+    0.6430759803921569,
+    0.7406045751633987,
+    0.8661151960784313
+   ]
+  ],
+  "annotation_id": 3538,
+  "path": "vision/.runtime/closedset-data/field-packaging/1154.jpg",
+  "sha256": "a03e949ecec64438493872b2fb2d4819124d24aecc9f00b3c75b44c66eee2f7e",
+  "physical_group": "taco-capture:batch_6::7",
+  "url": "https://img.tacodataset.org/img/47066800644.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066800644.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000022.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1160",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4557726465364121,
+    0.7088838268792711,
+    0.6301953818827709,
+    0.8082004555808656
+   ]
+  ],
+  "annotation_id": 3557,
+  "path": "vision/.runtime/closedset-data/field-packaging/1160.jpg",
+  "sha256": "677f892ddff4be220c08d006c3cce82821570e9586fb1625cc0a7fbb6d603387",
+  "physical_group": "taco-capture:batch_6::5",
+  "url": "https://img.tacodataset.org/img/40889638173.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889638173.jpg",
+  "source_license_id": null,
+  "source_file": "batch_6/000015.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1198",
+  "source_label": "Disposable plastic cup",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.13020833333333334,
+    0.44140625,
+    0.6041666666666666,
+    0.890625
+   ]
+  ],
+  "annotation_id": 3696,
+  "path": "vision/.runtime/closedset-data/field-packaging/1198.jpg",
+  "sha256": "c03766ce2d9642a33f4d11265510ea4bd6b972f644490853162fcc55a046cfce",
+  "physical_group": "taco-capture:batch_7::10",
+  "url": "https://img.tacodataset.org/img/46940032185.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46940032185.jpg",
+  "source_license_id": null,
+  "source_file": "batch_7/000030.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1199",
+  "source_label": "Plastic lid",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.3525326797385621,
+    0.32015931372549017,
+    0.7389705882352942,
+    0.6026348039215687
+   ]
+  ],
+  "annotation_id": 3698,
+  "path": "vision/.runtime/closedset-data/field-packaging/1199.jpg",
+  "sha256": "2d2b8ebe0f5667bb5d97c93da95e33fa20aa8dfb014b08db15cac0ebc6346d4f",
+  "physical_group": "taco-capture:batch_7::10",
+  "url": "https://img.tacodataset.org/img/40889665973.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889665973.jpg",
+  "source_license_id": null,
+  "source_file": "batch_7/000031.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1210",
+  "source_label": "Drink carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.4852941176470588,
+    0.3697916666666667,
+    0.5674019607843137,
+    0.4840686274509804
+   ]
+  ],
+  "annotation_id": 3735,
+  "path": "vision/.runtime/closedset-data/field-packaging/1210.jpg",
+  "sha256": "f21256c44e995b0235db97eccae913e4e5925997799cc2b97c9d4bcefd209786",
+  "physical_group": "taco-capture:batch_7::15",
+  "url": "https://img.tacodataset.org/img/32912159597.jpg",
+  "photo_page": "https://img.tacodataset.org/img/32912159597.jpg",
+  "source_license_id": null,
+  "source_file": "batch_7/000045.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1215",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4456699346405229,
+    0.5839460784313726,
+    0.6748366013071896,
+    0.8422181372549019
+   ]
+  ],
+  "annotation_id": 3776,
+  "path": "vision/.runtime/closedset-data/field-packaging/1215.jpg",
+  "sha256": "ccd4a0989471efd55844b8154be2c7d415a340d5ab7ef9b813b9e6ee4efeb97e",
+  "physical_group": "taco-capture:batch_7::17",
+  "url": "https://img.tacodataset.org/img/47066847104.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47066847104.jpg",
+  "source_license_id": null,
+  "source_file": "batch_7/000051.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1251",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.6168300653594772,
+    0.7086397058823529,
+    0.7483660130718954,
+    0.9059436274509803
+   ]
+  ],
+  "annotation_id": 3907,
+  "path": "vision/.runtime/closedset-data/field-packaging/1251.jpg",
+  "sha256": "b9f14f547d116dea0c415b8b44cbff5de47b8bacead084dc0235532acd0b1eb9",
+  "physical_group": "taco-capture:batch_7::30",
+  "url": "https://img.tacodataset.org/img/40889714083.jpg",
+  "photo_page": "https://img.tacodataset.org/img/40889714083.jpg",
+  "source_license_id": null,
+  "source_file": "batch_7/000090.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1252",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5333946078431373,
+    0.49019607843137253,
+    0.6014093137254902,
+    0.7598039215686274
+   ]
+  ],
+  "annotation_id": 3909,
+  "path": "vision/.runtime/closedset-data/field-packaging/1252.jpg",
+  "sha256": "e2607809611ca9bf90c04b6719c128077ccc84dac1d26a90ee3ca7f6202f825c",
+  "physical_group": "taco-capture:batch_7::30",
+  "url": "https://img.tacodataset.org/img/46940062245.jpg",
+  "photo_page": "https://img.tacodataset.org/img/46940062245.jpg",
+  "source_license_id": null,
+  "source_file": "batch_7/000091.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1269",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.2708333333333333,
+    0.507046568627451,
+    0.5445261437908496,
+    0.6455269607843137
+   ]
+  ],
+  "annotation_id": 3935,
+  "path": "vision/.runtime/closedset-data/field-packaging/1269.jpg",
+  "sha256": "6932c1af52fdbc7256e0ac60712818088b8c376f240b8ede50189d78ad376e1e",
+  "physical_group": "taco-capture:batch_7::36",
+  "url": "https://img.tacodataset.org/img/47856348611.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47856348611.jpg",
+  "source_license_id": null,
+  "source_file": "batch_7/000110.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1290",
+  "source_label": "Single-use carrier bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4329044117647059,
+    0.22712418300653595,
+    0.6332720588235294,
+    0.44730392156862747
+   ]
+  ],
+  "annotation_id": 3982,
+  "path": "vision/.runtime/closedset-data/field-packaging/1290.jpg",
+  "sha256": "17ce6c7c9fe685567bdfb66edd72e95dd719384b15ee0a40a0a011eb9f274f81",
+  "physical_group": "taco-capture:batch_7::44",
+  "url": "https://img.tacodataset.org/img/47856358351.jpg",
+  "photo_page": "https://img.tacodataset.org/img/47856358351.jpg",
+  "source_license_id": null,
+  "source_file": "batch_7/000133.JPG",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1311",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4244281045751634,
+    0.5150122549019608,
+    0.4889705882352941,
+    0.671875
+   ]
+  ],
+  "annotation_id": 4070,
+  "path": "vision/.runtime/closedset-data/field-packaging/1311.jpg",
+  "sha256": "33831a7e24fb9dc949d9e137a6113b77092824000c42bcf93104f2cfaa7aa8bf",
+  "physical_group": "taco-capture:batch_8::3",
+  "url": "https://img.tacodataset.org/img/48323685157.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48323685157.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_8/000011.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1340",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5296160130718954,
+    0.5836397058823529,
+    0.6668709150326797,
+    0.6663602941176471
+   ]
+  ],
+  "annotation_id": 4275,
+  "path": "vision/.runtime/closedset-data/field-packaging/1340.jpg",
+  "sha256": "196ce1df21bf786061d84983dc45f9cea404120ec7768e18d8922c1dc953eb6f",
+  "physical_group": "taco-capture:batch_8::13",
+  "url": "https://img.tacodataset.org/img/48580509712.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48580509712.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_8/000040.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1341",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.34589460784313725,
+    0.3002450980392157,
+    0.45526960784313725,
+    0.42197712418300654
+   ]
+  ],
+  "annotation_id": 4279,
+  "path": "vision/.runtime/closedset-data/field-packaging/1341.jpg",
+  "sha256": "e1f08aecbb1c6c9c98912c995f2cc65051fd78ff24b188c13d0968925c7788f3",
+  "physical_group": "taco-capture:batch_8::13",
+  "url": "https://img.tacodataset.org/img/48580509417.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48580509417.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_8/000041.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1348",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.5363708333333332,
+    0.7222416666666667,
+    0.7220325980392156,
+    0.7961795751633987
+   ]
+  ],
+  "annotation_id": 4298,
+  "path": "vision/.runtime/closedset-data/field-packaging/1348.jpg",
+  "sha256": "1ce47ba430cb9583f9761d2065c684c72dba28808c2c33f430032b97ba70126d",
+  "physical_group": "taco-capture:batch_8::16",
+  "url": "https://img.tacodataset.org/img/48580357701.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48580357701.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_8/000048.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1362",
+  "source_label": "Polypropylene bag",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.04000000000000001,
+    0.424375,
+    0.19500000000000003,
+    0.63375
+   ]
+  ],
+  "annotation_id": 4359,
+  "path": "vision/.runtime/closedset-data/field-packaging/1362.jpg",
+  "sha256": "c948227f674726dcba54c4d67587c02ad9cddcfc60aff59c9cba2c5db8f1cc24",
+  "physical_group": "taco-capture:batch_8::20",
+  "url": "https://img.tacodataset.org/img/48575477351.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48575477351.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_8/000062.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1369",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.639705882352941,
+    0.44076797385620914,
+    0.7365196078431373,
+    0.6270424836601307
+   ]
+  ],
+  "annotation_id": 4399,
+  "path": "vision/.runtime/closedset-data/field-packaging/1369.jpg",
+  "sha256": "fd224e17ae03e790417daf97feda8dae7c9d07d79e91695c9f18a452a11f12e6",
+  "physical_group": "taco-capture:batch_8::23",
+  "url": "https://img.tacodataset.org/img/48468031166.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48468031166.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_8/000069.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1375",
+  "source_label": "Other carton",
+  "category": "Paper",
+  "boxes": [
+   [
+    0.3474426807760141,
+    0.44246031746031744,
+    0.5718694885361552,
+    0.5726686507936508
+   ]
+  ],
+  "annotation_id": 4427,
+  "path": "vision/.runtime/closedset-data/field-packaging/1375.jpg",
+  "sha256": "fd0cffbb69f7123ac56dd0ed19c20cff4a3041d5beb8af4858244192078dbce4",
+  "physical_group": "taco-capture:batch_8::25",
+  "url": "https://img.tacodataset.org/img/48421448366.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48421448366.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_8/000075.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1405",
+  "source_label": "Clear plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.48937908496732024,
+    0.32567401960784315,
+    0.6711601307189542,
+    0.4215686274509804
+   ]
+  ],
+  "annotation_id": 4487,
+  "path": "vision/.runtime/closedset-data/field-packaging/1405.jpg",
+  "sha256": "384da134316a81f567873a87133ca3fee449ffb5ce972325c662373f174b3a97",
+  "physical_group": "taco-capture:batch_9::1",
+  "url": "https://img.tacodataset.org/img/48630584588.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48630584588.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_9/000005.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ },
+ {
+  "source": "TACO",
+  "source_id": "taco-image-1408",
+  "source_label": "Other plastic bottle",
+  "category": "Plastic",
+  "boxes": [
+   [
+    0.4644607843137255,
+    0.37285539215686275,
+    0.7120098039215685,
+    0.5131740196078431
+   ]
+  ],
+  "annotation_id": 4493,
+  "path": "vision/.runtime/closedset-data/field-packaging/1408.jpg",
+  "sha256": "23ccdf901f9a1757ba246885dfc60cf542c8517d7c8e388afee3cb4d385c8a3b",
+  "physical_group": "taco-capture:batch_9::2",
+  "url": "https://img.tacodataset.org/img/48631087802.jpg",
+  "photo_page": "https://img.tacodataset.org/img/48631087802.jpg",
+  "source_license_id": "CC",
+  "source_file": "batch_9/000008.jpg",
+  "license_reference": "https://github.com/pedropro/TACO/blob/70479ad9adc3da971a8ae75ac97eb1026910eec7/data/annotations.json"
+ }
+]

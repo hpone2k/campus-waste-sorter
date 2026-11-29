@@ -1,0 +1,66 @@
+{
+  "model": "Closed-set EfficientNet V2-S + YOLO11s",
+  "threshold": 0.38,
+  "overall": {
+    "localized": 28,
+    "total": 106
+  },
+  "by_category": {
+    "Can": {
+      "localized": 20,
+      "total": 43
+    },
+    "General waste": {
+      "localized": 1,
+      "total": 7
+    },
+    "Paper": {
+      "localized": 1,
+      "total": 29
+    },
+    "Plastic": {
+      "localized": 6,
+      "total": 27
+    }
+  },
+  "by_size": {
+    "large": {
+      "localized": 20,
+      "total": 39
+    },
+    "medium": {
+      "localized": 8,
+      "total": 49
+    },
+    "small": {
+      "localized": 0,
+      "total": 18
+    }
+  },
+  "by_frame_fraction": {
+    "1%-<5%": {
+      "localized": 11,
+      "total": 37
+    },
+    "5%-<20%": {
+      "localized": 7,
+      "total": 15
+    },
+    "<1%": {
+      "localized": 0,
+      "total": 37
+    },
+    ">=20%": {
+      "localized": 10,
+      "total": 17
+    }
+  },
+  "fallback": {
+    "objects": 6,
+    "scenes": 6,
+    "localized_via_fallback": 0,
+    "localized_via_classification": 28
+  },
+  "size_definition": "Ground-truth box area after resizing the full scene to fit 640x640. Small <1024 pixels², medium 1024–<9216, large >=9216.",
+  "criterion": "Any matching routed category with a returned box at IoU >=0.50, including default-to-General-waste routes at their emitted coordinates."
+}

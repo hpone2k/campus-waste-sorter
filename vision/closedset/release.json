@@ -1,0 +1,119 @@
+{
+  "version": "closedset-four-2026-11-28",
+  "model": "Closed-set EfficientNet V2-S + YOLO11s",
+  "weights": {
+    "efficientnet-v2s-waste.pt": {
+      "sha256": "8f27f6ecb640f18fbb001f9bad9f90f6da737494fcbbacf98999ea53cdce6005",
+      "bytes": 40927849
+    },
+    "yolo11s-waste.pt": {
+      "sha256": "fa94e6e774c344228458533e13e7f314d7b0809e5746dea7c6580dbd88c55b30",
+      "bytes": 19139034
+    }
+  },
+  "fit_manifest_sha256": "fe2fabb6ecba7b1722c6b0b9755ff41ee6d2fcce6a3a5548e45a9ab64323d1b9",
+  "validation_manifest_sha256": "6cd7ce5e1edf8ec6f38662ce716a3fb940cfd3419d5f2de565f2748e47060bf8",
+  "routing_sha256": "a5752146beb0346d12f002e65d5404c288b1b3abb1dcf44dbc3a6def038a3a49",
+  "classifier_epoch": 5,
+  "classifier_validation": {
+    "macro": 1.0,
+    "per_class": {
+      "Paper": 1.0,
+      "Can": 1.0,
+      "Plastic": 1.0,
+      "General waste": 1.0
+    },
+    "correct": 298,
+    "positive_count": 298,
+    "presence_floor": 0.6599999999999999,
+    "presence_recall": 1.0,
+    "background_recall": 1.0,
+    "temperature": 0.55,
+    "selection": 1.06,
+    "epoch": 5,
+    "seconds": 46.3
+  },
+  "detector_epoch": 12,
+  "detector_validation": {
+    "photos": 115,
+    "annotated_objects": 106,
+    "background_photos": 20,
+    "precision": 0.771,
+    "recall": 0.776,
+    "mAP50": 0.813,
+    "mAP50_95": 0.615
+  },
+  "detection_supervision": {
+    "train": {
+      "Paper": {
+        "photos": 575,
+        "boxes": 636,
+        "publisher_photos": 196,
+        "reviewed_extent_photos": 379
+      },
+      "Can": {
+        "photos": 751,
+        "boxes": 1492,
+        "publisher_photos": 751,
+        "reviewed_extent_photos": 0
+      },
+      "Plastic": {
+        "photos": 732,
+        "boxes": 874,
+        "publisher_photos": 296,
+        "reviewed_extent_photos": 436
+      },
+      "General waste": {
+        "photos": 763,
+        "boxes": 850,
+        "publisher_photos": 763,
+        "reviewed_extent_photos": 0
+      },
+      "Background": {
+        "photos": 155,
+        "boxes": 0,
+        "publisher_photos": 0,
+        "reviewed_extent_photos": 0
+      }
+    },
+    "val": {
+      "Paper": {
+        "photos": 21,
+        "boxes": 21,
+        "publisher_photos": 0,
+        "reviewed_extent_photos": 21
+      },
+      "Can": {
+        "photos": 23,
+        "boxes": 26,
+        "publisher_photos": 23,
+        "reviewed_extent_photos": 0
+      },
+      "Plastic": {
+        "photos": 35,
+        "boxes": 35,
+        "publisher_photos": 0,
+        "reviewed_extent_photos": 35
+      },
+      "General waste": {
+        "photos": 16,
+        "boxes": 24,
+        "publisher_photos": 16,
+        "reviewed_extent_photos": 0
+      },
+      "Background": {
+        "photos": 20,
+        "boxes": 0,
+        "publisher_photos": 0,
+        "reviewed_extent_photos": 0
+      }
+    }
+  },
+  "development_routing": {
+    "correct": 313,
+    "total": 318,
+    "median_warm_ms": 78,
+    "reference_correct": 16,
+    "reference_total": 16
+  }
+}

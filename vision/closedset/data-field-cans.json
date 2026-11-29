@@ -1,0 +1,2146 @@
+[
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-10.jpg",
+  "sha256": "653da343056095c73260fa51138a853cf751d821dfa631230d5daaf13b248dab",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_10",
+  "physical_group": "RealWaste:Metal:capture-block-000",
+  "group": "RealWaste:Metal:capture-block-000",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.29,
+    0.22,
+    0.67,
+    0.72
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_10.jpg",
+  "split": "train",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-32.jpg",
+  "sha256": "a39dac3a47a23dcdbd20637e8d887b3b8039ddefecf698a90c423775414c88ed",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_32",
+  "physical_group": "RealWaste:Metal:capture-block-003",
+  "group": "RealWaste:Metal:capture-block-003",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.28,
+    0.27,
+    0.64,
+    0.66
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_32.jpg",
+  "split": "train",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-61.jpg",
+  "sha256": "e17b270ef3a36999079ee895a071e3094a8f2a70c08cac406da87deb1fce6ba2",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_61",
+  "physical_group": "RealWaste:Metal:capture-block-006",
+  "group": "RealWaste:Metal:capture-block-006",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.24,
+    0.17,
+    0.74,
+    0.73
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_61.jpg",
+  "split": "val",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-111.jpg",
+  "sha256": "ad839ac903cf4795e9f0f194025acca283ef19c9ae608b6ce0bf118a335dfeb4",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_111",
+  "physical_group": "RealWaste:Metal:capture-block-011",
+  "group": "RealWaste:Metal:capture-block-011",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.32,
+    0.13,
+    0.69,
+    0.83
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_111.jpg",
+  "split": "val",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-168.jpg",
+  "sha256": "17875b5ec2511acbc12f4e4a5067b18ae5e4953f23bc46b4061f33247cfa412d",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_168",
+  "physical_group": "RealWaste:Metal:capture-block-016",
+  "group": "RealWaste:Metal:capture-block-016",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.32,
+    0.11,
+    0.82,
+    0.81
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_168.jpg",
+  "split": "train",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-231.jpg",
+  "sha256": "721f7436def5fa8777a1d859a26c622622fff5dca0a85f904eafb0decc8660bf",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_231",
+  "physical_group": "RealWaste:Metal:capture-block-023",
+  "group": "RealWaste:Metal:capture-block-023",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.22,
+    0.2,
+    0.78,
+    0.77
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_231.jpg",
+  "split": "val",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-233.jpg",
+  "sha256": "8c23d1f320b85b4314b4b1522e70446e0a1f5af0e9214313cef57d22d8824ed7",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_233",
+  "physical_group": "RealWaste:Metal:capture-block-023",
+  "group": "RealWaste:Metal:capture-block-023",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.16,
+    0.14,
+    0.75,
+    0.79
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_233.jpg",
+  "split": "val",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-236.jpg",
+  "sha256": "e1ee4b05c3192c5fad6ee29ea20afc87e933ef5fd02ee942823448314c72e6ee",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_236",
+  "physical_group": "RealWaste:Metal:capture-block-023",
+  "group": "RealWaste:Metal:capture-block-023",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.25,
+    0.3,
+    0.68,
+    0.77
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_236.jpg",
+  "split": "val",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-268.jpg",
+  "sha256": "705e4c3ff8f72f68acfdb11395961a4ff2f461b1ddbd6938b598f28be5f09d42",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_268",
+  "physical_group": "RealWaste:Metal:capture-block-026",
+  "group": "RealWaste:Metal:capture-block-026",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.24,
+    0.03,
+    0.83,
+    0.81
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_268.jpg",
+  "split": "train",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-280.jpg",
+  "sha256": "e352f62261bd3f22e9eb31370f9d50b0379d83396feda7a0396a4b883f903eae",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_280",
+  "physical_group": "RealWaste:Metal:capture-block-027",
+  "group": "RealWaste:Metal:capture-block-027",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.3,
+    0.28,
+    0.62,
+    0.77
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_280.jpg",
+  "split": "train",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-292.jpg",
+  "sha256": "9b92312fc87241ef06aeb8b7860d14c4326299ac0ec75fc0339d75ac175c46bf",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_292",
+  "physical_group": "RealWaste:Metal:capture-block-029",
+  "group": "RealWaste:Metal:capture-block-029",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.08,
+    0.28,
+    0.83,
+    0.64
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_292.jpg",
+  "split": "val",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-297.jpg",
+  "sha256": "6c216a7b4b6d9bd980b8d397ed6900d1011b61afc44558b79d1ee83a8682e36c",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_297",
+  "physical_group": "RealWaste:Metal:capture-block-029",
+  "group": "RealWaste:Metal:capture-block-029",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.28,
+    0.26,
+    0.72,
+    0.79
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_297.jpg",
+  "split": "val",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-321.jpg",
+  "sha256": "0a4f5a136fcd736a169a6acb2b605d7671b7748f6aabb71927c8c6090694bbad",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_321",
+  "physical_group": "RealWaste:Metal:capture-block-032",
+  "group": "RealWaste:Metal:capture-block-032",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.23,
+    0.28,
+    0.72,
+    0.73
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_321.jpg",
+  "split": "train",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-668.jpg",
+  "sha256": "01c3dbd8229c6df89cdcc506ccc0f17618a544db2869c4c9821275987fa25473",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_668",
+  "physical_group": "RealWaste:Metal:capture-block-066",
+  "group": "RealWaste:Metal:capture-block-066",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.26,
+    0.09,
+    0.8,
+    0.8
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_668.jpg",
+  "split": "train",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-783.jpg",
+  "sha256": "ecde5b4f26e2deba941032ebf636bbcb45fed3d2aa9c980a57843f962019acb3",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_783",
+  "physical_group": "RealWaste:Metal:capture-block-078",
+  "group": "RealWaste:Metal:capture-block-078",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.21,
+    0.21,
+    0.6,
+    0.73
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_783.jpg",
+  "split": "train",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-784.jpg",
+  "sha256": "5b6f92e192ed5313e17fa5f636d2fbbf9c521a90af1a7003c0e59d068d22a219",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_784",
+  "physical_group": "RealWaste:Metal:capture-block-078",
+  "group": "RealWaste:Metal:capture-block-078",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.05,
+    0.0,
+    0.76,
+    0.74
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_784.jpg",
+  "split": "train",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-786.jpg",
+  "sha256": "d3b83fea837b1ee2ae95ac0b902b83ff0d8cc19c318d47353adf218eb2739d4f",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_786",
+  "physical_group": "RealWaste:Metal:capture-block-078",
+  "group": "RealWaste:Metal:capture-block-078",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.21,
+    0.02,
+    0.77,
+    0.72
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_786.jpg",
+  "split": "train",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/rw-190.jpg",
+  "sha256": "2077641aa50c1915c5e6b1e4c1fd2d3d1f14da429314971239dc8e0f35aefde3",
+  "source": "RealWaste",
+  "source_id": "realwaste-metal_190",
+  "physical_group": "RealWaste:Metal:capture-block-018",
+  "group": "RealWaste:Metal:capture-block-018",
+  "category": "Can",
+  "subtype": "discarded metal beverage or food can",
+  "boxes": [
+   [
+    0.11,
+    0.04,
+    0.79,
+    0.85
+   ]
+  ],
+  "url": "https://raw.githubusercontent.com/sam-single/realwaste/156e8e9154eeb163df30fcfd767f55b19633bb06/RealWaste/Metal/Metal_190.jpg",
+  "split": "train",
+  "source_label": "Metal",
+  "box_origin": "Visually reviewed approximate tight human extent",
+  "source_revision": "156e8e9154eeb163df30fcfd767f55b19633bb06",
+  "license": "CC BY-NC-SA 4.0",
+  "license_reference": "https://github.com/sam-single/realwaste"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-3.jpg",
+  "sha256": "80ef3acf21c1fee44a56d6da396fd4389b2192abbaad08e2f09b49c50041ca01",
+  "source": "TACO",
+  "source_id": "taco-image-3",
+  "physical_group": "taco-capture:batch_1::6",
+  "group": "taco-capture:batch_1::6",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.2874572962420693,
+    0.3565387117761874,
+    0.4538799414348463,
+    0.620039037085231
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/47803331492.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   9
+  ],
+  "source_file": "batch_1/000019.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/47803331492_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-5.jpg",
+  "sha256": "5d678b0253372cf166a8b4f2735add41d0bb2f25b652a0dfb1e757d3b5dc3772",
+  "source": "TACO",
+  "source_id": "taco-image-5",
+  "physical_group": "taco-capture:batch_1::15",
+  "group": "taco-capture:batch_1::15",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.5880917520741825,
+    0.03057905009759271,
+    0.8921425085407516,
+    0.4996746909564086
+   ],
+   [
+    0.15080527086383602,
+    0.0071567989590110605,
+    0.4343582235236701,
+    0.5406636304489265
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/33978200068.jpg",
+  "split": "train",
+  "source_label": [
+   "Food Can"
+  ],
+  "annotation_ids": [
+   11,
+   12
+  ],
+  "source_file": "batch_1/000047.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/33978200068_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-19.jpg",
+  "sha256": "bf5341c4b183e907bbab3ebd02281a9f327a9e5988b78ac05cd3c390d308b761",
+  "source": "TACO",
+  "source_id": "taco-image-19",
+  "physical_group": "taco-capture:batch_1::10",
+  "group": "taco-capture:batch_1::10",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.3272608978529603,
+    0.3943387018057589,
+    0.6167859466493169,
+    0.5685700341630063
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/32911398817.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   54
+  ],
+  "source_file": "batch_1/000032.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/32911398817_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-20.jpg",
+  "sha256": "e633da2bc9d1a9ccaec262262ce271feb7ba27b1a5ff1d1e98fa3f62c2a63295",
+  "source": "TACO",
+  "source_id": "taco-image-20",
+  "physical_group": "taco-capture:batch_1::13",
+  "group": "taco-capture:batch_1::13",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.1390922401171303,
+    0.2615484710474951,
+    0.36944851146900926,
+    0.6675341574495771
+   ],
+   [
+    0.7076622742801366,
+    0.24658425504229017,
+    0.9585163494387506,
+    0.6447625243981783
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/47855508601.jpg",
+  "split": "train",
+  "source_label": [
+   "Food Can"
+  ],
+  "annotation_ids": [
+   56,
+   57
+  ],
+  "source_file": "batch_1/000040.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/47855508601_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-27.jpg",
+  "sha256": "c4625953bf97b4fe1b65f60776d0eb1a6f360319aacabb0e697aa07357e5bceb",
+  "source": "TACO",
+  "source_id": "taco-image-27",
+  "physical_group": "taco-capture:batch_1::7",
+  "group": "taco-capture:batch_1::7",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.660377358490566,
+    0.4777940458760371,
+    0.7839947950553026,
+    0.5822352367008297
+   ],
+   [
+    0.5881587508132726,
+    0.728648121034651,
+    0.697462589459987,
+    0.8096632503660323
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/33978206458.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   74,
+   75
+  ],
+  "source_file": "batch_1/000023.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/33978206458_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-31.jpg",
+  "sha256": "c808c3cbcf9f64359505cc6cac413e4c86ea2c00da4c99bb064d3c1876bb6b82",
+  "source": "TACO",
+  "source_id": "taco-image-31",
+  "physical_group": "taco-capture:batch_1::10",
+  "group": "taco-capture:batch_1::10",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.3929733246584255,
+    0.5134211810639336,
+    0.5146389069616135,
+    0.6695949243533431
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/47803342522.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   85
+  ],
+  "source_file": "batch_1/000030.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/47803342522_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-32.jpg",
+  "sha256": "e072ee29b7ab8bc3fd5972914c43c8139482ec73aa232b8b27de07677adaaa80",
+  "source": "TACO",
+  "source_id": "taco-image-32",
+  "physical_group": "taco-capture:batch_1::10",
+  "group": "taco-capture:batch_1::10",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.30579050097592714,
+    0.5075646656905808,
+    0.5744957709824333,
+    0.6642264519277696
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/46939256375.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   86
+  ],
+  "source_file": "batch_1/000031.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/46939256375_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-44.jpg",
+  "sha256": "fdbbeb90c0bf0f7603dde0cf60a5a5c0f1fec99259b32c47029e195f555b8304",
+  "source": "TACO",
+  "source_id": "taco-image-44",
+  "physical_group": "taco-capture:batch_1::12",
+  "group": "taco-capture:batch_1::12",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.45339189848706685,
+    0.3623942745608328,
+    0.6383601756954612,
+    0.6877033181522446
+   ],
+   [
+    0.24109321620302587,
+    0.3454782042940794,
+    0.4226451927769644,
+    0.6922576447625244
+   ],
+   [
+    0.34602244997559783,
+    0.17631750162654522,
+    0.4904831625183016,
+    0.48991541964866625
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/32911404467.jpg",
+  "split": "train",
+  "source_label": [
+   "Food Can"
+  ],
+  "annotation_ids": [
+   110,
+   111,
+   112
+  ],
+  "source_file": "batch_1/000037.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/32911404467_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-75.jpg",
+  "sha256": "59baba2710b909a4f843ab510b7487c753676f97cca846a8c639790c26cb8953",
+  "source": "TACO",
+  "source_id": "taco-image-75",
+  "physical_group": "taco-capture:batch_1::20",
+  "group": "taco-capture:batch_1::20",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.3553921568627451,
+    0.20618872549019607,
+    0.6086601307189542,
+    0.3244485294117647
+   ],
+   [
+    0.5910947712418301,
+    0.2539828431372549,
+    0.8374183006535948,
+    0.4564950980392157
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/40888909583.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   176,
+   177
+  ],
+  "source_file": "batch_1/000062.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/40888909583_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-88.jpg",
+  "sha256": "eb5d5b9555955c2d3d5444b1ad98caa742fb4923b6b34090f42273bb0860ccde",
+  "source": "TACO",
+  "source_id": "taco-image-88",
+  "physical_group": "taco-capture:batch_1::37",
+  "group": "taco-capture:batch_1::37",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.34477124183006536,
+    0.7144607843137255,
+    0.4497549019607843,
+    0.8051470588235294
+   ],
+   [
+    0.1772875816993464,
+    0.5732230392156863,
+    0.2536764705882353,
+    0.6593137254901961
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/33978232418.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   228,
+   229
+  ],
+  "source_file": "batch_1/000111.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/33978232418_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-100.jpg",
+  "sha256": "7e846a12ee68a14fcecf2e5c8736ecac1fde41a058c478e2896d207495b84bf7",
+  "source": "TACO",
+  "source_id": "taco-image-100",
+  "physical_group": "taco-capture:batch_1::43",
+  "group": "taco-capture:batch_1::43",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.25245098039215685,
+    0.375,
+    0.3541666666666667,
+    0.4491421568627451
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/47803377832.jpg",
+  "split": "train",
+  "source_label": [
+   "Food Can"
+  ],
+  "annotation_ids": [
+   277
+  ],
+  "source_file": "batch_1/000129.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/47803377832_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-709.jpg",
+  "sha256": "0a0cfbdb11b52fd218cd5c1929f14c844a0dcedbbed60d4a103b550f38b83746",
+  "source": "TACO",
+  "source_id": "taco-image-709",
+  "physical_group": "taco-capture:batch_2::9",
+  "group": "taco-capture:batch_2::9",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.013174019607843137,
+    0.5273692810457516,
+    0.09987745098039216,
+    0.633578431372549
+   ],
+   [
+    0.22794117647058823,
+    0.5637254901960784,
+    0.2962622549019608,
+    0.7189542483660131
+   ],
+   [
+    0.43075980392156865,
+    0.8459967320261438,
+    0.5462622549019608,
+    0.9995915032679739
+   ],
+   [
+    0.7043504901960784,
+    0.6446078431372549,
+    0.8082107843137255,
+    0.7736928104575164
+   ],
+   [
+    0.8550857843137255,
+    0.568218954248366,
+    0.9705882352941176,
+    0.6834150326797386
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/40889051333.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   2255,
+   2256,
+   2257,
+   2258,
+   2259
+  ],
+  "source_file": "batch_2/000027.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/40889051333_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-710.jpg",
+  "sha256": "3b8bc0a84e136c553d45ba1d493f8c278655b6334841795e2fd396cac0afb78f",
+  "source": "TACO",
+  "source_id": "taco-image-710",
+  "physical_group": "taco-capture:batch_2::9",
+  "group": "taco-capture:batch_2::9",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.44281045751633985,
+    0.5465686274509803,
+    0.5437091503267973,
+    0.6593137254901961
+   ],
+   [
+    0.4652777777777778,
+    0.28308823529411764,
+    0.5947712418300654,
+    0.35049019607843135
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/32911564227.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   2260,
+   2261
+  ],
+  "source_file": "batch_2/000029.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/32911564227_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-784.jpg",
+  "sha256": "03cc582e09eae6dc79872d554102488b75e354871423c92803fd85647d6ad097",
+  "source": "TACO",
+  "source_id": "taco-image-784",
+  "physical_group": "taco-capture:batch_3:IMG_:1665",
+  "group": "taco-capture:batch_3:IMG_:1665",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.32679738562091504,
+    0.04442401960784314,
+    0.5845588235294118,
+    0.15808823529411764
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/47066307114.jpg",
+  "split": "val",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   2498
+  ],
+  "source_file": "batch_3/IMG_4996.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/47066307114_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-786.jpg",
+  "sha256": "4b1983894f51085538336aff018ca4c079bc5a40f49cda36acd7a49b4f37a5e7",
+  "source": "TACO",
+  "source_id": "taco-image-786",
+  "physical_group": "taco-capture:batch_3:IMG_:1666",
+  "group": "taco-capture:batch_3:IMG_:1666",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.46119281045751637,
+    0.44607843137254904,
+    0.5951797385620915,
+    0.49325980392156865
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/33978416818.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   2502
+  ],
+  "source_file": "batch_3/IMG_4998.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/33978416818_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-797.jpg",
+  "sha256": "eed7ca9331b2c69282a12dee1fdde317f4d7a078d2495dda0cd3fad42f5f9ebf",
+  "source": "TACO",
+  "source_id": "taco-image-797",
+  "physical_group": "taco-capture:batch_3:IMG_:1682",
+  "group": "taco-capture:batch_3:IMG_:1682",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.40318627450980393,
+    0.6032475490196079,
+    0.568218954248366,
+    0.7377450980392157
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/47066320004.jpg",
+  "split": "train",
+  "source_label": [
+   "Food Can"
+  ],
+  "annotation_ids": [
+   2518
+  ],
+  "source_file": "batch_3/IMG_5046.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/47066320004_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-1020.jpg",
+  "sha256": "d34ee4788bceb951a258d755cc903032d05e4f762562652bc0eb13be96c9de9d",
+  "source": "TACO",
+  "source_id": "taco-image-1020",
+  "physical_group": "taco-capture:batch_5::0",
+  "group": "taco-capture:batch_5::0",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.5759803921568627,
+    0.390625,
+    0.6723856209150327,
+    0.4644607843137255
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/47803959742.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   3034
+  ],
+  "source_file": "batch_5/000002.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/47803959742_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-1021.jpg",
+  "sha256": "2828f3762a21c30157373fb35be870a2fa03004c38ca5932315fee1ed5c0b7bc",
+  "source": "TACO",
+  "source_id": "taco-image-1021",
+  "physical_group": "taco-capture:batch_5::1",
+  "group": "taco-capture:batch_5::1",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.6516544117647058,
+    0.28227124183006536,
+    0.8440563725490197,
+    0.49387254901960786
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/46939901135.jpg",
+  "split": "val",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   3037
+  ],
+  "source_file": "batch_5/000004.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/46939901135_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-1022.jpg",
+  "sha256": "4fd73bcdb9b263b187eced03cec22ce0411c1dffa7e991663ea3c6096a4197d3",
+  "source": "TACO",
+  "source_id": "taco-image-1022",
+  "physical_group": "taco-capture:batch_5::1",
+  "group": "taco-capture:batch_5::1",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.1878063725490196,
+    0.17769607843137256,
+    0.24816176470588236,
+    0.3533496732026144
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/40889570153.jpg",
+  "split": "val",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   3042
+  ],
+  "source_file": "batch_5/000005.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/40889570153_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-1061.jpg",
+  "sha256": "de738b21d04e4183e21ffe3aabb298324a6e01b432e4db9ca24e9421ad348413",
+  "source": "TACO",
+  "source_id": "taco-image-1061",
+  "physical_group": "taco-capture:batch_5::15",
+  "group": "taco-capture:batch_5::15",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.43586601307189543,
+    0.43566176470588236,
+    0.568218954248366,
+    0.5496323529411765
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/46939925425.jpg",
+  "split": "train",
+  "source_label": [
+   "Food Can"
+  ],
+  "annotation_ids": [
+   3146
+  ],
+  "source_file": "batch_5/000046.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/46939925425_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-1066.jpg",
+  "sha256": "4c93b1067d4c1d100dac91dc44b82af2ef73c520eca23814ce1c0038650c4246",
+  "source": "TACO",
+  "source_id": "taco-image-1066",
+  "physical_group": "taco-capture:batch_5::17",
+  "group": "taco-capture:batch_5::17",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.3533496732026144,
+    0.35018382352941174,
+    0.49754901960784315,
+    0.42800245098039214
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/47856201821.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   3167
+  ],
+  "source_file": "batch_5/000051.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/47856201821_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/taco-1256.jpg",
+  "sha256": "5cc6724b214189f62e0885b949f5e87df48876b016bfb7a1c5cfae50ccf4af95",
+  "source": "TACO",
+  "source_id": "taco-image-1256",
+  "physical_group": "taco-capture:batch_7::31",
+  "group": "taco-capture:batch_7::31",
+  "category": "Can",
+  "subtype": "discarded metal can",
+  "boxes": [
+   [
+    0.37540849673202614,
+    0.49846813725490197,
+    0.5,
+    0.5530024509803921
+   ]
+  ],
+  "url": "https://img.tacodataset.org/img/47066870424.jpg",
+  "split": "train",
+  "source_label": [
+   "Drink can"
+  ],
+  "annotation_ids": [
+   3918
+  ],
+  "source_file": "batch_7/000095.JPG",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/47066870424_640.jpg",
+  "source_license_id": null,
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "box_origin": "Publisher COCO bounding boxes; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-449.jpg",
+  "sha256": "ff4ec5acd09d207cdd33894e1d52b548f973a01ec8834a778cfb07255554e1be",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K0454OUTSV104_599.jpg",
+  "physical_group": "JAMSTEC:dive:2K0454",
+  "group": "JAMSTEC:dive:2K0454",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.17291666666666666,
+    0.21388888888888888,
+    0.6979166666666666,
+    0.6055555555555555
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-003/2K0454OUTSV104_599.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   53
+  ],
+  "source_file": "images/part-003/2K0454OUTSV104_599.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-563.jpg",
+  "sha256": "a72d23cbeb8ca932fe5099782292bf4930ec2c5c27b292447d544a4ce3ca8932",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K0515OUTSV2022_599.jpg",
+  "physical_group": "JAMSTEC:dive:2K0515",
+  "group": "JAMSTEC:dive:2K0515",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.36666666666666664,
+    0.7611111111111111,
+    0.50625,
+    0.9361111111111111
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-003/2K0515OUTSV2022_599.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   101
+  ],
+  "source_file": "images/part-003/2K0515OUTSV2022_599.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-690.jpg",
+  "sha256": "e5ae1ca6f75af6ef8d5ef8bf554dcb1caefef7e00e45f029a47fda1f08d6831b",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K0585OUTSV2028_1199.jpg",
+  "physical_group": "JAMSTEC:dive:2K0585",
+  "group": "JAMSTEC:dive:2K0585",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.6625,
+    0.7722222222222223,
+    0.78125,
+    0.9972222222222222
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-003/2K0585OUTSV2028_1199.jpg",
+  "split": "val",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   108
+  ],
+  "source_file": "images/part-003/2K0585OUTSV2028_1199.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-692.jpg",
+  "sha256": "b19e6a2fdf25cc0a3fdaf0652270b508a2bf74e113c37f09554499b2ea5b015e",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K0587OUTSV1012_0.jpg",
+  "physical_group": "JAMSTEC:dive:2K0587",
+  "group": "JAMSTEC:dive:2K0587",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.47708333333333336,
+    0.03333333333333333,
+    0.6333333333333333,
+    0.1527777777777778
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-003/2K0587OUTSV1012_0.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   109
+  ],
+  "source_file": "images/part-003/2K0587OUTSV1012_0.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-975.jpg",
+  "sha256": "d0db87e552ab1d758ea902644fed7ca77abb5c6bc3759d093fa98edfe2326fb5",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K0741OTHSV1017_959.jpg",
+  "physical_group": "JAMSTEC:dive:2K0741",
+  "group": "JAMSTEC:dive:2K0741",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.6083333333333333,
+    0.3416666666666667,
+    0.7625,
+    0.5916666666666667
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-003/2K0741OTHSV1017_959.jpg",
+  "split": "val",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   146
+  ],
+  "source_file": "images/part-003/2K0741OTHSV1017_959.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-1020.jpg",
+  "sha256": "84492379328c6d0b26695ed97d6a90a411ca303f261e5221252ff1517edf0471",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K0762OTHSV1019_719.jpg",
+  "physical_group": "JAMSTEC:dive:2K0762",
+  "group": "JAMSTEC:dive:2K0762",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.6104166666666667,
+    0.6166666666666667,
+    0.99375,
+    0.8972222222222223
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-003/2K0762OTHSV1019_719.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   149
+  ],
+  "source_file": "images/part-003/2K0762OTHSV1019_719.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-1180.jpg",
+  "sha256": "05bb1e76794a6faed1fd410e174b6196f8c0786c7eadae974c95802d7a0457b9",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K0849CCDSV1012_360.jpg",
+  "physical_group": "JAMSTEC:dive:2K0849",
+  "group": "JAMSTEC:dive:2K0849",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.6708333333333333,
+    0.6472222222222223,
+    0.7979166666666667,
+    0.7666666666666667
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-003/2K0849CCDSV1012_360.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   181
+  ],
+  "source_file": "images/part-003/2K0849CCDSV1012_360.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-1297.jpg",
+  "sha256": "165892f77dcebeff7d0a3fa125aedfd9e4ead80176574917589673eadd3b2425",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K0898CCDSV204_240.jpg",
+  "physical_group": "JAMSTEC:dive:2K0898",
+  "group": "JAMSTEC:dive:2K0898",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.48541666666666666,
+    0.37222222222222223,
+    0.5916666666666667,
+    0.5583333333333333
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-003/2K0898CCDSV204_240.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   193
+  ],
+  "source_file": "images/part-003/2K0898CCDSV204_240.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-1728.jpg",
+  "sha256": "15f37ede90ed82b3b0387b036d7ebe8bc386b4470147ff7d976f25189c45d8b3",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K1141OTHDB202_360.jpg",
+  "physical_group": "JAMSTEC:dive:2K1141",
+  "group": "JAMSTEC:dive:2K1141",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.5854166666666667,
+    0.2722222222222222,
+    0.7145833333333333,
+    0.4861111111111111
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-003/2K1141OTHDB202_360.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   309
+  ],
+  "source_file": "images/part-003/2K1141OTHDB202_360.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-1926.jpg",
+  "sha256": "faca678ceb7f8cf9b7122179efdafb075e30a0a0d0ce48a0d2012ebd709fa7f1",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K1241SHDB6010_258.jpg",
+  "physical_group": "JAMSTEC:dive:2K1241",
+  "group": "JAMSTEC:dive:2K1241",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.12916666666666668,
+    0.5888888888888889,
+    0.30416666666666664,
+    0.7833333333333333
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/2K1241SHDB6010_258.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   353
+  ],
+  "source_file": "images/part-002/2K1241SHDB6010_258.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-1959.jpg",
+  "sha256": "d0f46e6104a123a74019ee08ac4bc96c12d91a343cc77105b5fafadb951ac0ec",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K1255SHDB4010_240.jpg",
+  "physical_group": "JAMSTEC:dive:2K1255",
+  "group": "JAMSTEC:dive:2K1255",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.3875,
+    0.6638888888888889,
+    0.5416666666666666,
+    0.8583333333333333
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/2K1255SHDB4010_240.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   372
+  ],
+  "source_file": "images/part-002/2K1255SHDB4010_240.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-1970.jpg",
+  "sha256": "8517f3e593cf573cd6c223867964e53872f4167322c5696e1dd892dff40fa882",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K1261SHDB602_210.jpg",
+  "physical_group": "JAMSTEC:dive:2K1261",
+  "group": "JAMSTEC:dive:2K1261",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.5166666666666667,
+    0.375,
+    0.8208333333333333,
+    0.7138888888888889
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/2K1261SHDB602_210.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   381
+  ],
+  "source_file": "images/part-002/2K1261SHDB602_210.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-2039.jpg",
+  "sha256": "993e69edf8aaff746f56badc7586934719dd8ec7bd92d8dcb04a7ba68436e98c",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K1281CCDDB206_230.jpg",
+  "physical_group": "JAMSTEC:dive:2K1281",
+  "group": "JAMSTEC:dive:2K1281",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.42083333333333334,
+    0.2777777777777778,
+    0.73125,
+    0.5388888888888889
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/2K1281CCDDB206_230.jpg",
+  "split": "val",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   390
+  ],
+  "source_file": "images/part-002/2K1281CCDDB206_230.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-2649.jpg",
+  "sha256": "ff001fec43fc3805609e0fdecd7536355ac4d9e980bf9c78454ab14e7140177a",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "3K0191CCDSV1023_340.jpg",
+  "physical_group": "JAMSTEC:dive:3K0191",
+  "group": "JAMSTEC:dive:3K0191",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.3104166666666667,
+    0.5527777777777778,
+    0.7125,
+    0.7722222222222223
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/3K0191CCDSV1023_340.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   574
+  ],
+  "source_file": "images/part-002/3K0191CCDSV1023_340.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-2899.jpg",
+  "sha256": "d8842494279a1df6e8b9c5b2518a580dde612b420ba8b2f351b86f9e1f5ed717",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "3K0451CCDSV1051_360.jpg",
+  "physical_group": "JAMSTEC:dive:3K0451",
+  "group": "JAMSTEC:dive:3K0451",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.66875,
+    0.5305555555555556,
+    0.7854166666666667,
+    0.7083333333333334
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/3K0451CCDSV1051_360.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   638
+  ],
+  "source_file": "images/part-002/3K0451CCDSV1051_360.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-3254.jpg",
+  "sha256": "0144768a5fc4e52dddbfc2a2ce4bc104e8d9087ab29cfa147bfe6c44ba18f516",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K0003C2SV306_240.jpg",
+  "physical_group": "JAMSTEC:dive:6K0003",
+  "group": "JAMSTEC:dive:6K0003",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.35833333333333334,
+    0.6722222222222223,
+    0.5166666666666667,
+    0.8138888888888889
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K0003C2SV306_240.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   786
+  ],
+  "source_file": "images/part-002/6K0003C2SV306_240.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-3271.jpg",
+  "sha256": "cc8f9eb42c3d6e157edc8c593a66613ec442cf9e24d9f0b5d64cab9d2b3a3bf8",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K0016C2SV1021_360.jpg",
+  "physical_group": "JAMSTEC:dive:6K0016",
+  "group": "JAMSTEC:dive:6K0016",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.4041666666666667,
+    0.28055555555555556,
+    0.5875,
+    0.525
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K0016C2SV1021_360.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   790
+  ],
+  "source_file": "images/part-002/6K0016C2SV1021_360.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-3289.jpg",
+  "sha256": "571954aeb8ed7d430d7f4f5a4b01f0c245c0349429aed0956776a2bbba1e7dd8",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K0023C2SV1011_120.jpg",
+  "physical_group": "JAMSTEC:dive:6K0023",
+  "group": "JAMSTEC:dive:6K0023",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.28958333333333336,
+    0.6388888888888888,
+    0.4166666666666667,
+    0.7861111111111111
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K0023C2SV1011_120.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   798
+  ],
+  "source_file": "images/part-002/6K0023C2SV1011_120.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-4086.jpg",
+  "sha256": "080415602d6b874763d9b95ba5d5b9193be1ca4195ca2265deae7ec179690684",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K0613C1DV202_240.jpg",
+  "physical_group": "JAMSTEC:dive:6K0613",
+  "group": "JAMSTEC:dive:6K0613",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.4708333333333333,
+    0.7777777777777778,
+    0.56875,
+    0.9055555555555556
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K0613C1DV202_240.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   977
+  ],
+  "source_file": "images/part-002/6K0613C1DV202_240.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-4090.jpg",
+  "sha256": "58c8908c030746ed28eb7a35511039c38de1673e3b29c00ea8c54f1c7e7c1792",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K0614C2DV3211_684.jpg",
+  "physical_group": "JAMSTEC:dive:6K0614",
+  "group": "JAMSTEC:dive:6K0614",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.8,
+    0.625,
+    0.91875,
+    0.7194444444444444
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K0614C2DV3211_684.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   981
+  ],
+  "source_file": "images/part-002/6K0614C2DV3211_684.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-4239.jpg",
+  "sha256": "7a9c6245a4a7572beb9a2295fbdd94b1c3bef355ed3527a67c196f394237e2bb",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K0701C2DV304_284.jpg",
+  "physical_group": "JAMSTEC:dive:6K0701",
+  "group": "JAMSTEC:dive:6K0701",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.4791666666666667,
+    0.1638888888888889,
+    0.675,
+    0.6083333333333333
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K0701C2DV304_284.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   1035
+  ],
+  "source_file": "images/part-002/6K0701C2DV304_284.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-4428.jpg",
+  "sha256": "f96e8e3906f8548144ba9a3a4a984775749914fede4bc02de8f80626c1b3417e",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K0813C2DV304_1512.jpg",
+  "physical_group": "JAMSTEC:dive:6K0813",
+  "group": "JAMSTEC:dive:6K0813",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.22291666666666668,
+    0.49722222222222223,
+    0.2833333333333333,
+    0.625
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K0813C2DV304_1512.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   1062
+  ],
+  "source_file": "images/part-002/6K0813C2DV304_1512.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-4902.jpg",
+  "sha256": "dbc9e797b5f062a9a64ef1f1796d9d4291acd8bd053eb2012b6dbc596fbbdb16",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K1267C2HDF1047_1908.jpg",
+  "physical_group": "JAMSTEC:dive:6K1267",
+  "group": "JAMSTEC:dive:6K1267",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.6375,
+    0.5296296296296297,
+    0.7083333333333334,
+    0.7222222222222222
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K1267C2HDF1047_1908.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   1140
+  ],
+  "source_file": "images/part-002/6K1267C2HDF1047_1908.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-4975.jpg",
+  "sha256": "8f3e015540c887ed218740b0b72031633ab6eb7c648140b4509fb18ee6b9fb9a",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K1312C2HDF1056_1584.jpg",
+  "physical_group": "JAMSTEC:dive:6K1312",
+  "group": "JAMSTEC:dive:6K1312",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.6625,
+    0.562962962962963,
+    0.7520833333333333,
+    0.7148148148148148
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K1312C2HDF1056_1584.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   1156
+  ],
+  "source_file": "images/part-002/6K1312C2HDF1056_1584.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-8046.jpg",
+  "sha256": "c1df8b2cd48f725616bd4d5e1d73a16f12f9f2492c7a5fb0626737aca3213c62",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD0462CCDDB2014_240.jpg",
+  "physical_group": "JAMSTEC:dive:HPD0462",
+  "group": "JAMSTEC:dive:HPD0462",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.6375,
+    0.3416666666666667,
+    0.86875,
+    0.7388888888888889
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD0462CCDDB2014_240.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   3524
+  ],
+  "source_file": "images/part-001/HPD0462CCDDB2014_240.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-9122.jpg",
+  "sha256": "3cb5380efcc8a1c27012697cf0b48aca225399a2e133f130e2d5642b47bdf7c8",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD1311HDDB405_599.jpg",
+  "physical_group": "JAMSTEC:dive:HPD1311",
+  "group": "JAMSTEC:dive:HPD1311",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.43125,
+    0.40555555555555556,
+    0.6208333333333333,
+    0.5944444444444444
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD1311HDDB405_599.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   3786
+  ],
+  "source_file": "images/part-001/HPD1311HDDB405_599.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-9188.jpg",
+  "sha256": "c65522217cc1df9e70170c32ac93ff3736f612b046b95f605d18a7390679b179",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD1361C1HDB1014_1079.jpg",
+  "physical_group": "JAMSTEC:dive:HPD1361",
+  "group": "JAMSTEC:dive:HPD1361",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.3958333333333333,
+    0.35,
+    0.675,
+    0.7444444444444445
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD1361C1HDB1014_1079.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   3788
+  ],
+  "source_file": "images/part-001/HPD1361C1HDB1014_1079.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-9366.jpg",
+  "sha256": "2eee49c7976dcaa149cea27bea34e6f1b200c329008b292b2173e2e095a70b02",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD1537C1HDF1073_120.jpg",
+  "physical_group": "JAMSTEC:dive:HPD1537",
+  "group": "JAMSTEC:dive:HPD1537",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.4395833333333333,
+    0.3037037037037037,
+    0.6166666666666667,
+    0.5925925925925926
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD1537C1HDF1073_120.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   3857
+  ],
+  "source_file": "images/part-001/HPD1537C1HDF1073_120.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-10059.jpg",
+  "sha256": "d0a0b8a46a366e7ccd74c8c8ade9dbf8f75a6680b2aa70e587485834884337a2",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD2024C1HDF1020_719.jpg",
+  "physical_group": "JAMSTEC:dive:HPD2024",
+  "group": "JAMSTEC:dive:HPD2024",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.25833333333333336,
+    0.3,
+    0.5458333333333333,
+    0.8148148148148148
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD2024C1HDF1020_719.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   4057
+  ],
+  "source_file": "images/part-001/HPD2024C1HDF1020_719.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-10702.jpg",
+  "sha256": "b87b8943cabe101bbe50b71864e2ff0768b9153515261640cd17b19c0a95ded2",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "KAIKO0041BCSV204_719.jpg",
+  "physical_group": "JAMSTEC:dive:KAIKO0041",
+  "group": "JAMSTEC:dive:KAIKO0041",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.38958333333333334,
+    0.5305555555555556,
+    0.7,
+    0.7666666666666667
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/KAIKO0041BCSV204_719.jpg",
+  "split": "val",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   4339
+  ],
+  "source_file": "images/part-001/KAIKO0041BCSV204_719.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-11060.jpg",
+  "sha256": "96bd1cc544069e5363d7ba76a4a5a960254c6953176b9852fdf69bf711c341b1",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "KAIKO0367TV3SV105_360.jpg",
+  "physical_group": "JAMSTEC:dive:KAIKO0367",
+  "group": "JAMSTEC:dive:KAIKO0367",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.2875,
+    0.25,
+    0.6375,
+    0.825
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/KAIKO0367TV3SV105_360.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   4551
+  ],
+  "source_file": "images/part-001/KAIKO0367TV3SV105_360.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-11310.jpg",
+  "sha256": "b3a0b2ad3c0ef2a5b43d30aa7d0c8a40c3a80be2fdb957837de96fede8e00777",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "KAIKO0548C1HDF1545_860.jpg",
+  "physical_group": "JAMSTEC:dive:KAIKO0548",
+  "group": "JAMSTEC:dive:KAIKO0548",
+  "category": "Can",
+  "subtype": "submerged discarded beverage can",
+  "boxes": [
+   [
+    0.24583333333333332,
+    0.2814814814814815,
+    0.8375,
+    0.7481481481481481
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/KAIKO0548C1HDF1545_860.jpg",
+  "split": "train",
+  "source_label": "beverage-can",
+  "annotation_ids": [
+   4663
+  ],
+  "source_file": "images/part-001/KAIKO0548C1HDF1545_860.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ }
+]

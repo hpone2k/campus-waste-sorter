@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Campus Waste · Operations dashboard</title>
+  <link rel="icon" type="image/png" href="campus-mark.png">
+  <meta name="theme-color" content="#192e20">
+  <link rel="preload" href="instrument-sans-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=collections">
+  <link rel="stylesheet" href="map-forest.css?v=woodland2">
+  <link rel="stylesheet" href="inspector-forest.css?v=woodland2">
+  <link rel="stylesheet" href="detection.css?v=collections">
+  <link rel="stylesheet" href="hardware.css?v=station-calibration">
+</head>
+<body>
+<a class="skip-link" href="#campus">Skip to dashboard</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#campus"><span class="symbol" aria-hidden="true"><i></i><i></i></span>Campus Waste</a>
+    <time id="workspace-date"></time>
+    <nav aria-label="On this page"><a href="#campus-map">Map</a><a href="#sorting">Vision</a><a href="#hardware">Hardware</a><a href="#cleaning">Cleaning</a></nav>
+  </div>
+</header>
+<main id="campus">
+  <section class="collection-overview" aria-labelledby="page-title">
+    <div class="collection-photo" aria-hidden="true"></div>
+    <div class="forest-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="collection-inner">
+      <h1 id="page-title">Collection overview</h1>
+      <p class="collection-coverage"><span><strong id="location-count">20</strong> bin locations</span><span><strong>1</strong> camera station</span></p>
+      <p class="collection-service" id="collection-service"><span id="overdue-count">—</span> <span id="overdue-label">bins overdue for cleaning</span></p>
+    </div>
+  </section>
+  <div class="dashboard">
+    <section class="map-panel" id="campus-map" aria-labelledby="map-title">
+      <div class="map-caption">
+        <div class="map-title"><h2 id="map-title">Campus map</h2><span id="pan-hint" hidden>Pan to explore</span></div>
+        <div class="map-controls"><button id="zoom-out" aria-controls="atlas-scroll" aria-label="Zoom out">−</button><button id="zoom-in" aria-controls="atlas-scroll" aria-label="Zoom in">+</button></div>
+      </div>
+      <div class="map" id="map"><div id="atlas-scroll" tabindex="0" role="region" aria-label="Campus map with 20 selectable bins"><div class="map-layer" id="map-layer"></div></div></div>
+      <div class="map-footer">
+        <div class="map-legend" aria-label="Bin condition legend"><span><i data-condition="good"></i>Good</span><span><i data-condition="attention"></i>Attention</span><span><i data-condition="urgent">!</i>Urgent</span><span><i data-condition="unknown"></i>Unknown</span></div>
+        <div class="directory"><label for="bin-list">Bin directory</label><select id="bin-list"></select></div>
+      </div>
+    </section>
+    <aside id="selected-bin" aria-label="Selected bin">
+      <header class="bin-hero">
+        <div><div class="hero-meta"><span id="bin-id"></span><span id="bin-state"></span></div>
+          <h2 id="bin-name"></h2><p id="bin-location"></p></div>
+        <a class="camera-jump" id="camera-jump" href="#sorting">Open camera</a>
+      </header>
+      <div class="bin-readings">
+        <section class="capacity" aria-labelledby="capacity-title">
+          <div class="sectionhead"><h3 id="capacity-title">Available space</h3></div>
+          <div class="material-ensemble" aria-hidden="true">
+            <span class="material-portrait"></span><span class="material-portrait"></span>
+            <span class="material-portrait"></span><span class="material-portrait"></span>
+          </div>
+          <div class="compartments" id="compartments"></div>
+          <template id="compartment-template">
+            <div class="compartment">
+              <h4></h4>
+              <p class="space-value"><strong></strong></p>
+              <div class="space-meter" role="meter" aria-valuemin="0" aria-valuemax="100"><span></span></div>
+              <p class="occupied"></p>
+            </div>
+          </template>
+        </section>
+        <section class="hygiene" aria-labelledby="hygiene-title">
+          <div class="sectionhead"><h3 id="hygiene-title">Whole-bin hygiene</h3></div>
+          <dl class="hygiene-readings">
+            <div><dt id="moisture-label">Humidity</dt><dd id="moisture"></dd></div>
+            <div><dt id="air-label">Temperature</dt><dd id="air"></dd></div>
+            <div><dt id="gas-label">Gas sensor</dt><dd id="gas"></dd></div>
+          </dl>
+          <div class="bin-condition" id="bin-condition"><strong id="condition-title"></strong><p id="condition-reason"></p></div>
+          <p id="bin-freshness" class="reading-source"></p>
+        </section>
+      </div>
+    </aside>
+    <section class="sorting" id="sorting" aria-labelledby="vision-title">
+      <div class="sectionhead"><h2 id="vision-title">Waste recognition</h2><span>B01 · Cafeteria</span></div>
+      <div id="vision-local-note" hidden>Start the local camera service, then open the dashboard <a href="http://192.168.137.1:8765/?source=wifi#sorting">on the camera hotspot</a> or <a href="http://127.0.0.1:8765/#sorting">on this laptop</a>.</div>
+      <form id="vision-form">
+        <div class="vision-controls">
+          <label class="source-field">Input source
+            <select id="vision-source">
+              <option value="sample">Reference photo</option>
+              <option value="upload">Upload an image</option>
+              <option value="usb">ESP32-CAM · USB</option>
+              <option value="wifi">ESP32-CAM · Wi-Fi</option>
+            </select>
+          </label>
+          <label id="vision-sample-field">Photo
+            <select id="vision-sample">
+              <option value="can">Drink can</option>
+              <option value="paper">Newspaper</option>
+              <option value="crushed-paper">Crushed paper</option>
+              <option value="plastic">Plastic bottle</option>
+              <option value="food">Discarded orange peel</option>
+            </select>
+          </label>
+          <label id="vision-upload-field" hidden>Image file
+            <input id="vision-upload" type="file" accept="image/jpeg,image/png,image/webp">
+          </label>
+          <label id="vision-usb-field" hidden>Serial port
+            <input id="vision-port" type="text" value="COM5" pattern="[cC][oO][mM][1-9][0-9]*" maxlength="8">
+          </label>
+          <label id="vision-wifi-field" hidden>Camera URL
+            <input id="vision-url" type="url" placeholder="http://192.168.1.50/capture">
+          </label>
+          <button id="vision-run" class="vision-action">Analyze photo</button>
+          <button id="vision-stop" type="button" class="vision-stop" hidden>Stop</button>
+        </div>
+        <details class="vision-threshold" id="vision-confidence-settings">
+          <summary><i class="threshold-indicator" aria-hidden="true"></i>Minimum confidence <span id="vision-confidence-summary">38% for all</span></summary>
+          <p id="vision-threshold-note">A higher percentage requires stronger evidence for that material. An uncertain item goes to General waste and is marked as a fallback.</p>
+          <div class="category-thresholds">
+            <div><label for="threshold-paper">Paper</label><output for="threshold-paper" aria-live="off">38%</output>
+              <input id="threshold-paper" type="range" data-category="Paper" min="18" max="100" step="1" value="38" aria-describedby="vision-threshold-note">
+            </div>
+            <div><label for="threshold-metal">Metal</label><output for="threshold-metal" aria-live="off">38%</output>
+              <input id="threshold-metal" type="range" data-category="Metal" min="18" max="100" step="1" value="38" aria-describedby="vision-threshold-note">
+            </div>
+            <div><label for="threshold-plastic">Plastic</label><output for="threshold-plastic" aria-live="off">38%</output>
+              <input id="threshold-plastic" type="range" data-category="Plastic" min="18" max="100" step="1" value="38" aria-describedby="vision-threshold-note">
+            </div>
+            <div><label for="threshold-general">General waste</label><output for="threshold-general" aria-live="off">38%</output>
+              <input id="threshold-general" type="range" data-category="General waste" min="18" max="100" step="1" value="38" aria-describedby="vision-threshold-note">
+            </div>
+          </div>
+          <button type="button" id="threshold-reset">Reset all to 38%</button>
+          <button type="button" id="threshold-save-station">Apply to camera station</button>
+          <p id="threshold-station-status" role="status"></p>
+        </details>
+      </form>
+      <div class="vision-inspection">
+        <div class="vision-camera">
+          <div class="vision-view">
+            <canvas id="vision-canvas" aria-label="Input image and model detection boxes" hidden></canvas>
+            <span id="vision-placeholder">Loading sample image…</span>
+          </div>
+          <div class="vision-frame-tools">
+            <span id="vision-caption">Reference photo</span>
+            <button id="vision-rotate" type="button" aria-label="Rotate photo clockwise by 90 degrees" hidden>Rotate 90°</button>
+            <button id="vision-reset-background" type="button" class="vision-stop" hidden>Reset background</button>
+            <a id="vision-credit" href="test-photos/CREDITS.txt" target="_blank" rel="noopener">Photo credits</a>
+          </div>
+        </div>
+        <div class="vision-result">
+          <small>Sorting result</small><h3 id="detected">—</h3>
+          <dl>
+            <div><dt>Suggested bin</dt><dd id="route">—</dd></div>
+            <div><dt>Detection score</dt><dd id="confidence">—</dd></div>
+            <div><dt>Inference time</dt><dd id="vision-speed">—</dd></div>
+            <div id="vision-fps-row" hidden><dt>Live frame rate</dt><dd id="vision-fps">—</dd></div>
+            <div id="vision-scene-row" hidden><dt>Sorting area</dt><dd id="vision-scene" role="status"></dd></div>
+            <div id="vision-disposition-row" hidden><dt>Gate action</dt><dd id="vision-disposition">—</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p id="vision-status" role="status" aria-live="polite">Place one item in view to test a bin suggestion.</p>
+      <details class="vision-guide">
+        <summary>What goes in each bin?</summary>
+        <dl>
+          <div><dt>Plastic</dt><dd>Plastic drink and detergent bottles, including crushed bottles, plus caps, cups, trays, tubs, takeaway boxes, bags and wrap. Clear plastic sheets and plastic screen protectors go here, as do plastic-bodied cans with metal lids.</dd></div>
+          <div><dt>Paper</dt><dd>Clean sheets and crumpled paper, notebook pages, magazines and newspapers. Also paper bags, envelopes, cardboard tubes, boxes and cardboard egg cartons.</dd></div>
+          <div><dt>Metal</dt><dd>Metal drink cans, food cans and tins, including dented or crushed cans. Loose metal lids, aluminium foil and metal trays also go here.</dd></div>
+          <div><dt>General waste</dt><dd>Food scraps, discarded fruit, used tissues, greasy napkins, foam takeaway boxes and chip packets</dd></div>
+        </dl>
+      </details>
+    </section>
+    <section id="cleaning" class="maintenance"><div class="sectionhead"><h2>Cleaning log</h2><span id="cleaning-bin"></span></div>
+      <div class="cleaning-status" id="cleaning-status"><strong id="cleaning-state"></strong><span id="last-cleaned"></span></div>
+      <div class="service-date"><span>Next cleaning due</span><b id="next-due"></b></div>
+      <form id="cleaning-form"><label for="cleaning-date">Cleaning date</label><div class="formrow"><input type="date" id="cleaning-date" required><button>Mark as cleaned</button></div><p id="feedback" aria-live="polite"></p></form>
+      <div class="history-head"><h3>Cleaning history</h3><span id="record-count"></span></div><ul id="history" aria-label="Cleaning history"></ul>
+    </section>
+    <section id="hardware" aria-labelledby="hardware-title">
+      <header class="hardware-heading"><div><h2 id="hardware-title">Hardware settings</h2><p>B01 · Cafeteria sorting station</p></div><span id="controller-connection" role="status">Checking controller…</span></header>
+      <p id="hardware-telemetry">Waiting for the first controller reading.</p>
+      <p id="hardware-sort" hidden></p>
+      <details class="hardware-section"><summary>Controller connection</summary>
+        <form id="hardware-pair"><div class="hardware-fields"><label>Controller address<input name="address" type="url" placeholder="http://192.168.1.50" required></label><label>Pairing token<input name="token" type="password" autocomplete="off" required></label></div><button>Pair controller</button></form>
+      </details>
+      <div class="hardware-mode"><span id="hardware-mode">Controller mode unknown</span><button type="button" id="hardware-toggle-mode" disabled>Enter calibration</button></div>
+      <details class="hardware-section" open>
+        <summary>Compartment assignments</summary>
+        <p>Match each wired gate and ultrasonic sensor to its compartment.</p>
+        <div id="hardware-assignments"></div>
+      </details>
+      <details class="hardware-section"><summary>Gate calibration</summary>
+        <div class="hardware-fields"><label>Gate<select id="hardware-gate"></select></label><label>Pulse width (µs)<input id="hardware-pulse" type="number" step="1" required></label></div>
+        <p id="gate-positions"></p>
+        <p>Preview moves this gate to the entered pulse. Test cycles through its saved home and drop positions.</p>
+        <div class="hardware-actions"><button type="button" data-action="preview">Preview pulse</button><button type="button" data-action="home">Save home</button><button type="button" data-action="drop">Save drop</button><button type="button" data-action="test">Test gate</button></div>
+      </details>
+      <details class="hardware-section"><summary>Fill sensor calibration</summary>
+        <label>Ultrasonic sensor<select id="hardware-ultrasonic"></select></label><p id="sensor-distances"></p>
+        <p>Empty the compartment to record its empty distance. Place a target at the full line to record its full distance.</p>
+        <div class="hardware-actions"><button type="button" data-action="empty">Record empty</button><button type="button" data-action="full">Record full</button></div>
+        <form id="hardware-fullness"><div id="fullness-field"></div><button>Save full threshold</button></form>
+      </details>
+      <details class="hardware-section"><summary>Gas, temperature and humidity</summary>
+        <form id="hardware-environment"><p id="hardware-gas-reading"></p><p>Record the gas baseline in clean air once the sensor has warmed up.</p>
+          <div class="hardware-fields" id="environment-fields"></div>
+          <div class="hardware-actions"><button type="button" data-action="baseline">Record gas baseline</button><button>Save environment settings</button></div>
+        </form>
+      </details>
+      <p id="hardware-feedback" role="status"></p>
+    </section>
+  </div>
+</main>
+<footer class="page-foot">
+  <details class="data-sources"><summary>Data sources</summary><p>B01 uses the ESP32 camera and bin controller. The other 19 locations show simulated scenarios. Cleaning entries are saved in this browser.</p></details>
+</footer>
+<script src="preview.js?v=live-station"></script>
+<script src="hardware.js?v=station-calibration"></script>
+<script src="vision.js?v=camera-preview-2"></script>
+</body>
+</html>
+
+

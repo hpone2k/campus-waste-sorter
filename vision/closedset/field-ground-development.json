@@ -1,0 +1,1220 @@
+[
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-3566",
+  "physical_group": "TACO-community:batch-356",
+  "group": "TACO-community:batch-356",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-3566.jpg",
+  "sha256": "39b52d3ee954b48ae2aad08906e4723bf0c4d50c73daf1e6e033816bcfb41d40",
+  "boxes": [
+   [
+    0.34933333333333333,
+    0.6075,
+    0.544,
+    0.71475
+   ]
+  ],
+  "source_file": "unofficial/003566.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   7705
+  ],
+  "url": "https://img.tacodataset.org/img/49042855982.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49042855982_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-801",
+  "physical_group": "olm-source:/2018/09/30",
+  "group": "olm-source:/2018/09/30",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-801.jpg",
+  "sha256": "269e13ea396d75fc6d3cd5cc9aa9d7001e782403a8c695d56fac2f8428a9a182",
+  "boxes": [
+   [
+    0.24503968253968253,
+    0.1259920634920635,
+    0.7395833333333334,
+    0.8611111111111112
+   ]
+  ],
+  "source_file": "unofficial/000801.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   1627
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/30/UQssFrSl9sp8MgJ4qBkwcttMLBaTdQ0Uk1y9P7nD.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1813",
+  "physical_group": "olm-source:/2018/08/05",
+  "group": "olm-source:/2018/08/05",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1813.jpg",
+  "sha256": "7f8566ab0113f681bd826b3e120c3d17a45191c7e1236486240fb25541c92aa9",
+  "boxes": [
+   [
+    0.56953125,
+    0.44999999999999996,
+    0.6804687500000001,
+    0.5770833333333334
+   ]
+  ],
+  "source_file": "unofficial/001813.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   3780
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/05/OlxGEg1HARxQZbgzv4FpG8emOxWZeGZ1w0nQYz7F.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2294",
+  "physical_group": "TACO-community:batch-229",
+  "group": "TACO-community:batch-229",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2294.jpg",
+  "sha256": "915b2dc96c89337869074e588f00af4de675ad38c69d973a7889ee5a11836c5e",
+  "boxes": [
+   [
+    0.6269382,
+    0.6271549750000001,
+    0.7915215,
+    0.708404975
+   ]
+  ],
+  "source_file": "unofficial/002294.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   4882
+  ],
+  "url": "https://img.tacodataset.org/img/49042700481.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49042700481_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Plastic",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2765",
+  "physical_group": "olm-source:/2019/06/19",
+  "group": "olm-source:/2019/06/19",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2765.jpg",
+  "sha256": "fef07b7d853d72188169cb86321c7e47e333465365171b6469999d5cd22b5b0e",
+  "boxes": [
+   [
+    0.3640625,
+    0.5,
+    0.8125,
+    0.75
+   ]
+  ],
+  "source_file": "unofficial/002765.jpg",
+  "source_label": "Clear plastic bottle",
+  "annotation_ids": [
+   5939
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/06/19/F4p6i4TswvqpJLNFlwWT4heem0ncrYKXLtIyZa4i.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded clear plastic bottle",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Paper",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-770",
+  "physical_group": "TACO-community:batch-77",
+  "group": "TACO-community:batch-77",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-770.jpg",
+  "sha256": "b67737916774753d29c193897cd53c0de49e98c2fd9c6d587be890aa0f99e294",
+  "boxes": [
+   [
+    0.32083333333333336,
+    0.45941163194444445,
+    0.6166666666666667,
+    0.6609741071428571
+   ]
+  ],
+  "source_file": "unofficial/000770.jpg",
+  "source_label": "Drink carton",
+  "annotation_ids": [
+   1579
+  ],
+  "url": "https://img.tacodataset.org/img/51619396291.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/51619396291_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink carton",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2319",
+  "physical_group": "TACO-community:batch-231",
+  "group": "TACO-community:batch-231",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2319.jpg",
+  "sha256": "98addb695300d653100f53d6e0391b9c0a4af49f807d80a28c15b0d70172b3e0",
+  "boxes": [
+   [
+    0.37125,
+    0.44125,
+    0.50875,
+    0.5178125
+   ]
+  ],
+  "source_file": "unofficial/002319.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   4948
+  ],
+  "url": "https://img.tacodataset.org/img/48798057452.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/48798057452_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Plastic",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2025",
+  "physical_group": "olm-source:/2018/09/18",
+  "group": "olm-source:/2018/09/18",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2025.jpg",
+  "sha256": "5d666e845c6270df8c4a4f34c3758140a6c273300eec3eb6433a1c632f6a9ec7",
+  "boxes": [
+   [
+    0.22604166666666664,
+    0.3796875,
+    0.7677083333333334,
+    0.5281250000000001
+   ]
+  ],
+  "source_file": "unofficial/002025.jpg",
+  "source_label": "Other plastic bottle",
+  "annotation_ids": [
+   4289
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/09/18/HhxnCvLOqvDDzM5HaA26sbhbHLA0h3UlUaZQIjz0.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded other plastic bottle",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2255",
+  "physical_group": "olm-source:/2018/10/15",
+  "group": "olm-source:/2018/10/15",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2255.jpg",
+  "sha256": "44d09ab9fd178cbda5ebbf80dbdc3817cc91c542db06ff6c45ca791ffe054a51",
+  "boxes": [
+   [
+    0.13624998697916665,
+    0.3521874853515625,
+    0.38833333333333336,
+    0.7209375
+   ]
+  ],
+  "source_file": "unofficial/002255.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   4806
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/15/bKurZdIUDRx5C5sCsiClXR3f7pwdKKlEl4ohSbFT.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1547",
+  "physical_group": "olm-source:/2018/10/09",
+  "group": "olm-source:/2018/10/09",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1547.jpg",
+  "sha256": "f4fd0f3268701518215105334eacad4e564026ed59c6b73735b8fa5628ea9222",
+  "boxes": [
+   [
+    0.35,
+    0.3484375,
+    0.64375,
+    0.6625
+   ]
+  ],
+  "source_file": "unofficial/001547.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   3185
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/09/YBs9pleqBLyNt7iObn51dHPvDyMbsG19TV8wx7oq.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-605",
+  "physical_group": "TACO-community:batch-60",
+  "group": "TACO-community:batch-60",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-605.jpg",
+  "sha256": "a2d3418d67dde481c28cfdfd466549d73be7c53d146846ca7f33509e688a1f52",
+  "boxes": [
+   [
+    0.35394619708994707,
+    0.45238869047619046,
+    0.6591710978835978,
+    0.6567537698412698
+   ]
+  ],
+  "source_file": "unofficial/000605.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   1238
+  ],
+  "url": "https://img.tacodataset.org/img/51619485378.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/51619485378_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1781",
+  "physical_group": "olm-source:/2019/02/18",
+  "group": "olm-source:/2019/02/18",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1781.jpg",
+  "sha256": "128beea6bd39689b0b27e5c1c188e4566f586a6b9c391967a74bed2e9515d890",
+  "boxes": [
+   [
+    0.7646484375,
+    0.71484375,
+    0.93212890625,
+    0.9029947916666666
+   ]
+  ],
+  "source_file": "unofficial/001781.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   3725
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/02/18/ttjMZPGsUsG3HwuyJU4zctWixham0L65AjmGNDDr.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Plastic",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-3060",
+  "physical_group": "olm-source:/2019/06/02",
+  "group": "olm-source:/2019/06/02",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-3060.jpg",
+  "sha256": "84f6f80b0431116c786ca0ad4a0f9ea123012f3fa5b54ccd1195c7a8f8831fe4",
+  "boxes": [
+   [
+    0.18437499999999998,
+    0.49166666666666664,
+    0.7796875,
+    0.7645833333333333
+   ]
+  ],
+  "source_file": "unofficial/003060.jpg",
+  "source_label": "Clear plastic bottle",
+  "annotation_ids": [
+   6599
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/06/02/4lpmtb0wpgVRHeCDRfECGcJWAANOknU7fnasEC7X.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded clear plastic bottle",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-3299",
+  "physical_group": "TACO-community:batch-329",
+  "group": "TACO-community:batch-329",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-3299.jpg",
+  "sha256": "0a50679b3fbc91a5b23a135579aee0b278a22eec8c0ad310173a0c6b1cd59e4c",
+  "boxes": [
+   [
+    0.434375,
+    0.2390625,
+    0.5989583333333334,
+    0.3078125
+   ]
+  ],
+  "source_file": "unofficial/003299.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   7093
+  ],
+  "url": "https://img.tacodataset.org/img/49042794571.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49042794571_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-3601",
+  "physical_group": "TACO-community:batch-360",
+  "group": "TACO-community:batch-360",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-3601.jpg",
+  "sha256": "b8057aa24464bf9cb0663fee4fea5ebbd2e8fc3fec590a5b74b4c4ced73660a4",
+  "boxes": [
+   [
+    0.2841710758377425,
+    0.3559027777777778,
+    0.5421075837742504,
+    0.5880456349206349
+   ]
+  ],
+  "source_file": "unofficial/003601.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   7765
+  ],
+  "url": "https://img.tacodataset.org/img/51620269470.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/51620269470_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-3823",
+  "physical_group": "olm-source:/2019/04/26",
+  "group": "olm-source:/2019/04/26",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-3823.jpg",
+  "sha256": "aa083e425cf17bf0eda2b10e1e82c1e40629f529b0e73676f96097ea53c414e1",
+  "boxes": [
+   [
+    0.36093749999999997,
+    0.6073712632275132,
+    0.634375,
+    0.9698712301587302
+   ]
+  ],
+  "source_file": "unofficial/003823.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   8318
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/26/mBeY98ci0mJvSWokikCinF35aTKyciL8ar21TcWW.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2382",
+  "physical_group": "TACO-community:batch-238",
+  "group": "TACO-community:batch-238",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2382.jpg",
+  "sha256": "476c08d4b37c739022b4045d9c06ce9a2d8b1ebcaf3d96d203f4807f14c309c3",
+  "boxes": [
+   [
+    0.1369862938596491,
+    0.46328125,
+    0.9452054824561403,
+    0.70703125
+   ]
+  ],
+  "source_file": "unofficial/002382.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   5055
+  ],
+  "url": "https://img.tacodataset.org/img/48758785532.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/48758785532_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1042",
+  "physical_group": "TACO-community:batch-104",
+  "group": "TACO-community:batch-104",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1042.jpg",
+  "sha256": "456ae4ee4efe86134253be7db717fe04098e4006948188b96c2b8136ea7fb53c",
+  "boxes": [
+   [
+    0.6328889,
+    0.61675,
+    0.7708889000000001,
+    0.72175
+   ]
+  ],
+  "source_file": "unofficial/001042.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   2149
+  ],
+  "url": "https://img.tacodataset.org/img/49578164908.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49578164908_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1510",
+  "physical_group": "TACO-community:batch-151",
+  "group": "TACO-community:batch-151",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1510.jpg",
+  "sha256": "9dc2fd3a259f66f8ff61f4ec7e21ec1d271ec4b47faf9d34a13e3cb0a42ac550",
+  "boxes": [
+   [
+    0.36354166666666665,
+    0.790625,
+    0.5447916666666667,
+    0.8890625
+   ]
+  ],
+  "source_file": "unofficial/001510.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   3093
+  ],
+  "url": "https://img.tacodataset.org/img/49042648486.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49042648486_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2235",
+  "physical_group": "TACO-community:batch-223",
+  "group": "TACO-community:batch-223",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2235.jpg",
+  "sha256": "ecfb7758f672d6e895b175ba5114750314fc5c940b530d5871982e75bcf7496d",
+  "boxes": [
+   [
+    0.4666666666666667,
+    0.40625,
+    0.7770833333333333,
+    0.5859375
+   ]
+  ],
+  "source_file": "unofficial/002235.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   4700
+  ],
+  "url": "https://img.tacodataset.org/img/49494264021.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49494264021_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2922",
+  "physical_group": "TACO-community:batch-292",
+  "group": "TACO-community:batch-292",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2922.jpg",
+  "sha256": "e4c5262d5214a3f997b56b666b58503a35786c75bd20e346bf4d34a2a26efa1d",
+  "boxes": [
+   [
+    0.56875,
+    0.475,
+    0.7729166666666667,
+    0.575
+   ]
+  ],
+  "source_file": "unofficial/002922.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   6282
+  ],
+  "url": "https://img.tacodataset.org/img/49042784911.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49042784911_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-363",
+  "physical_group": "olm-source:/2018/10/23",
+  "group": "olm-source:/2018/10/23",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-363.jpg",
+  "sha256": "84b7213bb8dfaf9720833b5120e523a69ec27cf234967794fd0cae09caeb55e3",
+  "boxes": [
+   [
+    0.215349296875,
+    0.06329660416666667,
+    0.738786796875,
+    0.99663
+   ]
+  ],
+  "source_file": "unofficial/000363.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   711
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/23/2HFyPg8AaaN7VOOYVJ58jWGYTdh4C25dnTajMhhd.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1916",
+  "physical_group": "TACO-community:batch-191",
+  "group": "TACO-community:batch-191",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1916.jpg",
+  "sha256": "2c72f23e9d45114b52c70ff075de6dfabf56fa4554699971071179289733f2fc",
+  "boxes": [
+   [
+    0.5104166666666666,
+    0.5734375,
+    0.6291666666666667,
+    0.696875
+   ]
+  ],
+  "source_file": "unofficial/001916.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   4016
+  ],
+  "url": "https://img.tacodataset.org/img/48781783536.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/48781783536_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1167",
+  "physical_group": "olm-source:/2018/06/24",
+  "group": "olm-source:/2018/06/24",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1167.jpg",
+  "sha256": "95f1a8bb41a03f83327af5eeb141ba48e7bad6a51d583262af1a7b1cbbdb1a73",
+  "boxes": [
+   [
+    0.3953125,
+    0.5234375,
+    0.759375,
+    0.7171875
+   ]
+  ],
+  "source_file": "unofficial/001167.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   2398
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/06/24/TqP02MJROviB0pNEZGswqZCLdztePOt0Tgj5ZzIP.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-3131",
+  "physical_group": "olm-source:/2018/07/29",
+  "group": "olm-source:/2018/07/29",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-3131.jpg",
+  "sha256": "71075aa4964e637e57074e9193e236594afe4b1629e7302a3c9f27d8ab49acff",
+  "boxes": [
+   [
+    0.8786764705882353,
+    0.7177287581699346,
+    0.9466911764705882,
+    0.8406862745098039
+   ]
+  ],
+  "source_file": "unofficial/003131.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   6749
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/07/29/6fUA3XAbMxooudOeG4wIk3YyxsF4gNfDIZirmzYZ.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Plastic",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2960",
+  "physical_group": "TACO-community:batch-296",
+  "group": "TACO-community:batch-296",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2960.jpg",
+  "sha256": "cdea76bdb7f139afe320f197884cf70311566919b99eb2b65678c8277441f2a3",
+  "boxes": [
+   [
+    0.20104166666666667,
+    0.5921875,
+    0.421875,
+    0.6734375
+   ]
+  ],
+  "source_file": "unofficial/002960.jpg",
+  "source_label": "Other plastic bottle",
+  "annotation_ids": [
+   6375
+  ],
+  "url": "https://img.tacodataset.org/img/49578676536.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49578676536_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded other plastic bottle",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-3594",
+  "physical_group": "TACO-community:batch-359",
+  "group": "TACO-community:batch-359",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-3594.jpg",
+  "sha256": "e241bc9addb9ca6d36ed89b9dbfbc13bd8ec732f854d91f7ec4ae154c217c750",
+  "boxes": [
+   [
+    0.35208333333333336,
+    0.5859375,
+    0.49583333333333335,
+    0.6921875
+   ]
+  ],
+  "source_file": "unofficial/003594.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   7750
+  ],
+  "url": "https://img.tacodataset.org/img/49042758773.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49042758773_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-144",
+  "physical_group": "TACO-community:batch-14",
+  "group": "TACO-community:batch-14",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-144.jpg",
+  "sha256": "0e22b24e7ccfcfce78c1d06abe6df28db2b016bac0eda26a79cbc9f96b96ad31",
+  "boxes": [
+   [
+    0.46266666666666667,
+    0.65825,
+    0.604,
+    0.743
+   ]
+  ],
+  "source_file": "unofficial/000144.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   292
+  ],
+  "url": "https://img.tacodataset.org/img/49042700146.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49042700146_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2063",
+  "physical_group": "olm-source:/2019/04/07",
+  "group": "olm-source:/2019/04/07",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2063.jpg",
+  "sha256": "11584612da942745706299272b9ae674dfbd7181fd7e59d4bbe5e0d162483acb",
+  "boxes": [
+   [
+    0.43701171875,
+    0.3951822916666667,
+    0.71728515625,
+    0.6373697916666666
+   ]
+  ],
+  "source_file": "unofficial/002063.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   4361
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/07/J3zBeDiU8wFtubeIg3PC5rMJ8mtY7Pw0ilkOE1hA.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Paper",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2890",
+  "physical_group": "TACO-community:batch-289",
+  "group": "TACO-community:batch-289",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2890.jpg",
+  "sha256": "fcaf6c3d2e8c1b8dbe1233e611400326fbc4555c60b483e314485bccc349f8a8",
+  "boxes": [
+   [
+    0.003137079695767196,
+    0.0031249761904761906,
+    0.1198037466931217,
+    0.1859374751984127
+   ]
+  ],
+  "source_file": "unofficial/002890.jpg",
+  "source_label": "Normal paper",
+  "annotation_ids": [
+   6220
+  ],
+  "url": "https://img.tacodataset.org/img/51618417702.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/51618417702_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded normal paper",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2991",
+  "physical_group": "olm-source:/2018/05/27",
+  "group": "olm-source:/2018/05/27",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2991.jpg",
+  "sha256": "d9362f7fcc691b2ca6c489c55474e415adc59cf063da559eeaacf9d78ee94eee",
+  "boxes": [
+   [
+    0.3796875,
+    0.11666666666666668,
+    0.80625,
+    0.70625
+   ]
+  ],
+  "source_file": "unofficial/002991.jpg",
+  "source_label": "Food Can",
+  "annotation_ids": [
+   6423
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/27/2qVBIXzHnP7bdiCxPEgjBrCos22gO3enDXES0KrG.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded food can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-278",
+  "physical_group": "olm-source:/2018/05/29",
+  "group": "olm-source:/2018/05/29",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-278.jpg",
+  "sha256": "704f976656106dd8efcebb93954ad97caa7583eb07ea95b8cf3c192581c47d52",
+  "boxes": [
+   [
+    0.4575119287634408,
+    0.4422043010752688,
+    0.7972297379032258,
+    0.7640756048387097
+   ]
+  ],
+  "source_file": "unofficial/000278.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   519
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/05/29/D5dFcilVG9HLJGLIbVgU2fwunxKwI1ItHM02XEqV.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1646",
+  "physical_group": "olm-source:/2018/12/17",
+  "group": "olm-source:/2018/12/17",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1646.jpg",
+  "sha256": "c1b0849ba8bcb9e2ed971ce7548f42994a860df86b14c3e1f1897e1a0f08d024",
+  "boxes": [
+   [
+    0.26409313725490197,
+    0.2196078431372549,
+    0.37193627450980393,
+    0.367483660130719
+   ]
+  ],
+  "source_file": "unofficial/001646.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   3429
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/17/ZwGTT8yEMFy2QPxbIMrMJTctFWcSwZQOU0tdquvw.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2350",
+  "physical_group": "TACO-community:batch-235",
+  "group": "TACO-community:batch-235",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2350.jpg",
+  "sha256": "cec28fda4435a8f94203d05e2165550ed7ae4d7252051b039401a20f55001dcf",
+  "boxes": [
+   [
+    0.33958333333333335,
+    0.440625,
+    0.4854166666666667,
+    0.5125000000000001
+   ]
+  ],
+  "source_file": "unofficial/002350.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   5008
+  ],
+  "url": "https://img.tacodataset.org/img/51619469398.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/51619469398_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2824",
+  "physical_group": "TACO-community:batch-282",
+  "group": "TACO-community:batch-282",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2824.jpg",
+  "sha256": "8c6471320dd1d8a8866e7d0c6927d9fbe53f9724ec66db9454141b13debebb59",
+  "boxes": [
+   [
+    0.65625,
+    0.74375,
+    0.78125,
+    0.840625
+   ]
+  ],
+  "source_file": "unofficial/002824.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   6075
+  ],
+  "url": "https://img.tacodataset.org/img/48794369128.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/48794369128_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1311",
+  "physical_group": "TACO-community:batch-131",
+  "group": "TACO-community:batch-131",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1311.jpg",
+  "sha256": "0ca6f1e3e04646acbdf9922171d529450b340f666793b23c6b792f2057b0177e",
+  "boxes": [
+   [
+    0.2685,
+    0.78725,
+    0.4105,
+    0.86875
+   ]
+  ],
+  "source_file": "unofficial/001311.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   2670
+  ],
+  "url": "https://img.tacodataset.org/img/49042860977.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49042860977_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Plastic",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1435",
+  "physical_group": "TACO-community:batch-143",
+  "group": "TACO-community:batch-143",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1435.jpg",
+  "sha256": "5997f3bc866cc4031ecd14443b5c8bad8722d12c39e855a97cbc97fb0f269cc8",
+  "boxes": [
+   [
+    0.5438355811403509,
+    0.2975,
+    0.8383561403508771,
+    0.481875
+   ]
+  ],
+  "source_file": "unofficial/001435.jpg",
+  "source_label": "Clear plastic bottle",
+  "annotation_ids": [
+   2924
+  ],
+  "url": "https://img.tacodataset.org/img/48700807953.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/48700807953_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded clear plastic bottle",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-3744",
+  "physical_group": "olm-source:/2018/12/11",
+  "group": "olm-source:/2018/12/11",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-3744.jpg",
+  "sha256": "04f1fb91e5153e1504a6e8f278186f75561e0c5bdf0bc8f5b4de8d794904a177",
+  "boxes": [
+   [
+    0.39479166666666665,
+    0.43125,
+    0.7177083333333334,
+    0.621875
+   ]
+  ],
+  "source_file": "unofficial/003744.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   8135
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/12/11/fpJ2HO2q2EWW58Tp97SyD6wkdxEhrcpnXKSQ0Zfe.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1141",
+  "physical_group": "olm-source:/2018/11/04",
+  "group": "olm-source:/2018/11/04",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1141.jpg",
+  "sha256": "8b379795eb23ff16d7f1dda82c2b2eaa1426abc1293e5ac0419895a1899e4c96",
+  "boxes": [
+   [
+    0.319412890625,
+    0.450949951171875,
+    0.6694128255208334,
+    0.705637451171875
+   ]
+  ],
+  "source_file": "unofficial/001141.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   2341
+  ],
+  "url": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/04/McqxPDy7FOHSe3LjXov2sdCieW3NaBtl7QDwz7pl.jpeg",
+  "thumbnail_url": null,
+  "source_license_id": "ODBL (c) OpenLitterMap & Contributors",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-2595",
+  "physical_group": "TACO-community:batch-259",
+  "group": "TACO-community:batch-259",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-2595.jpg",
+  "sha256": "65f95307a7def4aa09a1f5508d49a6e840ca8c59c2d42247d9776e95b4e0e36f",
+  "boxes": [
+   [
+    0.5583333333333333,
+    0.69140625,
+    0.6645833333333333,
+    0.79921875
+   ]
+  ],
+  "source_file": "unofficial/002595.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   5562
+  ],
+  "url": "https://img.tacodataset.org/img/49042918072.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49042918072_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Can",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-121",
+  "physical_group": "TACO-community:batch-12",
+  "group": "TACO-community:batch-12",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-121.jpg",
+  "sha256": "e7f40d82cc0150e2cfea0f029f4ad4d91efee42fa21c52791afbbfc07c3f9447",
+  "boxes": [
+   [
+    0.45,
+    0.471875,
+    0.6333333333333333,
+    0.653125
+   ]
+  ],
+  "source_file": "unofficial/000121.jpg",
+  "source_label": "Drink can",
+  "annotation_ids": [
+   256
+  ],
+  "url": "https://img.tacodataset.org/img/49494260593.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/49494260593_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded drink can",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ },
+ {
+  "category": "Plastic",
+  "source": "TACO community submissions",
+  "source_id": "taco-community-1710",
+  "physical_group": "TACO-community:batch-171",
+  "group": "TACO-community:batch-171",
+  "split": "val",
+  "path": "vision/.runtime/closedset-data/field-cans/tacoun-1710.jpg",
+  "sha256": "2a40fe239136b4a57937c5c61dc3c4b0ed345d2048b932c369cacb5ad3035265",
+  "boxes": [
+   [
+    0.21354166666666666,
+    0.52507325,
+    0.42604166666666665,
+    0.64538575
+   ]
+  ],
+  "source_file": "unofficial/001710.jpg",
+  "source_label": "Clear plastic bottle",
+  "annotation_ids": [
+   3541
+  ],
+  "url": "https://img.tacodataset.org/img/50834091501.jpg",
+  "thumbnail_url": "https://img.tacodataset.org/thumb/50834091501_640.jpg",
+  "source_license_id": "CC",
+  "license_reference": "https://github.com/pedropro/TACO#license",
+  "subtype": "ground-discarded clear plastic bottle",
+  "box_origin": "Community-submitted COCO box, manually reviewed on the target crop"
+ }
+]

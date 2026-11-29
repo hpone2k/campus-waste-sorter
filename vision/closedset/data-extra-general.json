@@ -1,0 +1,5948 @@
+[
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/00c3a38d7a8c908b.jpg",
+  "source": "Open Images V6",
+  "source_id": "00c3a38d7a8c908b",
+  "physical_group": "flickr-https://www.flickr.com/people/breville/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.040359,
+    0.571289,
+    0.892377,
+    0.908203
+   ]
+  ],
+  "sha256": "8150db39bd1fde072132c456c4a9f8f528f1493b60699bb6f061bcb22408a352",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/00c3a38d7a8c908b.jpg",
+  "photo_page": "https://www.flickr.com/photos/breville/8735200257",
+  "creator": "Breville USA",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/02df1fc1faa06583.jpg",
+  "source": "Open Images V6",
+  "source_id": "02df1fc1faa06583",
+  "physical_group": "flickr-https://www.flickr.com/people/beckmannsbakery/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.007407,
+    0.0,
+    0.72037,
+    0.469444
+   ]
+  ],
+  "sha256": "3edd089193989d5e6fd8f01a0873dfe03d7307ddc689c6a9e43e07f26839945b",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/02df1fc1faa06583.jpg",
+  "photo_page": "https://www.flickr.com/photos/beckmannsbakery/5529538805",
+  "creator": "Beckmann&#x27;s Bakery",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/223484e93f0a6031.jpg",
+  "source": "Open Images V6",
+  "source_id": "223484e93f0a6031",
+  "physical_group": "flickr-https://www.flickr.com/people/pleia2/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.02,
+    0.081667,
+    0.874375,
+    0.999167
+   ]
+  ],
+  "sha256": "95b831fa387b439d176e4e2c836a921471265be9c1ff7b0d09c77861f76a609f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/223484e93f0a6031.jpg",
+  "photo_page": "https://www.flickr.com/photos/pleia2/17150892320",
+  "creator": "Elizabeth Krumbach Joseph",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/7e8f9f63f608bc13.jpg",
+  "source": "Open Images V6",
+  "source_id": "7e8f9f63f608bc13",
+  "physical_group": "flickr-https://www.flickr.com/people/cityfoodsters/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.36875,
+    0.302064,
+    0.61625,
+    0.664165
+   ]
+  ],
+  "sha256": "5682d9e03a1e53e28091a6b0f0cbb04dbe260deee80f13df03d8e1ea794ed5f5",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/7e8f9f63f608bc13.jpg",
+  "photo_page": "https://www.flickr.com/photos/cityfoodsters/9166787167",
+  "creator": "City Foodsters",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/3f1dab046192c4dd.jpg",
+  "source": "Open Images V6",
+  "source_id": "3f1dab046192c4dd",
+  "physical_group": "flickr-https://www.flickr.com/people/ruthanddave/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.065625,
+    0.030303,
+    0.3025,
+    0.421356
+   ],
+   [
+    0.275625,
+    0.275613,
+    0.56875,
+    0.705628
+   ],
+   [
+    0.335625,
+    0.015873,
+    0.584375,
+    0.365079
+   ],
+   [
+    0.549375,
+    0.385281,
+    0.698125,
+    0.878788
+   ],
+   [
+    0.698125,
+    0.450216,
+    0.88,
+    0.87013
+   ],
+   [
+    0.7175,
+    0.266955,
+    0.98625,
+    0.50938
+   ]
+  ],
+  "sha256": "68cc264d5e8b39b7fea08e68341991f6de6421c89a9071f31c6ca4c58b16855d",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/3f1dab046192c4dd.jpg",
+  "photo_page": "https://www.flickr.com/photos/ruthanddave/671962729",
+  "creator": "Ruth Hartnup",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/9559069d5e5828c0.jpg",
+  "source": "Open Images V6",
+  "source_id": "9559069d5e5828c0",
+  "physical_group": "flickr-https://www.flickr.com/people/grongar/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.38,
+    0.375833,
+    0.59875,
+    0.8975
+   ],
+   [
+    0.455,
+    0.029167,
+    0.848125,
+    0.31
+   ],
+   [
+    0.673125,
+    0.351667,
+    0.91875,
+    0.905
+   ]
+  ],
+  "sha256": "a9118542177b929c7f3edafa17c73c9a1d59730d1e4289a6fd285352f4e40957",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/9559069d5e5828c0.jpg",
+  "photo_page": "https://www.flickr.com/photos/grongar/10611521895",
+  "creator": "Rebecca Siegel",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/d66ef3779edfc4ca.jpg",
+  "source": "Open Images V6",
+  "source_id": "d66ef3779edfc4ca",
+  "physical_group": "flickr-https://www.flickr.com/people/artbystevejohnson/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.104167,
+    0.181818,
+    0.919167,
+    0.742217
+   ],
+   [
+    0.3025,
+    0.102117,
+    0.6225,
+    0.367372
+   ],
+   [
+    0.418333,
+    0.444583,
+    0.885833,
+    0.729763
+   ]
+  ],
+  "sha256": "eb979c765da21d6a971d59412b56c9c6355751b763535da84fd85ddebabed38b",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/d66ef3779edfc4ca.jpg",
+  "photo_page": "https://www.flickr.com/photos/artbystevejohnson/4667970478",
+  "creator": "Steve Johnson",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/c05daf7a62631101.jpg",
+  "source": "Open Images V6",
+  "source_id": "c05daf7a62631101",
+  "physical_group": "flickr-https://www.flickr.com/people/61192399@N04/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.204503,
+    0.268125,
+    0.770169,
+    0.563125
+   ]
+  ],
+  "sha256": "47c2de4a7af89827cc1a964e892e08fe852b27c879bb9f81e08a6835ca3eab6e",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/c05daf7a62631101.jpg",
+  "photo_page": "https://www.flickr.com/photos/61192399@N04/8638519972",
+  "creator": "Katie",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/804a1bd82308e349.jpg",
+  "source": "Open Images V6",
+  "source_id": "804a1bd82308e349",
+  "physical_group": "flickr-https://www.flickr.com/people/v-juls/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.519298,
+    0.269231,
+    0.975439,
+    0.833333
+   ]
+  ],
+  "sha256": "0112c6833dd7bbabfcdf2750e159e45e49ceba86dd38b83adea90036e36dbccc",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/804a1bd82308e349.jpg",
+  "photo_page": "https://www.flickr.com/photos/v-juls/4504525347",
+  "creator": "Juls",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0d1ab3f4dd797b60.jpg",
+  "source": "Open Images V6",
+  "source_id": "0d1ab3f4dd797b60",
+  "physical_group": "flickr-https://www.flickr.com/people/lasalsa/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.00625,
+    0.098361,
+    0.71875,
+    0.784543
+   ],
+   [
+    0.23125,
+    0.660422,
+    0.970312,
+    0.990632
+   ]
+  ],
+  "sha256": "bf6a016cce3ec74fef773d4aebd94fbf245d161242877574231642dde9df2e9f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0d1ab3f4dd797b60.jpg",
+  "photo_page": "https://www.flickr.com/photos/lasalsa/3327617762",
+  "creator": "La Salsa Hanoi",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/627aec29acd54e7e.jpg",
+  "source": "Open Images V6",
+  "source_id": "627aec29acd54e7e",
+  "physical_group": "flickr-https://www.flickr.com/people/cwisnieski/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.154375,
+    0.071895,
+    0.598125,
+    0.794585
+   ]
+  ],
+  "sha256": "38af45ba487de5b1e9576f55ddf52fe7c2082c4967f65f70c4b61a95ee882659",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/627aec29acd54e7e.jpg",
+  "photo_page": "https://www.flickr.com/photos/cwisnieski/5934021812",
+  "creator": "Christine Wisnieski",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/b64a8a41480fadaf.jpg",
+  "source": "Open Images V6",
+  "source_id": "b64a8a41480fadaf",
+  "physical_group": "flickr-https://www.flickr.com/people/citytree/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.380833,
+    0.44875,
+    0.72,
+    0.975
+   ]
+  ],
+  "sha256": "fa53ce8952dec11a2c0561797a4ba1b197dafa929ef1e66a694782dfb96667d0",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/b64a8a41480fadaf.jpg",
+  "photo_page": "https://www.flickr.com/photos/citytree/8763613163",
+  "creator": "CityTree \u05e2\u05e5\u05d1\u05e2\u05d9\u05e8",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/b327256622d8c872.jpg",
+  "source": "Open Images V6",
+  "source_id": "b327256622d8c872",
+  "physical_group": "flickr-https://www.flickr.com/people/particlem/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.009381,
+    0.60875,
+    0.748593,
+    0.96375
+   ]
+  ],
+  "sha256": "22e13795b1e923c36a40e4a9625ac0601f63b637e97d59ad6827c67fb1ffc885",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/b327256622d8c872.jpg",
+  "photo_page": "https://www.flickr.com/photos/particlem/6784669781",
+  "creator": "particlem",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/461171dac63de2e2.jpg",
+  "source": "Open Images V6",
+  "source_id": "461171dac63de2e2",
+  "physical_group": "flickr-https://www.flickr.com/people/silverman68/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.020619,
+    0.25,
+    0.929768,
+    0.760309
+   ]
+  ],
+  "sha256": "0a4b559e2f232b1c9b46bd4eb4989bbb1f69c9d154ca4c641fbd14e5b2116b2f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/461171dac63de2e2.jpg",
+  "photo_page": "https://www.flickr.com/photos/silverman68/3167491071",
+  "creator": "Joselu Blanco",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/695020c34d248033.jpg",
+  "source": "Open Images V6",
+  "source_id": "695020c34d248033",
+  "physical_group": "flickr-https://www.flickr.com/people/grongar/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.18,
+    0.184167,
+    0.781875,
+    0.840833
+   ]
+  ],
+  "sha256": "d9681bc64d154a29ea8639344ad8ca555aa7179a9eea79bdf9d68314b0d1c528",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/695020c34d248033.jpg",
+  "photo_page": "https://www.flickr.com/photos/grongar/4433146567",
+  "creator": "Rebecca Siegel",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/219a368bc9406ec5.jpg",
+  "source": "Open Images V6",
+  "source_id": "219a368bc9406ec5",
+  "physical_group": "flickr-https://www.flickr.com/people/grongar/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.564375,
+    0.285,
+    0.781875,
+    0.579167
+   ]
+  ],
+  "sha256": "df2b4798942429b380aeabbe06e686200bdc932e1c67bc739a501d0a600cf2aa",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/219a368bc9406ec5.jpg",
+  "photo_page": "https://www.flickr.com/photos/grongar/5331364451",
+  "creator": "Rebecca Siegel",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/30403f2b416d730a.jpg",
+  "source": "Open Images V6",
+  "source_id": "30403f2b416d730a",
+  "physical_group": "flickr-https://www.flickr.com/people/jamesonfink/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.485,
+    0.266667,
+    0.864375,
+    0.865833
+   ],
+   [
+    0.1625,
+    0.224167,
+    0.52625,
+    0.798333
+   ],
+   [
+    0.24375,
+    0.005833,
+    0.59,
+    0.374167
+   ],
+   [
+    0.296875,
+    0.634167,
+    0.55875,
+    0.873333
+   ]
+  ],
+  "sha256": "4a41e8a8a415db1e5b0419b690e2542f9bcdf487eb4141f007c20613786c6662",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/30403f2b416d730a.jpg",
+  "photo_page": "https://www.flickr.com/photos/jamesonfink/6721398391",
+  "creator": "Jameson Fink",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/73ef2e92d7bba506.jpg",
+  "source": "Open Images V6",
+  "source_id": "73ef2e92d7bba506",
+  "physical_group": "flickr-https://www.flickr.com/people/andrewcurrie/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.605625,
+    0.368333,
+    0.8275,
+    0.655833
+   ]
+  ],
+  "sha256": "1526f518871d8af1c9bd011e139331b748fddc66464f04418b912ca94ecd97f6",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/73ef2e92d7bba506.jpg",
+  "photo_page": "https://www.flickr.com/photos/andrewcurrie/2778684489",
+  "creator": "Andrew Currie",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/04076df6361a90d8.jpg",
+  "source": "Open Images V6",
+  "source_id": "04076df6361a90d8",
+  "physical_group": "flickr-https://www.flickr.com/people/erikeldridge/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.518125,
+    0.449167,
+    0.814375,
+    0.818333
+   ]
+  ],
+  "sha256": "a7bdf091fd1a1a9d4d388fc61b80b5d7e1e10fb73609e7571a1b88c4537926c0",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/04076df6361a90d8.jpg",
+  "photo_page": "https://www.flickr.com/photos/erikeldridge/5502940149",
+  "creator": "Erik Eldridge",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/a8b8bc90cec34482.jpg",
+  "source": "Open Images V6",
+  "source_id": "a8b8bc90cec34482",
+  "physical_group": "flickr-https://www.flickr.com/people/karolgajda/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.15,
+    0.105,
+    0.808125,
+    0.536667
+   ],
+   [
+    0.149375,
+    0.443333,
+    0.76,
+    0.655
+   ],
+   [
+    0.183125,
+    0.6375,
+    0.739375,
+    0.795833
+   ]
+  ],
+  "sha256": "ef5076871e1884cb740e7f93b2e816aca63649f92e95804d9915a2d8656d74ab",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/a8b8bc90cec34482.jpg",
+  "photo_page": "https://www.flickr.com/photos/karolgajda/3517901980",
+  "creator": "Karol Gajda",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/18cca62b7f04059f.jpg",
+  "source": "Open Images V6",
+  "source_id": "18cca62b7f04059f",
+  "physical_group": "flickr-https://www.flickr.com/people/sfbaywalk/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.45375,
+    0.541111,
+    0.7775,
+    0.89
+   ]
+  ],
+  "sha256": "b94c106ef1ab7f38a85a11c1fd36e1e78737cfcf60290622410c0d5b5594f1c0",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/18cca62b7f04059f.jpg",
+  "photo_page": "https://www.flickr.com/photos/sfbaywalk/21837949222",
+  "creator": "sfbaywalk",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/2aa49fdf06771ad2.jpg",
+  "source": "Open Images V6",
+  "source_id": "2aa49fdf06771ad2",
+  "physical_group": "flickr-https://www.flickr.com/people/23126594@N00/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.4025,
+    0.014815,
+    0.7625,
+    0.974074
+   ]
+  ],
+  "sha256": "ed10296f524013c8c855450015195cc3532285f24614faae9ae535affa5459ed",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/2aa49fdf06771ad2.jpg",
+  "photo_page": "https://www.flickr.com/photos/23126594@N00/372441030",
+  "creator": "Jennifer",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/01c99051b65fe95f.jpg",
+  "source": "Open Images V6",
+  "source_id": "01c99051b65fe95f",
+  "physical_group": "flickr-https://www.flickr.com/people/chexed/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.1,
+    0.127119,
+    0.598125,
+    0.616761
+   ],
+   [
+    0.286875,
+    0.041431,
+    0.701875,
+    0.309793
+   ],
+   [
+    0.530625,
+    0.1629,
+    0.861875,
+    0.819209
+   ]
+  ],
+  "sha256": "6495fbda8947793e31f12a8f7657b1f2ddfd1735754d0f017e44eec602361333",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/01c99051b65fe95f.jpg",
+  "photo_page": "https://www.flickr.com/photos/chexed/4347664093",
+  "creator": "David Rader II",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/98716d63f5ef895a.jpg",
+  "source": "Open Images V6",
+  "source_id": "98716d63f5ef895a",
+  "physical_group": "flickr-https://www.flickr.com/people/rachelbajada/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.18375,
+    0.326454,
+    0.605625,
+    0.813321
+   ]
+  ],
+  "sha256": "8b8169551c06f940417eb2684fca430f0039fa323e9ab94bbdfb0099fef97fbb",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/98716d63f5ef895a.jpg",
+  "photo_page": "https://www.flickr.com/photos/rachelbajada/6083013620",
+  "creator": "Shutter_Lover",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/aeaefc846828a62b.jpg",
+  "source": "Open Images V6",
+  "source_id": "aeaefc846828a62b",
+  "physical_group": "flickr-https://www.flickr.com/people/inmobili-ariascamargo/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.666667,
+    0.777778,
+    0.998366,
+    0.998366
+   ]
+  ],
+  "sha256": "947087eb9356cd48dcb3c3467c7a0557b9b6ce1e7b93357d99d08dcb3c5342d7",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/aeaefc846828a62b.jpg",
+  "photo_page": "https://www.flickr.com/photos/inmobili-ariascamargo/8101813716",
+  "creator": "Quelverd Arias Camargo",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/14d80ff1b1e594a5.jpg",
+  "source": "Open Images V6",
+  "source_id": "14d80ff1b1e594a5",
+  "physical_group": "flickr-https://www.flickr.com/people/kobakou/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.0,
+    0.299167,
+    0.59875,
+    1.0
+   ]
+  ],
+  "sha256": "4390eedd44583f638d3547a58b106925a9e57f5a0dc7b0b1a25650ab7a81450f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/14d80ff1b1e594a5.jpg",
+  "photo_page": "https://www.flickr.com/photos/kobakou/4215117171",
+  "creator": "kobakou",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/5f9bde62fbfc5fbf.jpg",
+  "source": "Open Images V6",
+  "source_id": "5f9bde62fbfc5fbf",
+  "physical_group": "flickr-https://www.flickr.com/people/poisonbabyfood/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.105625,
+    0.219191,
+    0.340625,
+    0.716839
+   ],
+   [
+    0.360625,
+    0.236124,
+    0.60125,
+    0.646284
+   ]
+  ],
+  "sha256": "50eda2aa24fb43385398451e292f8b371e57e933f1c5c0c98569c8497333127a",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/5f9bde62fbfc5fbf.jpg",
+  "photo_page": "https://www.flickr.com/photos/poisonbabyfood/425469893",
+  "creator": "craigfinlay",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/4db79c431322690c.jpg",
+  "source": "Open Images V6",
+  "source_id": "4db79c431322690c",
+  "physical_group": "flickr-https://www.flickr.com/people/table4five/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.205,
+    0.266667,
+    0.830625,
+    0.674167
+   ]
+  ],
+  "sha256": "2ac4842135a2b6f47547834f423bea96d3aea6e37dc15441866280207a738a34",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/4db79c431322690c.jpg",
+  "photo_page": "https://www.flickr.com/photos/table4five/4875558517",
+  "creator": "Elizabeth",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/91eec9b9a535d7a1.jpg",
+  "source": "Open Images V6",
+  "source_id": "91eec9b9a535d7a1",
+  "physical_group": "flickr-https://www.flickr.com/people/geishabot/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.125,
+    0.127007,
+    0.68457,
+    0.950365
+   ]
+  ],
+  "sha256": "873dc5840c8aecbb3c9a2c21013c494888679ce7a0345163c49b66bc63a1b9c7",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/91eec9b9a535d7a1.jpg",
+  "photo_page": "https://www.flickr.com/photos/geishabot/2198273704",
+  "creator": "Janine",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/7da3376d8e84fb50.jpg",
+  "source": "Open Images V6",
+  "source_id": "7da3376d8e84fb50",
+  "physical_group": "flickr-https://www.flickr.com/people/jeffreyww/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.015019,
+    0.003766,
+    0.578223,
+    0.265537
+   ],
+   [
+    0.170213,
+    0.478343,
+    0.818523,
+    0.975518
+   ]
+  ],
+  "sha256": "8154f89c0a9da9c895cdc89fa1628e99e477735190197793c9ca58948cc17e44",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/7da3376d8e84fb50.jpg",
+  "photo_page": "https://www.flickr.com/photos/jeffreyww/4140701515",
+  "creator": "jeffreyw",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/f8aa417e1e761a41.jpg",
+  "source": "Open Images V6",
+  "source_id": "f8aa417e1e761a41",
+  "physical_group": "flickr-https://www.flickr.com/people/djackmanson/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.23125,
+    0.160156,
+    0.809375,
+    0.685938
+   ]
+  ],
+  "sha256": "f4db24a4447b09d082001758c31ea4a35cafda0cff090d53cb3f043cb46f3c7f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/f8aa417e1e761a41.jpg",
+  "photo_page": "https://www.flickr.com/photos/djackmanson/13663501563",
+  "creator": "David Jackmanson",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/915e8ae66ff0ccf7.jpg",
+  "source": "Open Images V6",
+  "source_id": "915e8ae66ff0ccf7",
+  "physical_group": "flickr-https://www.flickr.com/people/plants_of_russian_in_brazil/",
+  "category": "General waste",
+  "subtype": "food: Bread",
+  "boxes": [
+   [
+    0.26125,
+    0.288398,
+    0.855,
+    0.689503
+   ]
+  ],
+  "sha256": "2b7a8bff12f363189d89e8e6388ea595f8be432cf07fa99d87df42662815040d",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/915e8ae66ff0ccf7.jpg",
+  "photo_page": "https://www.flickr.com/photos/plants_of_russian_in_brazil/11754535063",
+  "creator": "Alex Popovkin, Bahia, Brazil",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/79b7f367ff533672.jpg",
+  "source": "Open Images V6",
+  "source_id": "79b7f367ff533672",
+  "physical_group": "flickr-https://www.flickr.com/people/vernieman/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.0,
+    0.292188,
+    0.998438,
+    0.746875
+   ]
+  ],
+  "sha256": "5a345192a21bf7ef775fbd347f17270146cadd7a6be6fd6992668acf5a974b68",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/79b7f367ff533672.jpg",
+  "photo_page": "https://www.flickr.com/photos/vernieman/16492226669",
+  "creator": "Vernon Chan",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/b5ad7cd39d365557.jpg",
+  "source": "Open Images V6",
+  "source_id": "b5ad7cd39d365557",
+  "physical_group": "flickr-https://www.flickr.com/people/takaokun/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.099375,
+    0.015,
+    0.88375,
+    0.938333
+   ]
+  ],
+  "sha256": "ba19df3131d1e5f6597eaa19f2f514cda52721168a6c0673ae3b07287c57f8d3",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/b5ad7cd39d365557.jpg",
+  "photo_page": "https://www.flickr.com/photos/takaokun/2962760256",
+  "creator": "takaokun",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0012cc1f1c9c9b2a.jpg",
+  "source": "Open Images V6",
+  "source_id": "0012cc1f1c9c9b2a",
+  "physical_group": "flickr-https://www.flickr.com/people/maurina/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.01634,
+    0.436274,
+    0.781046,
+    0.939542
+   ],
+   [
+    0.230392,
+    0.22549,
+    0.897059,
+    0.480392
+   ]
+  ],
+  "sha256": "a920561da663fd0691559706d2946d00b57e25f4b71c754cc03f4d33cfff8e5d",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0012cc1f1c9c9b2a.jpg",
+  "photo_page": "https://www.flickr.com/photos/maurina/8019390078",
+  "creator": "Maurina Rara",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/96971fa1fa8134f7.jpg",
+  "source": "Open Images V6",
+  "source_id": "96971fa1fa8134f7",
+  "physical_group": "flickr-https://www.flickr.com/people/wstryder/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.12375,
+    0.078333,
+    0.85625,
+    0.97
+   ]
+  ],
+  "sha256": "974dbd7240fedd5590fc0efcf0b2ee6502ce63e2a517fa42d84b00599cc71423",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/96971fa1fa8134f7.jpg",
+  "photo_page": "https://www.flickr.com/photos/wstryder/2698179538",
+  "creator": "Lauri Rantala",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/7bf8d8ef0e29589d.jpg",
+  "source": "Open Images V6",
+  "source_id": "7bf8d8ef0e29589d",
+  "physical_group": "flickr-https://www.flickr.com/people/kaichanvong/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.0,
+    0.121875,
+    0.742188,
+    0.579687
+   ]
+  ],
+  "sha256": "c7d78afcb9f1e6752d559f38b0df4cab6da87a3db671be363925d2cd6b30501f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/7bf8d8ef0e29589d.jpg",
+  "photo_page": "https://www.flickr.com/photos/kaichanvong/14916530064",
+  "creator": "Kai Chan Vong",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/a1cb75538e2a7c37.jpg",
+  "source": "Open Images V6",
+  "source_id": "a1cb75538e2a7c37",
+  "physical_group": "flickr-https://www.flickr.com/people/goblinbox/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.06875,
+    0.228125,
+    0.96875,
+    0.79
+   ]
+  ],
+  "sha256": "de606702387502e5c428df494c83ae9148a19d3982eb856c3e34a5b236fb007c",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/a1cb75538e2a7c37.jpg",
+  "photo_page": "https://www.flickr.com/photos/goblinbox/21500449320",
+  "creator": "goblinbox_(queen_of_ad_hoc_bento)",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/3737e63bc85392b8.jpg",
+  "source": "Open Images V6",
+  "source_id": "3737e63bc85392b8",
+  "physical_group": "flickr-https://www.flickr.com/people/veisto/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.103125,
+    0.388732,
+    0.760625,
+    0.897653
+   ]
+  ],
+  "sha256": "b7749b38d12b15729c00cc586777115f112f6734cf09140abd3f6b55b98a5d82",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/3737e63bc85392b8.jpg",
+  "photo_page": "https://www.flickr.com/photos/veisto/5320754852/",
+  "creator": "Antti T. Nissinen",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0d043246efc10a6a.jpg",
+  "source": "Open Images V6",
+  "source_id": "0d043246efc10a6a",
+  "physical_group": "flickr-https://www.flickr.com/people/seabamirum/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.474375,
+    0.400563,
+    0.984375,
+    0.624765
+   ]
+  ],
+  "sha256": "1879e962213af0cfe5e1f6aafd43f702c9e419c72502860f6b643e169442a861",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0d043246efc10a6a.jpg",
+  "photo_page": "https://www.flickr.com/photos/seabamirum/7376006462",
+  "creator": "Seabamirum",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/46181ac994823d45.jpg",
+  "source": "Open Images V6",
+  "source_id": "46181ac994823d45",
+  "physical_group": "flickr-https://www.flickr.com/people/wstryder/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.00125,
+    0.0,
+    0.999375,
+    0.989167
+   ]
+  ],
+  "sha256": "7955df0041824d1de3304174c38a629d94c5ceab02f228430f275cdd7a235014",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/46181ac994823d45.jpg",
+  "photo_page": "https://www.flickr.com/photos/wstryder/1745683244",
+  "creator": "Lauri Rantala",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/4e197570fcbef4bb.jpg",
+  "source": "Open Images V6",
+  "source_id": "4e197570fcbef4bb",
+  "physical_group": "flickr-https://www.flickr.com/people/coolmikeol/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.270833,
+    0.5375,
+    0.8175,
+    0.96625
+   ]
+  ],
+  "sha256": "175bde5cc985361127018c563c4f69559f903ce8ab1e2b5e54a282daab1fd42c",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/4e197570fcbef4bb.jpg",
+  "photo_page": "https://www.flickr.com/photos/coolmikeol/6632175431",
+  "creator": "Michael Ocampo",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/2f9c9898120ce7e0.jpg",
+  "source": "Open Images V6",
+  "source_id": "2f9c9898120ce7e0",
+  "physical_group": "flickr-https://www.flickr.com/people/39965300@N07/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.105,
+    0.1175,
+    0.998125,
+    0.985833
+   ]
+  ],
+  "sha256": "60dc91b612ede1058eab1183932f4d48ee3900f44ca1cd510e048184fbb2c0a8",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/2f9c9898120ce7e0.jpg",
+  "photo_page": "https://www.flickr.com/photos/39965300@N07/5649641590",
+  "creator": "Mike",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/aebeabbed504796a.jpg",
+  "source": "Open Images V6",
+  "source_id": "aebeabbed504796a",
+  "physical_group": "flickr-https://www.flickr.com/people/tedkerwin/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.340625,
+    0.543933,
+    0.999375,
+    0.903766
+   ]
+  ],
+  "sha256": "af497c6275eff79a6d9d87322ab80b347249ea286a8aa8afa4136c6d44b5f577",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/aebeabbed504796a.jpg",
+  "photo_page": "https://www.flickr.com/photos/tedkerwin/2121098173",
+  "creator": "Ted Kerwin",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/54644c0df08a5689.jpg",
+  "source": "Open Images V6",
+  "source_id": "54644c0df08a5689",
+  "physical_group": "flickr-https://www.flickr.com/people/glenmaclarty/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.0425,
+    0.128333,
+    0.96,
+    0.764167
+   ]
+  ],
+  "sha256": "bc1aba5fec3f1603ba83a907a1840382a764f9c355fb49bb99e31c2f1d90acff",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/54644c0df08a5689.jpg",
+  "photo_page": "https://www.flickr.com/photos/glenmaclarty/6513791149",
+  "creator": "Glen MacLarty",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/68039c05c8f24ab0.jpg",
+  "source": "Open Images V6",
+  "source_id": "68039c05c8f24ab0",
+  "physical_group": "flickr-https://www.flickr.com/people/grongar/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.0175,
+    0.0,
+    0.999375,
+    0.885833
+   ]
+  ],
+  "sha256": "af2cd616fedbbe13226b8049dda282ba40e6de45a217750c69b063aaf162a201",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/68039c05c8f24ab0.jpg",
+  "photo_page": "https://www.flickr.com/photos/grongar/5331494645",
+  "creator": "Rebecca Siegel",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0d29a6cf5800b849.jpg",
+  "source": "Open Images V6",
+  "source_id": "0d29a6cf5800b849",
+  "physical_group": "flickr-https://www.flickr.com/people/joyosity/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.04,
+    0.125,
+    0.98,
+    0.87
+   ]
+  ],
+  "sha256": "4cbbc6dae546a1e621c898bd3563e2e2af31520331f5dec39e6cddcfe78b928a",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0d29a6cf5800b849.jpg",
+  "photo_page": "https://www.flickr.com/photos/joyosity/8107491897",
+  "creator": "Joy",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/683e8da678c948ba.jpg",
+  "source": "Open Images V6",
+  "source_id": "683e8da678c948ba",
+  "physical_group": "flickr-https://www.flickr.com/people/43387439@N02/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.204375,
+    0.195,
+    0.829375,
+    0.8325
+   ]
+  ],
+  "sha256": "e3f1f8f94ef4fc8b056cfefd8deaad7c8ed10ae0e53ef47f76f8336879f6a58b",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/683e8da678c948ba.jpg",
+  "photo_page": "https://www.flickr.com/photos/43387439@N02/5421243038",
+  "creator": "Aimee Steen",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/26524d7539d92f2f.jpg",
+  "source": "Open Images V6",
+  "source_id": "26524d7539d92f2f",
+  "physical_group": "flickr-https://www.flickr.com/people/69302634@N02/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.0,
+    0.485,
+    0.3275,
+    0.86
+   ],
+   [
+    0.325,
+    0.453333,
+    0.89125,
+    0.999167
+   ]
+  ],
+  "sha256": "42b3f5cfc9abb49a572b854723b0404f50275cd6ebfcf850a4ea554c9840598f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/26524d7539d92f2f.jpg",
+  "photo_page": "https://www.flickr.com/photos/69302634@N02/15912805823",
+  "creator": "Helena Jacoba",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0d20f3323c645281.jpg",
+  "source": "Open Images V6",
+  "source_id": "0d20f3323c645281",
+  "physical_group": "flickr-https://www.flickr.com/people/ilove9and23/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.029687,
+    0.203125,
+    0.790625,
+    0.876562
+   ]
+  ],
+  "sha256": "d8ca8bfe0d3052695828d7211d934524a7f5efa19fcb98b4541698a3f290b4e0",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0d20f3323c645281.jpg",
+  "photo_page": "https://www.flickr.com/photos/ilove9and23/17126996878",
+  "creator": "Debbie Tingzon",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0d762220628bd241.jpg",
+  "source": "Open Images V6",
+  "source_id": "0d762220628bd241",
+  "physical_group": "flickr-https://www.flickr.com/people/joebeone/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.066875,
+    0.043333,
+    0.835625,
+    0.828333
+   ]
+  ],
+  "sha256": "332a44b4be6cc6168e5695bd96f8dbe3a0dbd59376e4adf3066974a4c5156a9c",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0d762220628bd241.jpg",
+  "photo_page": "https://www.flickr.com/photos/joebeone/2527915393",
+  "creator": "Joe Hall",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/751483ea832d436c.jpg",
+  "source": "Open Images V6",
+  "source_id": "751483ea832d436c",
+  "physical_group": "flickr-https://www.flickr.com/people/pizzamasetti/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.042857,
+    0.047945,
+    0.928571,
+    0.934932
+   ]
+  ],
+  "sha256": "f5387d4289cd63adaf8d00fa37260d8a1128b829844467a7cb9d4096f3c5b8bb",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/751483ea832d436c.jpg",
+  "photo_page": "https://www.flickr.com/photos/pizzamasetti/4932648788",
+  "creator": "Pizza Masetti Craiova",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/4fefa76fc29f8ec1.jpg",
+  "source": "Open Images V6",
+  "source_id": "4fefa76fc29f8ec1",
+  "physical_group": "flickr-https://www.flickr.com/people/jwynia/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.1275,
+    0.075833,
+    0.883125,
+    0.9075
+   ]
+  ],
+  "sha256": "9eaa150e8b0ca161dec8412fb213309396e0ad860770deb6e741127c36afa4c8",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/4fefa76fc29f8ec1.jpg",
+  "photo_page": "https://www.flickr.com/photos/jwynia/844406721",
+  "creator": "J Wynia",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/fd64fd697a6c59a8.jpg",
+  "source": "Open Images V6",
+  "source_id": "fd64fd697a6c59a8",
+  "physical_group": "flickr-https://www.flickr.com/people/pnh/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.0775,
+    0.284167,
+    0.84625,
+    0.785833
+   ]
+  ],
+  "sha256": "4e2404515b6aa8aaafa20c711ed660fc2721e9c51b4f5be547565d064adad90b",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/fd64fd697a6c59a8.jpg",
+  "photo_page": "https://www.flickr.com/photos/pnh/13430435465",
+  "creator": "Patrick Nielsen Hayden",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/63a00cf5aee67a85.jpg",
+  "source": "Open Images V6",
+  "source_id": "63a00cf5aee67a85",
+  "physical_group": "flickr-https://www.flickr.com/people/thepizzareview/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.128333,
+    0.228495,
+    0.929167,
+    0.833333
+   ]
+  ],
+  "sha256": "710f592ca58f319082f8faba38640382e26c5b5e84f69b5fab9c0f073eb984e5",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/63a00cf5aee67a85.jpg",
+  "photo_page": "https://www.flickr.com/photos/thepizzareview/2374602307",
+  "creator": "The Pizza Review",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/7ef28e187916bb3b.jpg",
+  "source": "Open Images V6",
+  "source_id": "7ef28e187916bb3b",
+  "physical_group": "flickr-https://www.flickr.com/people/scottfeldstein/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.0,
+    0.332079,
+    0.245625,
+    0.992474
+   ],
+   [
+    0.21125,
+    0.469426,
+    0.844375,
+    0.992474
+   ]
+  ],
+  "sha256": "e07fd9273736fb2a99649545baf94bbcbe82c7548043f82d3df884171494a5bb",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/7ef28e187916bb3b.jpg",
+  "photo_page": "https://www.flickr.com/photos/scottfeldstein/87162068",
+  "creator": "scott feldstein",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/a2154c4dcf978ef0.jpg",
+  "source": "Open Images V6",
+  "source_id": "a2154c4dcf978ef0",
+  "physical_group": "flickr-https://www.flickr.com/people/cityfoodsters/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.095,
+    0.130394,
+    0.94,
+    0.876173
+   ]
+  ],
+  "sha256": "e75e83adcb81f546f61b9aa5566b3e6cadb1dc90b42a6332c6878d8a6a3c8506",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/a2154c4dcf978ef0.jpg",
+  "photo_page": "https://www.flickr.com/photos/cityfoodsters/9345775691",
+  "creator": "City Foodsters",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/60fa6b1c26a758d6.jpg",
+  "source": "Open Images V6",
+  "source_id": "60fa6b1c26a758d6",
+  "physical_group": "flickr-https://www.flickr.com/people/ninefish/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.109375,
+    0.110937,
+    0.484375,
+    0.317187
+   ],
+   [
+    0.604688,
+    0.048437,
+    0.935938,
+    0.245312
+   ]
+  ],
+  "sha256": "263c68d1f4ba5f50c62a9dd4cd87c15266ee3aa595b265c05fc476b9f5285f7f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/60fa6b1c26a758d6.jpg",
+  "photo_page": "https://www.flickr.com/photos/ninefish/15995680367",
+  "creator": "Adrian Price",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/04eb37fce274bc5e.jpg",
+  "source": "Open Images V6",
+  "source_id": "04eb37fce274bc5e",
+  "physical_group": "flickr-https://www.flickr.com/people/p_x_g/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.160625,
+    0.295,
+    0.933125,
+    0.840833
+   ]
+  ],
+  "sha256": "b808176235a7ae5d8ae500060b7830e23a7a0a5e7b86b2859e61514c12a9ee77",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/04eb37fce274bc5e.jpg",
+  "photo_page": "https://www.flickr.com/photos/p_x_g/3587373644/",
+  "creator": "Peter Galvin",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/54c14466b89c1e37.jpg",
+  "source": "Open Images V6",
+  "source_id": "54c14466b89c1e37",
+  "physical_group": "flickr-https://www.flickr.com/people/nanpalmero/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.0875,
+    0.102251,
+    0.484375,
+    0.496248
+   ],
+   [
+    0.29,
+    0.003752,
+    0.686875,
+    0.201689
+   ],
+   [
+    0.35,
+    0.190432,
+    0.784375,
+    0.734522
+   ],
+   [
+    0.564375,
+    0.040338,
+    0.95625,
+    0.397749
+   ]
+  ],
+  "sha256": "20c6280cf6f0de6759eda629bafeb87398fb3ca49eb837bb0d9e18bb4ee1b4b2",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/54c14466b89c1e37.jpg",
+  "photo_page": "https://www.flickr.com/photos/nanpalmero/15176750424",
+  "creator": "Nan Palmero",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/1302c74b9df205b8.jpg",
+  "source": "Open Images V6",
+  "source_id": "1302c74b9df205b8",
+  "physical_group": "flickr-https://www.flickr.com/people/jseita/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.2025,
+    0.378987,
+    0.744375,
+    0.874296
+   ]
+  ],
+  "sha256": "fefc97b6d8392ee6617807f81bc0d6cdb0b6c479d101ae640d1147ff5afbee86",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/1302c74b9df205b8.jpg",
+  "photo_page": "https://www.flickr.com/photos/jseita/9848065124",
+  "creator": "Jun Seita",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/8762f17201e791f5.jpg",
+  "source": "Open Images V6",
+  "source_id": "8762f17201e791f5",
+  "physical_group": "flickr-https://www.flickr.com/people/kevinforesman/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.130556,
+    0.453704,
+    0.922222,
+    0.919444
+   ]
+  ],
+  "sha256": "e4a6150267da1a761952b7117d7a9f3c36b6cc32a2ea3be5a88032fd93927ed1",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/8762f17201e791f5.jpg",
+  "photo_page": "https://www.flickr.com/photos/kevinforesman/22055578651",
+  "creator": "Kevin Foresman",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/6ce0afbcc1e3427b.jpg",
+  "source": "Open Images V6",
+  "source_id": "6ce0afbcc1e3427b",
+  "physical_group": "flickr-https://www.flickr.com/people/madmarv/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.09875,
+    0.288136,
+    0.685625,
+    0.957627
+   ],
+   [
+    0.33875,
+    0.123352,
+    0.595,
+    0.50565
+   ],
+   [
+    0.521875,
+    0.272128,
+    0.79625,
+    0.551789
+   ],
+   [
+    0.5625,
+    0.5,
+    0.89875,
+    0.843691
+   ],
+   [
+    0.636875,
+    0.365348,
+    0.9525,
+    0.652542
+   ]
+  ],
+  "sha256": "ddf168b0e194077d5de4add18fcfe370106a7535d34be42f7ccefd9ff7f89cbb",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/6ce0afbcc1e3427b.jpg",
+  "photo_page": "https://www.flickr.com/photos/madmarv/3738227334",
+  "creator": "Kyle Nishioka",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/122bddb4b46edbc1.jpg",
+  "source": "Open Images V6",
+  "source_id": "122bddb4b46edbc1",
+  "physical_group": "flickr-https://www.flickr.com/people/126228265@N08/",
+  "category": "General waste",
+  "subtype": "food: Pizza",
+  "boxes": [
+   [
+    0.112308,
+    0.032854,
+    0.855385,
+    0.963039
+   ]
+  ],
+  "sha256": "be6b529098cc3cb5a2d747526b2c06dd6f22c00409490f5fdbdc3ac3e2499cea",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/122bddb4b46edbc1.jpg",
+  "photo_page": "https://www.flickr.com/photos/126228265@N08/14679409669",
+  "creator": "Cazatapas",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/1d3e63adf40ee48c.jpg",
+  "source": "Open Images V6",
+  "source_id": "1d3e63adf40ee48c",
+  "physical_group": "flickr-https://www.flickr.com/people/jeffreyww/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.293125,
+    0.455315,
+    0.5375,
+    0.926623
+   ]
+  ],
+  "sha256": "25cdd0992f3a7ef5d73b2751c5b97fa3039fd0fe123cf1add52beffd0ef8c157",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/1d3e63adf40ee48c.jpg",
+  "photo_page": "https://www.flickr.com/photos/jeffreyww/4667228610",
+  "creator": "jeffreyw",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0d2f4becad863380.jpg",
+  "source": "Open Images V6",
+  "source_id": "0d2f4becad863380",
+  "physical_group": "flickr-https://www.flickr.com/people/o_0/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.42875,
+    0.3275,
+    0.795625,
+    0.768333
+   ]
+  ],
+  "sha256": "ffd9326d039070e5fac59330a7f79481df2653e872980b2ae40cb1ebf5e87b35",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0d2f4becad863380.jpg",
+  "photo_page": "https://www.flickr.com/photos/o_0/13919498456",
+  "creator": "Guilhem Vellut",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/6851068f60b49141.jpg",
+  "source": "Open Images V6",
+  "source_id": "6851068f60b49141",
+  "physical_group": "flickr-https://www.flickr.com/people/30304782@N00/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.051562,
+    0.502083,
+    0.498437,
+    0.828125
+   ],
+   [
+    0.194531,
+    0.010417,
+    0.407031,
+    0.296875
+   ],
+   [
+    0.244531,
+    0.20625,
+    0.642969,
+    0.583333
+   ],
+   [
+    0.654688,
+    0.6125,
+    0.95,
+    0.958333
+   ]
+  ],
+  "sha256": "c9f5e102067954c39769b1db223adc8ff1ba900fdefa34466b3086c04801e928",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/6851068f60b49141.jpg",
+  "photo_page": "https://www.flickr.com/photos/30304782@N00/2655160472",
+  "creator": "Tadd and Debbie Ottman",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/cc46e0e0544aaea2.jpg",
+  "source": "Open Images V6",
+  "source_id": "cc46e0e0544aaea2",
+  "physical_group": "flickr-https://www.flickr.com/people/josecamoessilva/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.11625,
+    0.073125,
+    0.895625,
+    0.75625
+   ]
+  ],
+  "sha256": "d752ead5304ae7af737bee46de244a5998715f0de2cf5a690b6148c1393435ed",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/cc46e0e0544aaea2.jpg",
+  "photo_page": "https://www.flickr.com/photos/josecamoessilva/16444904161",
+  "creator": "Jose Cam\u00f5es Silva",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/f55f318c690910b5.jpg",
+  "source": "Open Images V6",
+  "source_id": "f55f318c690910b5",
+  "physical_group": "flickr-https://www.flickr.com/people/roolrool/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.649375,
+    0.186667,
+    0.86875,
+    0.493333
+   ]
+  ],
+  "sha256": "b5c26f2a74930266e141b8ee984acb35f0121517e83a4f6f034471c8cac2ac0f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/f55f318c690910b5.jpg",
+  "photo_page": "https://www.flickr.com/photos/roolrool/4169412079/",
+  "creator": "Rool Paap",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/6a81f96360901e5e.jpg",
+  "source": "Open Images V6",
+  "source_id": "6a81f96360901e5e",
+  "physical_group": "flickr-https://www.flickr.com/people/ink_mama/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.374183,
+    0.165033,
+    0.715686,
+    0.503268
+   ]
+  ],
+  "sha256": "b88fd50a0adc6d422a2b8eb7d11f7178aa97fab6eff9e8793d20d696a0a968cf",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/6a81f96360901e5e.jpg",
+  "photo_page": "https://www.flickr.com/photos/ink_mama/9027497530",
+  "creator": "Amber DeGrace",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/4586499eaf5da623.jpg",
+  "source": "Open Images V6",
+  "source_id": "4586499eaf5da623",
+  "physical_group": "flickr-https://www.flickr.com/people/mah_japan/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.688542,
+    0.556604,
+    0.961458,
+    0.948113
+   ]
+  ],
+  "sha256": "482f755e0297897426eabd45c91a1478657f938155a5cded5deef2cd6ccd8262",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/4586499eaf5da623.jpg",
+  "photo_page": "https://www.flickr.com/photos/mah_japan/12560983944",
+  "creator": "Masahiko OHKUBO",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/8c232a3445f39fcd.jpg",
+  "source": "Open Images V6",
+  "source_id": "8c232a3445f39fcd",
+  "physical_group": "flickr-https://www.flickr.com/people/beckayork/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.592095,
+    0.460625,
+    0.898814,
+    0.739375
+   ]
+  ],
+  "sha256": "0e585e2e3a75e02cfe97f6e2fbdd47dfb7da7c6c554584289016a2967ea9a696",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/8c232a3445f39fcd.jpg",
+  "photo_page": "https://www.flickr.com/photos/beckayork/4279865518",
+  "creator": "Beck",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/2d6ce52b047b55d3.jpg",
+  "source": "Open Images V6",
+  "source_id": "2d6ce52b047b55d3",
+  "physical_group": "flickr-https://www.flickr.com/people/usdagov/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.090994,
+    0.44375,
+    0.385553,
+    0.655625
+   ],
+   [
+    0.383677,
+    0.33625,
+    0.69137,
+    0.5375
+   ]
+  ],
+  "sha256": "2dfd37d1f401b008d4584a1c36c25ca9ad640dd18180f5c60707715a8145ce0a",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/2d6ce52b047b55d3.jpg",
+  "photo_page": "https://www.flickr.com/photos/usdagov/7941499504",
+  "creator": "U.S. Department of Agriculture",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/11a5aca71377b294.jpg",
+  "source": "Open Images V6",
+  "source_id": "11a5aca71377b294",
+  "physical_group": "flickr-https://www.flickr.com/people/arashpix/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.300344,
+    0.0,
+    0.57315,
+    0.300771
+   ]
+  ],
+  "sha256": "a119eb2a2bcce9ec6144828f095646ac72fbf51066a8bb71aa1fa555cd134327",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/11a5aca71377b294.jpg",
+  "photo_page": "https://www.flickr.com/photos/arashpix/5285288613",
+  "creator": "Arash Kamali",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/bd04740b55119573.jpg",
+  "source": "Open Images V6",
+  "source_id": "bd04740b55119573",
+  "physical_group": "flickr-https://www.flickr.com/people/hilighters/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.300667,
+    0.125285,
+    0.916,
+    0.941913
+   ]
+  ],
+  "sha256": "092f3243f32d4a0d708a9fd6b5fda2ac345f7e01e62962652070c7a2ef634b40",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/bd04740b55119573.jpg",
+  "photo_page": "https://www.flickr.com/photos/hilighters/7192393428",
+  "creator": "Ryan Li",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/8d6680ad92cc85ae.jpg",
+  "source": "Open Images V6",
+  "source_id": "8d6680ad92cc85ae",
+  "physical_group": "flickr-https://www.flickr.com/people/richardnorth/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.166875,
+    0.080675,
+    0.86875,
+    0.897749
+   ]
+  ],
+  "sha256": "eeff3a319fcfa187e223ba983265684b66bfdd0f36b9d51e1ec45a7d47b23ee1",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/8d6680ad92cc85ae.jpg",
+  "photo_page": "https://www.flickr.com/photos/richardnorth/7179300682",
+  "creator": "Richard North",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/21d8c2abf1f98d54.jpg",
+  "source": "Open Images V6",
+  "source_id": "21d8c2abf1f98d54",
+  "physical_group": "flickr-https://www.flickr.com/people/stone-soup/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.1163,
+    0.069375,
+    0.469604,
+    0.250625
+   ]
+  ],
+  "sha256": "310b350d120de85cf02b9522f815b3a4f3ab0642ae4c21f5a8cd43818f6ef141",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/21d8c2abf1f98d54.jpg",
+  "photo_page": "https://www.flickr.com/photos/stone-soup/6682646795",
+  "creator": "jules",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/67ef2681b0c41aa0.jpg",
+  "source": "Open Images V6",
+  "source_id": "67ef2681b0c41aa0",
+  "physical_group": "flickr-https://www.flickr.com/people/yto/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.569375,
+    0.350833,
+    0.91125,
+    0.885
+   ]
+  ],
+  "sha256": "79c9704d39429477e1f4f553998731cd7d9157d02f46b752197658aeef2b132f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/67ef2681b0c41aa0.jpg",
+  "photo_page": "https://www.flickr.com/photos/yto/6182770807",
+  "creator": "Tatsuo Yamashita",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/093b3a277c0c4e4d.jpg",
+  "source": "Open Images V6",
+  "source_id": "093b3a277c0c4e4d",
+  "physical_group": "flickr-https://www.flickr.com/people/yto/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.08375,
+    0.209167,
+    0.529375,
+    0.651667
+   ]
+  ],
+  "sha256": "11521481b39476ee4b480abb9cad22a4db94d7c316fa01096768081018857264",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/093b3a277c0c4e4d.jpg",
+  "photo_page": "https://www.flickr.com/photos/yto/5952260076",
+  "creator": "Tatsuo Yamashita",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/513653011731ea0b.jpg",
+  "source": "Open Images V6",
+  "source_id": "513653011731ea0b",
+  "physical_group": "flickr-https://www.flickr.com/people/gotovan/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.219375,
+    0.439962,
+    0.473125,
+    0.692308
+   ]
+  ],
+  "sha256": "572d434f08ecaaab84d87f9bb20a347555ee716e3901412cfb00c6c3ab836e90",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/513653011731ea0b.jpg",
+  "photo_page": "https://www.flickr.com/photos/gotovan/15127621559",
+  "creator": "GoToVan",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/7dcdc28a3b04d0a2.jpg",
+  "source": "Open Images V6",
+  "source_id": "7dcdc28a3b04d0a2",
+  "physical_group": "flickr-https://www.flickr.com/people/jeffreyww/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.59875,
+    0.046139,
+    0.8175,
+    0.393597
+   ]
+  ],
+  "sha256": "974b62d11f0c0a20c247e7dc4a337c0a2e23d2712839dee500cf8751dea8ecdd",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/7dcdc28a3b04d0a2.jpg",
+  "photo_page": "https://www.flickr.com/photos/jeffreyww/6980050846",
+  "creator": "jeffreyw",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/343b58cf3f31a6ea.jpg",
+  "source": "Open Images V6",
+  "source_id": "343b58cf3f31a6ea",
+  "physical_group": "flickr-https://www.flickr.com/people/jeffreyww/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.13,
+    0.516525,
+    0.39125,
+    0.858357
+   ],
+   [
+    0.393125,
+    0.619452,
+    0.63125,
+    0.92729
+   ],
+   [
+    0.759375,
+    0.582625,
+    0.999375,
+    0.974504
+   ]
+  ],
+  "sha256": "1a2af2ea5dba2e3303c8b73f16e941c78c7b59ed29868cc8cb9c065a307d570f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/343b58cf3f31a6ea.jpg",
+  "photo_page": "https://www.flickr.com/photos/jeffreyww/16256259563",
+  "creator": "jeffreyw",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/08f66e4925e6c1ea.jpg",
+  "source": "Open Images V6",
+  "source_id": "08f66e4925e6c1ea",
+  "physical_group": "flickr-https://www.flickr.com/people/cuyahogajco/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.3225,
+    0.2225,
+    0.693125,
+    0.6875
+   ]
+  ],
+  "sha256": "d110c6a42d084dbd3127b27cafcf28ce55278f6b805234bfae1f7f47f9e028ad",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/08f66e4925e6c1ea.jpg",
+  "photo_page": "https://www.flickr.com/photos/cuyahogajco/14352208930",
+  "creator": "Joanne",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/50426595a39ca57d.jpg",
+  "source": "Open Images V6",
+  "source_id": "50426595a39ca57d",
+  "physical_group": "flickr-https://www.flickr.com/people/tschloss/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.536667,
+    0.333333,
+    0.829167,
+    0.637778
+   ]
+  ],
+  "sha256": "f3423a1f729c5c4a6877219b9962796bb7de510751d664695e5858e02cdc89cd",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/50426595a39ca57d.jpg",
+  "photo_page": "https://www.flickr.com/photos/tschloss/4117189073",
+  "creator": "Thomas Schlosser",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/ebe0000abad44efa.jpg",
+  "source": "Open Images V6",
+  "source_id": "ebe0000abad44efa",
+  "physical_group": "flickr-https://www.flickr.com/people/experiencela/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.338125,
+    0.216667,
+    0.87375,
+    0.883333
+   ]
+  ],
+  "sha256": "fcca9c82f9a292194c6d4e3d39419897d5a57681b2de8e039f572de5f1721fbc",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/ebe0000abad44efa.jpg",
+  "photo_page": "https://www.flickr.com/photos/experiencela/84090058",
+  "creator": "Curt Gibbs",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/2f515c715d155747.jpg",
+  "source": "Open Images V6",
+  "source_id": "2f515c715d155747",
+  "physical_group": "flickr-https://www.flickr.com/people/packedlunch/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.3925,
+    0.465833,
+    0.77375,
+    0.84
+   ]
+  ],
+  "sha256": "18748bc45fec36482713e16808ef67e9baba4ee1080625352ac1adc2cd5458f2",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/2f515c715d155747.jpg",
+  "photo_page": "https://www.flickr.com/photos/packedlunch/2768350809",
+  "creator": "Maria",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/d455326bfd7a6e0e.jpg",
+  "source": "Open Images V6",
+  "source_id": "d455326bfd7a6e0e",
+  "physical_group": "flickr-https://www.flickr.com/people/joyosity/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.515,
+    0.025,
+    0.961667,
+    0.365
+   ]
+  ],
+  "sha256": "33fb32f1d1faa5f184aa8d95b362ca556aa360c2fe4d0387e10542157d099871",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/d455326bfd7a6e0e.jpg",
+  "photo_page": "https://www.flickr.com/photos/joyosity/3418199513",
+  "creator": "Joy",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/e356dd163ce35abf.jpg",
+  "source": "Open Images V6",
+  "source_id": "e356dd163ce35abf",
+  "physical_group": "flickr-https://www.flickr.com/people/notahipster/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.128518,
+    0.7025,
+    0.595685,
+    0.97625
+   ],
+   [
+    0.152908,
+    0.03,
+    0.529081,
+    0.283125
+   ]
+  ],
+  "sha256": "97d0bbb20096e2795395e604663bb43cb0a946d182d86da5b12d7f3e7711cf7f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/e356dd163ce35abf.jpg",
+  "photo_page": "https://www.flickr.com/photos/notahipster/5744266445",
+  "creator": "Stacy Spensley",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/97f8b20ac7e8972c.jpg",
+  "source": "Open Images V6",
+  "source_id": "97f8b20ac7e8972c",
+  "physical_group": "flickr-https://www.flickr.com/people/mlevisay/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.242844,
+    0.4475,
+    0.834718,
+    0.85875
+   ]
+  ],
+  "sha256": "495ddb630400c2397e944f89c4c4184179bf8dbc3d6c784d402ee2ae3050e250",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/97f8b20ac7e8972c.jpg",
+  "photo_page": "https://www.flickr.com/photos/mlevisay/15642508432",
+  "creator": "Mark Levisay",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/d5c74e3836f22fe6.jpg",
+  "source": "Open Images V6",
+  "source_id": "d5c74e3836f22fe6",
+  "physical_group": "flickr-https://www.flickr.com/people/iannnnn/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.325714,
+    0.35914,
+    0.475714,
+    0.765591
+   ],
+   [
+    0.435714,
+    0.462366,
+    0.612857,
+    0.924731
+   ],
+   [
+    0.611429,
+    0.322581,
+    0.765714,
+    0.756989
+   ]
+  ],
+  "sha256": "9ed0f209f566705eea4b69b3263e17181aea9700376e9b6c8b8b41dbdca3a983",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/d5c74e3836f22fe6.jpg",
+  "photo_page": "https://www.flickr.com/photos/iannnnn/5522638033",
+  "creator": "iannnnn",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/51268822b43ba582.jpg",
+  "source": "Open Images V6",
+  "source_id": "51268822b43ba582",
+  "physical_group": "flickr-https://www.flickr.com/people/lindaaslund/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.350833,
+    0.4175,
+    0.785833,
+    0.709375
+   ]
+  ],
+  "sha256": "7181a0ed0b09526b8e3531812b0acf68384a094b3534d27701e44c409f24562a",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/51268822b43ba582.jpg",
+  "photo_page": "https://www.flickr.com/photos/lindaaslund/2384114564",
+  "creator": "Linda \u00c5slund",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/b53d9f1bb208f826.jpg",
+  "source": "Open Images V6",
+  "source_id": "b53d9f1bb208f826",
+  "physical_group": "flickr-https://www.flickr.com/people/73416633@N00/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.087873,
+    0.012282,
+    0.894552,
+    0.63869
+   ]
+  ],
+  "sha256": "502179d95febf8fe3850fd7354bd81dd5f9cc5d633a5d352e78ad5395df100b6",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/b53d9f1bb208f826.jpg",
+  "photo_page": "https://www.flickr.com/photos/73416633@N00/387059546",
+  "creator": "Sandra Cohen-Rose and   Colin Rose",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/70c76b7c7c676570.jpg",
+  "source": "Open Images V6",
+  "source_id": "70c76b7c7c676570",
+  "physical_group": "flickr-https://www.flickr.com/people/richardnorth/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.188243,
+    0.019469,
+    0.774859,
+    0.762832
+   ],
+   [
+    0.364603,
+    0.633628,
+    0.577236,
+    0.918584
+   ]
+  ],
+  "sha256": "1ac1e399fe5fffe4aa18550b94fd5b0777799569d3c839a5b8282b2f9e265847",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/70c76b7c7c676570.jpg",
+  "photo_page": "https://www.flickr.com/photos/richardnorth/7179301046",
+  "creator": "Richard North",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/10598511bf87c572.jpg",
+  "source": "Open Images V6",
+  "source_id": "10598511bf87c572",
+  "physical_group": "flickr-https://www.flickr.com/people/free-stuff/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.393822,
+    0.586118,
+    0.640927,
+    0.879177
+   ]
+  ],
+  "sha256": "ce664f34f295bbffea156d23472978b39a721b6926c0074ed4bbb7d46e8a8913",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/10598511bf87c572.jpg",
+  "photo_page": "https://www.flickr.com/photos/free-stuff/156754855",
+  "creator": "Brian Chow",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/373b9a01f69c0cc5.jpg",
+  "source": "Open Images V6",
+  "source_id": "373b9a01f69c0cc5",
+  "physical_group": "flickr-https://www.flickr.com/people/packedlunch/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.056641,
+    0.545573,
+    0.330078,
+    0.914062
+   ],
+   [
+    0.181641,
+    0.066406,
+    0.59668,
+    0.419271
+   ]
+  ],
+  "sha256": "309c78745d013c8e77c8bd1fb0504deb08651368c36def024cc3f8051f8651f9",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/373b9a01f69c0cc5.jpg",
+  "photo_page": "https://www.flickr.com/photos/packedlunch/2797882973",
+  "creator": "Maria",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/73bb89f2a9c8c480.jpg",
+  "source": "Open Images V6",
+  "source_id": "73bb89f2a9c8c480",
+  "physical_group": "flickr-https://www.flickr.com/people/oglemylego/",
+  "category": "General waste",
+  "subtype": "food: Broccoli",
+  "boxes": [
+   [
+    0.1225,
+    0.115625,
+    0.870833,
+    0.63125
+   ]
+  ],
+  "sha256": "2f2a3a6d0639ee6ea3c0c9ed0528ec732920f1d51cdfe64044a4b048cfa1f4ed",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/73bb89f2a9c8c480.jpg",
+  "photo_page": "https://www.flickr.com/photos/oglemylego/15525614018",
+  "creator": "Ogle My Lego",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/af949b7928ab221f.jpg",
+  "source": "Open Images V6",
+  "source_id": "af949b7928ab221f",
+  "physical_group": "flickr-https://www.flickr.com/people/pug_girl/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.103125,
+    0.06379,
+    0.999375,
+    0.84334
+   ]
+  ],
+  "sha256": "93fa92362aa14b379f77db6ebdbeeee659a73361757c9fe947466740830b1f64",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/af949b7928ab221f.jpg",
+  "photo_page": "https://www.flickr.com/photos/pug_girl/9168365287",
+  "creator": "Pug Girl",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/063bb47e535c4a22.jpg",
+  "source": "Open Images V6",
+  "source_id": "063bb47e535c4a22",
+  "physical_group": "flickr-https://www.flickr.com/people/flyinsnow17/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.049375,
+    0.207283,
+    0.715,
+    0.999066
+   ]
+  ],
+  "sha256": "8ea9dec5c6f8c20f2280aa0b98f9985379a83769b41fc9fc88bf319b3dd7dc4b",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/063bb47e535c4a22.jpg",
+  "photo_page": "https://www.flickr.com/photos/flyinsnow17/8556616343",
+  "creator": "Tessa Pagdanganan",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/731eb3d7d7ee3765.jpg",
+  "source": "Open Images V6",
+  "source_id": "731eb3d7d7ee3765",
+  "physical_group": "flickr-https://www.flickr.com/people/opethdamna/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.044,
+    0.0,
+    0.917,
+    0.979011
+   ]
+  ],
+  "sha256": "fa9527aa186a436524977330c66549c72c3f37cec2ca620ec9e77e58f2715d53",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/731eb3d7d7ee3765.jpg",
+  "photo_page": "https://www.flickr.com/photos/opethdamna/545723592",
+  "creator": "Andrew Dobrow",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/8855cf01b40f8580.jpg",
+  "source": "Open Images V6",
+  "source_id": "8855cf01b40f8580",
+  "physical_group": "flickr-https://www.flickr.com/people/stone-soup/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.31297,
+    0.475625,
+    0.99906,
+    0.89
+   ]
+  ],
+  "sha256": "2305fdb37730de081cc08de94ce841f93e88e96b8bf5c3884caf8105c0f35eae",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/8855cf01b40f8580.jpg",
+  "photo_page": "https://www.flickr.com/photos/stone-soup/4707351107",
+  "creator": "jules",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/5ea0449f11f562a4.jpg",
+  "source": "Open Images V6",
+  "source_id": "5ea0449f11f562a4",
+  "physical_group": "flickr-https://www.flickr.com/people/yeowatzup/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.018762,
+    0.621875,
+    0.830206,
+    0.986875
+   ]
+  ],
+  "sha256": "5cd95c04b81579779a26ec02be4ab2eafe5ff16ca62af03e53e930e6792da820",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/5ea0449f11f562a4.jpg",
+  "photo_page": "https://www.flickr.com/photos/yeowatzup/4426594743",
+  "creator": "yeowatzup",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/7a00381c9d6ccd24.jpg",
+  "source": "Open Images V6",
+  "source_id": "7a00381c9d6ccd24",
+  "physical_group": "flickr-https://www.flickr.com/people/veganfeast/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.078333,
+    0.6225,
+    0.9825,
+    0.97125
+   ]
+  ],
+  "sha256": "99725dd47494cede8b4c653a365dcf53cd4954182448f88068a1542a10dfdb40",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/7a00381c9d6ccd24.jpg",
+  "photo_page": "https://www.flickr.com/photos/veganfeast/4803891520",
+  "creator": "Vegan Feast Catering",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/3ee1d86bfd8decfe.jpg",
+  "source": "Open Images V6",
+  "source_id": "3ee1d86bfd8decfe",
+  "physical_group": "flickr-https://www.flickr.com/people/86365166@N00/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.009167,
+    0.0,
+    1.0,
+    0.968125
+   ]
+  ],
+  "sha256": "435e718cd4256fe95e52d892b42710b84e56cd35eaf5e90f102836564fbdab4e",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/3ee1d86bfd8decfe.jpg",
+  "photo_page": "https://www.flickr.com/photos/86365166@N00/3253797162/",
+  "creator": "giovanniscanavino",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/8cdd7b3f6eefe549.jpg",
+  "source": "Open Images V6",
+  "source_id": "8cdd7b3f6eefe549",
+  "physical_group": "flickr-https://www.flickr.com/people/jetalone/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.061458,
+    0.442969,
+    0.9125,
+    0.896875
+   ]
+  ],
+  "sha256": "277a7e75131e95bd33fcfa0788267e2d00837aeac4570a59d66b96b5b56de406",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/8cdd7b3f6eefe549.jpg",
+  "photo_page": "https://www.flickr.com/photos/jetalone/7905182358",
+  "creator": "Hajime NAKANO",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/8ccb411d99a49b19.jpg",
+  "source": "Open Images V6",
+  "source_id": "8ccb411d99a49b19",
+  "physical_group": "flickr-https://www.flickr.com/people/tarksiala/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.067188,
+    0.0,
+    1.0,
+    0.817708
+   ]
+  ],
+  "sha256": "376517ff2c37bef127e22b2bce3d1462fbd58891331723dc3be6782d964a622e",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/8ccb411d99a49b19.jpg",
+  "photo_page": "https://www.flickr.com/photos/tarksiala/2059546951",
+  "creator": "Tarek Siala",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/341d1b6c4bac7ebc.jpg",
+  "source": "Open Images V6",
+  "source_id": "341d1b6c4bac7ebc",
+  "physical_group": "flickr-https://www.flickr.com/people/all7lwa/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.025,
+    0.471875,
+    0.367188,
+    0.784375
+   ]
+  ],
+  "sha256": "f2774a3aebf6e46a9688faf9dfac368965b00a427b46989989cd6b753ac82bda",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/341d1b6c4bac7ebc.jpg",
+  "photo_page": "https://www.flickr.com/photos/all7lwa/16682670102",
+  "creator": "Mirymah ~\u273f",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/152eb8985c923ebd.jpg",
+  "source": "Open Images V6",
+  "source_id": "152eb8985c923ebd",
+  "physical_group": "flickr-https://www.flickr.com/people/jeffreyww/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.04125,
+    0.305314,
+    0.61875,
+    0.938164
+   ]
+  ],
+  "sha256": "d85fd4a12d43feb07a88b5b03eacad31e157184e33fe3fb34c1dac9e1c059e65",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/152eb8985c923ebd.jpg",
+  "photo_page": "https://www.flickr.com/photos/jeffreyww/9311641488",
+  "creator": "jeffreyw",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/004bdf076237f2fb.jpg",
+  "source": "Open Images V6",
+  "source_id": "004bdf076237f2fb",
+  "physical_group": "flickr-https://www.flickr.com/people/zh1yong/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    0.99875,
+    0.998333
+   ]
+  ],
+  "sha256": "4377f0a25dcf9428250a87ed59cb237412b2032691e3bdb583c9e3f04b43ce15",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/004bdf076237f2fb.jpg",
+  "photo_page": "https://www.flickr.com/photos/zh1yong/170032183",
+  "creator": "Zhi Yong Lee",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/a11bb8d3d056584c.jpg",
+  "source": "Open Images V6",
+  "source_id": "a11bb8d3d056584c",
+  "physical_group": "flickr-https://www.flickr.com/people/nseika/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.125,
+    0.361111,
+    0.70375,
+    0.865556
+   ]
+  ],
+  "sha256": "17f04b8082f2200310a268e8aa4da4ccefa8b71de3797457250bf09e43cd1308",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/a11bb8d3d056584c.jpg",
+  "photo_page": "https://www.flickr.com/photos/nseika/5581661775",
+  "creator": "Seika",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/e775105cfefdaf8c.jpg",
+  "source": "Open Images V6",
+  "source_id": "e775105cfefdaf8c",
+  "physical_group": "flickr-https://www.flickr.com/people/phalinn/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.048125,
+    0.166979,
+    0.999375,
+    0.999062
+   ]
+  ],
+  "sha256": "016ee102cf8279fa3d1ac3c2d373a185025cfe6a1658174771a52cf9316f1f89",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/e775105cfefdaf8c.jpg",
+  "photo_page": "https://www.flickr.com/photos/phalinn/5412953143",
+  "creator": "Phalinn Ooi",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/1961331aa2eb0c43.jpg",
+  "source": "Open Images V6",
+  "source_id": "1961331aa2eb0c43",
+  "physical_group": "flickr-https://www.flickr.com/people/122899416@N08/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.0075,
+    0.394375,
+    0.888333,
+    0.9025
+   ]
+  ],
+  "sha256": "a4c057620dfb46dea7a354b16a304f884c0261c5cf65dc2d00c8f89cb3b1f489",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/1961331aa2eb0c43.jpg",
+  "photo_page": "https://www.flickr.com/photos/122899416@N08/13933823196",
+  "creator": "Lineke Van den Bout",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/e2c836cc0786df22.jpg",
+  "source": "Open Images V6",
+  "source_id": "e2c836cc0786df22",
+  "physical_group": "flickr-https://www.flickr.com/people/arndog/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.104687,
+    0.113542,
+    0.878125,
+    0.819792
+   ]
+  ],
+  "sha256": "e3011da4c6fc0ddf8054cf59f2e0ea9ab190bc935b35848ec204d7532eb589e2",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/e2c836cc0786df22.jpg",
+  "photo_page": "https://www.flickr.com/photos/arndog/3536073072",
+  "creator": "Arnold Gatilao",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/c1a1f237326968c1.jpg",
+  "source": "Open Images V6",
+  "source_id": "c1a1f237326968c1",
+  "physical_group": "flickr-https://www.flickr.com/people/verzo/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.034375,
+    0.0,
+    0.999375,
+    0.999167
+   ]
+  ],
+  "sha256": "f586fdc5a8571f71fab7051a92e429f88963439514b3493320d51aa44cd3066b",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/c1a1f237326968c1.jpg",
+  "photo_page": "https://www.flickr.com/photos/verzo/9238618868",
+  "creator": "Roberto Verzo",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/aa2a742a5e301012.jpg",
+  "source": "Open Images V6",
+  "source_id": "aa2a742a5e301012",
+  "physical_group": "flickr-https://www.flickr.com/people/stevendepolo/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.024375,
+    0.0125,
+    0.936875,
+    0.9625
+   ]
+  ],
+  "sha256": "8f1b692b3d2be4726aa977fb469ee20013c5f88151b3f07ac27f020bd46a7465",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/aa2a742a5e301012.jpg",
+  "photo_page": "https://www.flickr.com/photos/stevendepolo/20059085273",
+  "creator": "Steven Depolo",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/1c999e1296b9b5e4.jpg",
+  "source": "Open Images V6",
+  "source_id": "1c999e1296b9b5e4",
+  "physical_group": "flickr-https://www.flickr.com/people/jetalone/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.02037,
+    0.043056,
+    0.998148,
+    0.922222
+   ]
+  ],
+  "sha256": "c72a856f85a1ac00d1942eb52efad7e9eb85582206d2438a5828074ac9e6f27c",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/1c999e1296b9b5e4.jpg",
+  "photo_page": "https://www.flickr.com/photos/jetalone/17027653182",
+  "creator": "Hajime NAKANO",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/3d87a409d2c6efe7.jpg",
+  "source": "Open Images V6",
+  "source_id": "3d87a409d2c6efe7",
+  "physical_group": "flickr-https://www.flickr.com/people/m3mnoch/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.027778,
+    0.59537,
+    0.675,
+    0.961111
+   ]
+  ],
+  "sha256": "b9be0b001bd7df9dddd440de5a95c3f032b630e8f2e5d87ad438bd8addde49d7",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/3d87a409d2c6efe7.jpg",
+  "photo_page": "https://www.flickr.com/photos/m3mnoch/19709600794",
+  "creator": "Christopher Chapman",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/38dbcfefbdbc0b0b.jpg",
+  "source": "Open Images V6",
+  "source_id": "38dbcfefbdbc0b0b",
+  "physical_group": "flickr-https://www.flickr.com/people/frnetz/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.045898,
+    0.0,
+    0.999023,
+    0.683824
+   ]
+  ],
+  "sha256": "0017e211ec4ae395cf70cd06e21cd19f580123d091c625fadcbd63917899c5ec",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/38dbcfefbdbc0b0b.jpg",
+  "photo_page": "https://www.flickr.com/photos/frnetz/7478258564",
+  "creator": "Maik Meid",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/82806c159d3f5021.jpg",
+  "source": "Open Images V6",
+  "source_id": "82806c159d3f5021",
+  "physical_group": "flickr-https://www.flickr.com/people/uuzinger/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.150625,
+    0.255833,
+    1.0,
+    0.975833
+   ]
+  ],
+  "sha256": "a98bb5e1fa1df71eb8d96c302adadd179dcc362d22e91bbf5c017ebaad506ad8",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/82806c159d3f5021.jpg",
+  "photo_page": "https://www.flickr.com/photos/uuzinger/3856985654",
+  "creator": "zinger",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/46e4b3a9dea4d1e3.jpg",
+  "source": "Open Images V6",
+  "source_id": "46e4b3a9dea4d1e3",
+  "physical_group": "flickr-https://www.flickr.com/people/rooey/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.10625,
+    0.013021,
+    0.809375,
+    0.916667
+   ]
+  ],
+  "sha256": "3ce6fc918cbc3a4651732ef92e3013bdc08ebfb42cd6a9be46a672ba4bb7aa22",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/46e4b3a9dea4d1e3.jpg",
+  "photo_page": "https://www.flickr.com/photos/rooey/6997382374/",
+  "creator": "Rooey202",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0604f6a216bb6774.jpg",
+  "source": "Open Images V6",
+  "source_id": "0604f6a216bb6774",
+  "physical_group": "flickr-https://www.flickr.com/people/naotakem/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.055625,
+    0.141651,
+    0.92,
+    0.999062
+   ]
+  ],
+  "sha256": "b4650d444fa926d99875aa6f7e97853cb5438011a270ec0b4f3000dad40b3796",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0604f6a216bb6774.jpg",
+  "photo_page": "https://www.flickr.com/photos/naotakem/3143581960",
+  "creator": "Naotake Murayama",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/fcda757cb8fa43c8.jpg",
+  "source": "Open Images V6",
+  "source_id": "fcda757cb8fa43c8",
+  "physical_group": "flickr-https://www.flickr.com/people/naotakem/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.11625,
+    0.080675,
+    0.921875,
+    0.902439
+   ]
+  ],
+  "sha256": "b906fd482af3d6ac660e714e48962d0d5e3b19c780ee9ea2b459e0f65b677639",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/fcda757cb8fa43c8.jpg",
+  "photo_page": "https://www.flickr.com/photos/naotakem/4426039529",
+  "creator": "Naotake Murayama",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/63018aafeea4759f.jpg",
+  "source": "Open Images V6",
+  "source_id": "63018aafeea4759f",
+  "physical_group": "flickr-https://www.flickr.com/people/70253321@N00/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.080078,
+    0.041872,
+    0.9375,
+    0.953202
+   ]
+  ],
+  "sha256": "238c64fb8d1a53996fc80d5ab330249ee9014b521870f3dd65b9c3c911803b76",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/63018aafeea4759f.jpg",
+  "photo_page": "https://www.flickr.com/photos/70253321@N00/2501910712",
+  "creator": "fugzu",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/8d561a721d44bc60.jpg",
+  "source": "Open Images V6",
+  "source_id": "8d561a721d44bc60",
+  "physical_group": "flickr-https://www.flickr.com/people/anakbrunei/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.0,
+    0.060207,
+    0.850625,
+    1.0
+   ]
+  ],
+  "sha256": "3a2dfb4d2a52f693c09f200e55da64e331701bb932f609400b6fa67a08f24fbf",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/8d561a721d44bc60.jpg",
+  "photo_page": "https://www.flickr.com/photos/anakbrunei/8735021443",
+  "creator": "Reedz Malik",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0344ba190fb65d34.jpg",
+  "source": "Open Images V6",
+  "source_id": "0344ba190fb65d34",
+  "physical_group": "flickr-https://www.flickr.com/people/heathercheryl/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    0.99875,
+    0.998333
+   ]
+  ],
+  "sha256": "8ad0b9641cc25152d9e59833b90bdca2ecf338c8de889d954767ea7b9a1ad5bb",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0344ba190fb65d34.jpg",
+  "photo_page": "https://www.flickr.com/photos/heathercheryl/237090218",
+  "creator": "Heather Cheryl",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/21edcdd728a80f24.jpg",
+  "source": "Open Images V6",
+  "source_id": "21edcdd728a80f24",
+  "physical_group": "flickr-https://www.flickr.com/people/cumidanciki/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.230337,
+    0.40375,
+    0.747191,
+    0.685
+   ]
+  ],
+  "sha256": "10990f7ceaccd358bb924212fb8b99789928ca3898246327190a0f8378671286",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/21edcdd728a80f24.jpg",
+  "photo_page": "https://www.flickr.com/photos/cumidanciki/19490795886",
+  "creator": "CCFoodTravel.com",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/e3adac44b8a74160.jpg",
+  "source": "Open Images V6",
+  "source_id": "e3adac44b8a74160",
+  "physical_group": "flickr-https://www.flickr.com/people/reishunger/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.095312,
+    0.176563,
+    0.809375,
+    0.870313
+   ]
+  ],
+  "sha256": "2010dd8a36a2e44aefa9233a09372a5945e64e1518ce427645d2597833b594ee",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/e3adac44b8a74160.jpg",
+  "photo_page": "https://www.flickr.com/photos/reishunger/16721694261",
+  "creator": "Reishunger",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/8f4c2022ba88a036.jpg",
+  "source": "Open Images V6",
+  "source_id": "8f4c2022ba88a036",
+  "physical_group": "flickr-https://www.flickr.com/people/stone-soup/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.220865,
+    0.369375,
+    0.954887,
+    0.858125
+   ]
+  ],
+  "sha256": "cb2fb17f41b5f9f8492ab3127b5c1d71010a520448f2495a5a24d41677a37091",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/8f4c2022ba88a036.jpg",
+  "photo_page": "https://www.flickr.com/photos/stone-soup/4707491231",
+  "creator": "jules",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/27e367b5da25d191.jpg",
+  "source": "Open Images V6",
+  "source_id": "27e367b5da25d191",
+  "physical_group": "flickr-https://www.flickr.com/people/jaycross/",
+  "category": "General waste",
+  "subtype": "food: Pasta",
+  "boxes": [
+   [
+    0.20375,
+    0.208333,
+    0.835625,
+    0.858333
+   ]
+  ],
+  "sha256": "f05e6689d99de592f392bc85f29abfa1341784f430dfc930aab51d09a05a5050",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/27e367b5da25d191.jpg",
+  "photo_page": "https://www.flickr.com/photos/jaycross/3511604265",
+  "creator": "Jay Cross",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/8babb7a0005de40c.jpg",
+  "source": "Open Images V6",
+  "source_id": "8babb7a0005de40c",
+  "physical_group": "flickr-https://www.flickr.com/people/dag_endresen/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.473958,
+    0.639648,
+    0.765625,
+    0.863281
+   ]
+  ],
+  "sha256": "e6458b07c3c35a838eff7bda19ec00853eb19eddc182e8d4c577cbec89005888",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/8babb7a0005de40c.jpg",
+  "photo_page": "https://www.flickr.com/photos/dag_endresen/4999049328",
+  "creator": "Dag Terje Filip Endresen",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/065a18d6848309f9.jpg",
+  "source": "Open Images V6",
+  "source_id": "065a18d6848309f9",
+  "physical_group": "flickr-https://www.flickr.com/people/jeffreyww/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.16125,
+    0.404127,
+    0.453125,
+    0.914875
+   ],
+   [
+    0.0,
+    0.0,
+    0.999375,
+    0.99914
+   ]
+  ],
+  "sha256": "efcd614794fd81a04bc092dd557301187b134814069a11b146dc83ba61ea60c8",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/065a18d6848309f9.jpg",
+  "photo_page": "https://www.flickr.com/photos/jeffreyww/4580820053",
+  "creator": "jeffreyw",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/185b1625990407fc.jpg",
+  "source": "Open Images V6",
+  "source_id": "185b1625990407fc",
+  "physical_group": "flickr-https://www.flickr.com/people/v1ctor/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.492593,
+    0.210185,
+    0.827778,
+    0.709259
+   ]
+  ],
+  "sha256": "3de42427576ea4cd02ceb6a247cefe0fd3a806221b45cebec17910421f988588",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/185b1625990407fc.jpg",
+  "photo_page": "https://www.flickr.com/photos/v1ctor/19320750380",
+  "creator": "Victor",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/3151a6c01ffef938.jpg",
+  "source": "Open Images V6",
+  "source_id": "3151a6c01ffef938",
+  "physical_group": "flickr-https://www.flickr.com/people/antidigital/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.70915,
+    0.54902,
+    0.929739,
+    0.825163
+   ]
+  ],
+  "sha256": "2f2df21ab2fc8478dd1b9e75a4e68d56ee97cfb869a2a0c65fcf529e131b1599",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/3151a6c01ffef938.jpg",
+  "photo_page": "https://www.flickr.com/photos/antidigital/7172009509",
+  "creator": "antidigital_da",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/01e1c9a58d9a007f.jpg",
+  "source": "Open Images V6",
+  "source_id": "01e1c9a58d9a007f",
+  "physical_group": "flickr-https://www.flickr.com/people/lightecs/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.106875,
+    0.0,
+    0.9275,
+    0.894561
+   ]
+  ],
+  "sha256": "23f8876b770876bec4fcaeff5c6de49f752d6c7592b22111af00d31c223fdc5d",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/01e1c9a58d9a007f.jpg",
+  "photo_page": "https://www.flickr.com/photos/lightecs/8196323374",
+  "creator": "lightecs",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/97d75ff09c792163.jpg",
+  "source": "Open Images V6",
+  "source_id": "97d75ff09c792163",
+  "physical_group": "flickr-https://www.flickr.com/people/jimmiehomeschoolmom/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.438116,
+    0.399217,
+    0.654984,
+    0.745597
+   ]
+  ],
+  "sha256": "490000c35a2f580a451e8bd167c0bb5aca362153ce899426d51971e6369694f5",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/97d75ff09c792163.jpg",
+  "photo_page": "https://www.flickr.com/photos/jimmiehomeschoolmom/3985305971",
+  "creator": "Jimmie",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/5acee99e766edb51.jpg",
+  "source": "Open Images V6",
+  "source_id": "5acee99e766edb51",
+  "physical_group": "flickr-https://www.flickr.com/people/madebymark/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.2775,
+    0.42,
+    0.543125,
+    0.76
+   ],
+   [
+    0.19125,
+    0.119167,
+    0.45375,
+    0.461667
+   ]
+  ],
+  "sha256": "7a4812e7bee47dae9f1a264d65b945eb00170568f7c2f85e18265b45a8b20074",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/5acee99e766edb51.jpg",
+  "photo_page": "https://www.flickr.com/photos/madebymark/3744854230",
+  "creator": "Mark McElroy",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/705729fde657c881.jpg",
+  "source": "Open Images V6",
+  "source_id": "705729fde657c881",
+  "physical_group": "flickr-https://www.flickr.com/people/rusty_clark/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.12875,
+    0.365833,
+    0.8975,
+    0.72
+   ]
+  ],
+  "sha256": "f9d3c56d4646cfac91c282088c3e7d190dacdc09a369289a4fcd12609a093730",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/705729fde657c881.jpg",
+  "photo_page": "https://www.flickr.com/photos/rusty_clark/6938077468",
+  "creator": "Rusty Clark - On the Air M-F 8am-noon",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/76157e2b65fa0d1f.jpg",
+  "source": "Open Images V6",
+  "source_id": "76157e2b65fa0d1f",
+  "physical_group": "flickr-https://www.flickr.com/people/tomtolkien/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.2725,
+    0.743421,
+    0.56625,
+    0.99906
+   ]
+  ],
+  "sha256": "777b5f89a5b88cf7c67348372bcf7ded4152c0ff953726a84b5fe3a6fe9551c5",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/76157e2b65fa0d1f.jpg",
+  "photo_page": "https://www.flickr.com/photos/tomtolkien/4213688766",
+  "creator": "Thomas Tolkien",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/736431655f7fc0fd.jpg",
+  "source": "Open Images V6",
+  "source_id": "736431655f7fc0fd",
+  "physical_group": "flickr-https://www.flickr.com/people/kelvynskee/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.15,
+    0.310507,
+    0.4375,
+    0.611632
+   ]
+  ],
+  "sha256": "7a3ac3447ab0daaa726b6f6a0f05076b4d45b696f18548c6bdb059602e90fd2f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/736431655f7fc0fd.jpg",
+  "photo_page": "https://www.flickr.com/photos/kelvynskee/5026676065",
+  "creator": "Kelvyn Skee",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/4748d9b6faa40326.jpg",
+  "source": "Open Images V6",
+  "source_id": "4748d9b6faa40326",
+  "physical_group": "flickr-https://www.flickr.com/people/whitefield_d/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.14,
+    0.5425,
+    0.615833,
+    0.944375
+   ],
+   [
+    0.2425,
+    0.358125,
+    0.705,
+    0.636875
+   ],
+   [
+    0.525,
+    0.274375,
+    0.839167,
+    0.635
+   ]
+  ],
+  "sha256": "eb6a80425880403f30e1359d3560ef55b909596d34a927a7992a841c9758683a",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/4748d9b6faa40326.jpg",
+  "photo_page": "https://www.flickr.com/photos/whitefield_d/8578859133",
+  "creator": "whity",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/00aaa36c54b136e1.jpg",
+  "source": "Open Images V6",
+  "source_id": "00aaa36c54b136e1",
+  "physical_group": "flickr-https://www.flickr.com/people/naotakem/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.14125,
+    0.142589,
+    0.809375,
+    0.864916
+   ]
+  ],
+  "sha256": "560d7f6a07cee5dfc3494632b5ee3f75f434b1225558a84c797b7e13dc437f2c",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/00aaa36c54b136e1.jpg",
+  "photo_page": "https://www.flickr.com/photos/naotakem/4807706248",
+  "creator": "Naotake Murayama",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/2ad193dad898134f.jpg",
+  "source": "Open Images V6",
+  "source_id": "2ad193dad898134f",
+  "physical_group": "flickr-https://www.flickr.com/people/essenstweet/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.34625,
+    0.210856,
+    0.9725,
+    0.88309
+   ]
+  ],
+  "sha256": "bc13e886ca2ec24e67c847df17c369d13a2a1b3bf25fdf929ce9e002d5a20952",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/2ad193dad898134f.jpg",
+  "photo_page": "https://www.flickr.com/photos/essenstweet/8958372979",
+  "creator": "Markus Jakobs",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/49921aa8fba3e179.jpg",
+  "source": "Open Images V6",
+  "source_id": "49921aa8fba3e179",
+  "physical_group": "flickr-https://www.flickr.com/people/rberteig/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.0,
+    0.571966,
+    0.281875,
+    1.0
+   ],
+   [
+    0.4925,
+    0.4365,
+    0.895625,
+    0.968015
+   ]
+  ],
+  "sha256": "e9e53e3fe6eff527c321d1f064b9de73e30eab5ad9c831cbc17f431068b87e81",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/49921aa8fba3e179.jpg",
+  "photo_page": "https://www.flickr.com/photos/rberteig/543656750",
+  "creator": "RBerteig",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/71ed2ec3797adca6.jpg",
+  "source": "Open Images V6",
+  "source_id": "71ed2ec3797adca6",
+  "physical_group": "flickr-https://www.flickr.com/people/murinjan/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.431373,
+    0.586601,
+    0.686275,
+    0.823529
+   ]
+  ],
+  "sha256": "4b2f635c7ecb5158867b5a689a88633aaa69440d9e0afa6d2cb654dc52c35a8e",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/71ed2ec3797adca6.jpg",
+  "photo_page": "https://www.flickr.com/photos/murinjan/8756546459",
+  "creator": "Jan Murin",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/95fec9692e44cc42.jpg",
+  "source": "Open Images V6",
+  "source_id": "95fec9692e44cc42",
+  "physical_group": "flickr-https://www.flickr.com/people/fotos_dos_ornelas/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.545,
+    0.558118,
+    0.76,
+    0.922509
+   ],
+   [
+    0.29875,
+    0.559963,
+    0.5725,
+    0.826568
+   ],
+   [
+    0.72875,
+    0.428044,
+    0.92125,
+    0.755535
+   ]
+  ],
+  "sha256": "3d022abe056a26ddb7853c6877c59cb1a18ca81373032862846f0220d996fdcf",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/95fec9692e44cc42.jpg",
+  "photo_page": "https://www.flickr.com/photos/fotos_dos_ornelas/1342866869",
+  "creator": "Rui Ornelas",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0fa0baafcfc0cf17.jpg",
+  "source": "Open Images V6",
+  "source_id": "0fa0baafcfc0cf17",
+  "physical_group": "flickr-https://www.flickr.com/people/twisted-string/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.3175,
+    0.518276,
+    0.590625,
+    0.913777
+   ]
+  ],
+  "sha256": "c08ef1779d583cb283559c51d4bc21d0fe1a3cac7cbed49f2c30bb37b7f08760",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0fa0baafcfc0cf17.jpg",
+  "photo_page": "https://www.flickr.com/photos/8021028@N06/7507837760",
+  "creator": "twistedstringknits",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/893e64a106f131e9.jpg",
+  "source": "Open Images V6",
+  "source_id": "893e64a106f131e9",
+  "physical_group": "flickr-https://www.flickr.com/people/psd/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.48932,
+    0.24109,
+    0.831068,
+    0.473795
+   ]
+  ],
+  "sha256": "37902a8af19dec06c3d88213f4f6a9972e328ec55a831b6b1cf31a10d0539633",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/893e64a106f131e9.jpg",
+  "photo_page": "https://www.flickr.com/photos/psd/4220422",
+  "creator": "Paul Downey",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/44a093c4863435c4.jpg",
+  "source": "Open Images V6",
+  "source_id": "44a093c4863435c4",
+  "physical_group": "flickr-https://www.flickr.com/people/wordridden/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.06125,
+    0.334167,
+    0.629375,
+    0.7675
+   ]
+  ],
+  "sha256": "e055fb80015f6bac9e41067951f0a8dceb6da4240f96c8f43664b58c7ce4e395",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/44a093c4863435c4.jpg",
+  "photo_page": "https://www.flickr.com/photos/wordridden/4777322304",
+  "creator": "Jessica Spengler",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/09d7aa1c47c95c44.jpg",
+  "source": "Open Images V6",
+  "source_id": "09d7aa1c47c95c44",
+  "physical_group": "flickr-https://www.flickr.com/people/beckayork/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.2225,
+    0.50375,
+    0.630833,
+    0.875625
+   ]
+  ],
+  "sha256": "7fe336dc747918d1b06809d3f4cc1a097d9e6081c84622673db461a120ccf43e",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/09d7aa1c47c95c44.jpg",
+  "photo_page": "https://www.flickr.com/photos/beckayork/3870660312",
+  "creator": "Beck",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0dd1e95b3b20174f.jpg",
+  "source": "Open Images V6",
+  "source_id": "0dd1e95b3b20174f",
+  "physical_group": "flickr-https://www.flickr.com/people/stone-soup/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.16625,
+    0.443609,
+    0.506875,
+    0.753759
+   ],
+   [
+    0.254375,
+    0.012218,
+    0.52375,
+    0.487782
+   ],
+   [
+    0.47375,
+    0.0,
+    0.7325,
+    0.269737
+   ]
+  ],
+  "sha256": "1b40001b6d28b61aa169074fc50c78b1752df475f4408b46d9e862b43fb7d70b",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0dd1e95b3b20174f.jpg",
+  "photo_page": "https://www.flickr.com/photos/stone-soup/17216321731",
+  "creator": "jules",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/10e4d6976279450d.jpg",
+  "source": "Open Images V6",
+  "source_id": "10e4d6976279450d",
+  "physical_group": "flickr-https://www.flickr.com/people/alper/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.179688,
+    0.0,
+    0.839063,
+    0.78125
+   ]
+  ],
+  "sha256": "014670c04153bf04f26714cf084c1bdfeae9d548e319ea5bfd93b22f86cd13e0",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/10e4d6976279450d.jpg",
+  "photo_page": "https://www.flickr.com/photos/alper/13202451214",
+  "creator": "Alper \u00c7u\u011fun",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0ef4d1ccce0830c0.jpg",
+  "source": "Open Images V6",
+  "source_id": "0ef4d1ccce0830c0",
+  "physical_group": "flickr-https://www.flickr.com/people/sekido/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.404375,
+    0.411434,
+    0.6075,
+    0.740394
+   ]
+  ],
+  "sha256": "8ca180ed79857b4e2732ff705d9b2ad22fa7bba519f1e782b5a1c0485e2f9e00",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0ef4d1ccce0830c0.jpg",
+  "photo_page": "https://www.flickr.com/photos/sekido/2587780004",
+  "creator": "Ryosuke Sekido",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/00bd79b6c5469eeb.jpg",
+  "source": "Open Images V6",
+  "source_id": "00bd79b6c5469eeb",
+  "physical_group": "flickr-https://www.flickr.com/people/beckayork/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.1225,
+    0.57875,
+    0.43,
+    0.785
+   ]
+  ],
+  "sha256": "27dbd47e6064db4c75050249ab96e381786b3a9ead6acef28e5b85ad8bdc9cce",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/00bd79b6c5469eeb.jpg",
+  "photo_page": "https://www.flickr.com/photos/beckayork/3870653902",
+  "creator": "Beck",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/02a2423d489cdae0.jpg",
+  "source": "Open Images V6",
+  "source_id": "02a2423d489cdae0",
+  "physical_group": "flickr-https://www.flickr.com/people/desiitaly/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.03,
+    0.125333,
+    0.974,
+    1.0
+   ]
+  ],
+  "sha256": "859c45bda895a017b2704e108f1ee874733f0f44c14b81d83c66ee65141bd8da",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/02a2423d489cdae0.jpg",
+  "photo_page": "https://www.flickr.com/photos/desiitaly/1999181225/",
+  "creator": "the Italian voice",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/07dea8c0ba65e6c8.jpg",
+  "source": "Open Images V6",
+  "source_id": "07dea8c0ba65e6c8",
+  "physical_group": "flickr-https://www.flickr.com/people/changyisheng/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.482812,
+    0.203125,
+    0.8625,
+    0.559375
+   ]
+  ],
+  "sha256": "14a9f5b49f478313621f7db869d48f898e5e9842d407041453c48443779fa770",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/07dea8c0ba65e6c8.jpg",
+  "photo_page": "https://www.flickr.com/photos/changyisheng/15384520530",
+  "creator": "Blowing Puffer Fish",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0604d2eee8099621.jpg",
+  "source": "Open Images V6",
+  "source_id": "0604d2eee8099621",
+  "physical_group": "flickr-https://www.flickr.com/people/desheboard/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.003906,
+    0.582031,
+    0.509766,
+    0.997396
+   ]
+  ],
+  "sha256": "906552622aeece9de3429ba72983236975e53bbcb39f9ab094915b8e952a1cb1",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0604d2eee8099621.jpg",
+  "photo_page": "https://www.flickr.com/photos/desheboard/3494696835",
+  "creator": "Ofer Deshe",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/227a801c249f5676.jpg",
+  "source": "Open Images V6",
+  "source_id": "227a801c249f5676",
+  "physical_group": "flickr-https://www.flickr.com/people/adamfarnsworth/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.075,
+    0.298201,
+    0.535,
+    0.601542
+   ],
+   [
+    0.1225,
+    0.622108,
+    0.6925,
+    0.933162
+   ],
+   [
+    0.33375,
+    0.068123,
+    0.67875,
+    0.338046
+   ],
+   [
+    0.51375,
+    0.24036,
+    0.905,
+    0.643959
+   ]
+  ],
+  "sha256": "2cb5abf9aa200a3292c5dae130273fa536e39ffad15f6899d1d55ae7a9b92357",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/227a801c249f5676.jpg",
+  "photo_page": "https://www.flickr.com/photos/adamfarnsworth/3571262711",
+  "creator": "Adam Farnsworth",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/bbf8f1b2ad016524.jpg",
+  "source": "Open Images V6",
+  "source_id": "bbf8f1b2ad016524",
+  "physical_group": "flickr-https://www.flickr.com/people/cefeida/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.587554,
+    0.386117,
+    0.801737,
+    0.843818
+   ]
+  ],
+  "sha256": "d3393f1d48281a265ab21069320354e1463042c3b1a1b0e543f6203f66ec79c3",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/bbf8f1b2ad016524.jpg",
+  "photo_page": "https://www.flickr.com/photos/cefeida/355206376/in/photostream/",
+  "creator": "Magic Madzik",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0428b02275171e04.jpg",
+  "source": "Open Images V6",
+  "source_id": "0428b02275171e04",
+  "physical_group": "flickr-https://www.flickr.com/people/ichstyle/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.339063,
+    0.167187,
+    0.998438,
+    0.998438
+   ]
+  ],
+  "sha256": "047e6173b840ef482fae0b2d9cff6b6df1390d0695de51383e7081e02456ebdb",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0428b02275171e04.jpg",
+  "photo_page": "https://www.flickr.com/photos/ichstyle/16342843569/",
+  "creator": "Jude Lee",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/59ab83048c69d3a4.jpg",
+  "source": "Open Images V6",
+  "source_id": "59ab83048c69d3a4",
+  "physical_group": "flickr-https://www.flickr.com/people/23126594@N00/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.07,
+    0.275,
+    0.57,
+    0.775
+   ]
+  ],
+  "sha256": "989a70ab54cf4505ad0500d8a697881d7ee8963c78cae246c6d47e4d852813e1",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/59ab83048c69d3a4.jpg",
+  "photo_page": "https://www.flickr.com/photos/23126594@N00/3416112510",
+  "creator": "Jennifer",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/4d8b95a0e88a14ae.jpg",
+  "source": "Open Images V6",
+  "source_id": "4d8b95a0e88a14ae",
+  "physical_group": "flickr-https://www.flickr.com/people/gudlyf/",
+  "category": "General waste",
+  "subtype": "food: Potato",
+  "boxes": [
+   [
+    0.305,
+    0.217636,
+    0.746875,
+    0.689493
+   ]
+  ],
+  "sha256": "738477aff0fbaecb9d777d69e0a6c1614c9da530772be44561c1340f1a47337d",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/4d8b95a0e88a14ae.jpg",
+  "photo_page": "https://www.flickr.com/photos/gudlyf/4777148153",
+  "creator": "Keith McDuffee",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/fc2e4e7db96a76fe.jpg",
+  "source": "Open Images V6",
+  "source_id": "fc2e4e7db96a76fe",
+  "physical_group": "flickr-https://www.flickr.com/people/insatiablemunchies/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.495,
+    0.096667,
+    0.89875,
+    0.425
+   ]
+  ],
+  "sha256": "cfef86a06277186da6c2c26fcd10f69e8952793e6adfac5725064397cf0d396d",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/fc2e4e7db96a76fe.jpg",
+  "photo_page": "https://www.flickr.com/photos/insatiablemunchies/9714072216",
+  "creator": "insatiablemunch",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/d21c544d5ce53892.jpg",
+  "source": "Open Images V6",
+  "source_id": "d21c544d5ce53892",
+  "physical_group": "flickr-https://www.flickr.com/people/vaionnoth/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.397059,
+    0.01634,
+    0.998366,
+    0.998366
+   ]
+  ],
+  "sha256": "ff5411d8701dc157739b8c72b0e6dd1ef87f971d83c4caa98d0ed978e173f9e2",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/d21c544d5ce53892.jpg",
+  "photo_page": "https://www.flickr.com/photos/vaionnoth/6001697136",
+  "creator": "demi",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/aa7860a5a4282327.jpg",
+  "source": "Open Images V6",
+  "source_id": "aa7860a5a4282327",
+  "physical_group": "flickr-https://www.flickr.com/people/105392694@N02/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.164375,
+    0.240833,
+    0.904375,
+    0.776667
+   ]
+  ],
+  "sha256": "043d39837044d10841d1447acd0c6905ea0844e89893a54d2f9c684cfe693e42",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/aa7860a5a4282327.jpg",
+  "photo_page": "https://www.flickr.com/photos/105392694@N02/11177194635",
+  "creator": "Ivana Sokolovi\u0107",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/b52710a49d4a91c6.jpg",
+  "source": "Open Images V6",
+  "source_id": "b52710a49d4a91c6",
+  "physical_group": "flickr-https://www.flickr.com/people/neeta_lind/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.381875,
+    0.4775,
+    0.615625,
+    0.78
+   ],
+   [
+    0.43625,
+    0.461667,
+    0.85875,
+    0.875
+   ]
+  ],
+  "sha256": "515ea92598db9858fac0f49452bd2cc51d8ef418b50378dab98d5a06f9d6d8c3",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/b52710a49d4a91c6.jpg",
+  "photo_page": "https://www.flickr.com/photos/neeta_lind/8429326258",
+  "creator": "Neeta Lind",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/04b7abc9b7719810.jpg",
+  "source": "Open Images V6",
+  "source_id": "04b7abc9b7719810",
+  "physical_group": "flickr-https://www.flickr.com/people/afeitar/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.1175,
+    0.240602,
+    0.383125,
+    0.618421
+   ]
+  ],
+  "sha256": "6ec8c921d450e6e0de6ceee2cfb5cf3508b16b4133d8433f00abf62db7ec827b",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/04b7abc9b7719810.jpg",
+  "photo_page": "https://www.flickr.com/photos/afeitar/10697353254",
+  "creator": "helen",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/291d81b91122cab5.jpg",
+  "source": "Open Images V6",
+  "source_id": "291d81b91122cab5",
+  "physical_group": "flickr-https://www.flickr.com/people/twohungrydudes/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.0,
+    0.187408,
+    0.149414,
+    0.708638
+   ],
+   [
+    0.077148,
+    0.106881,
+    0.227539,
+    0.692533
+   ]
+  ],
+  "sha256": "478f515ac820325413a5d48a687832fbd0c292312f6736284d7d3e915a9e19ad",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/291d81b91122cab5.jpg",
+  "photo_page": "https://www.flickr.com/photos/twohungrydudes/5253664816",
+  "creator": "Hungry Dudes",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/1a44644331446037.jpg",
+  "source": "Open Images V6",
+  "source_id": "1a44644331446037",
+  "physical_group": "flickr-https://www.flickr.com/people/vaionnoth/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.037582,
+    0.112745,
+    0.598039,
+    0.45915
+   ]
+  ],
+  "sha256": "912a50a4bae0640a070af26d3e185baa343b9a258300ca512ebfd265819a8d3e",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/1a44644331446037.jpg",
+  "photo_page": "https://www.flickr.com/photos/vaionnoth/8469576576",
+  "creator": "demi",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/d6cc1bdf0833613d.jpg",
+  "source": "Open Images V6",
+  "source_id": "d6cc1bdf0833613d",
+  "physical_group": "flickr-https://www.flickr.com/people/pointnshoot/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.445312,
+    0.310395,
+    0.694336,
+    0.898975
+   ]
+  ],
+  "sha256": "ea001a1d15aae4d50ec962501fa972efa4857acb8e9428a2737e8d7ea457841f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/d6cc1bdf0833613d.jpg",
+  "photo_page": "https://www.flickr.com/photos/pointnshoot/1804921092",
+  "creator": "pointnshoot",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/ae38a5635d408b9c.jpg",
+  "source": "Open Images V6",
+  "source_id": "ae38a5635d408b9c",
+  "physical_group": "flickr-https://www.flickr.com/people/prayitnophotography/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.341875,
+    0.481481,
+    0.593125,
+    0.810458
+   ]
+  ],
+  "sha256": "17ff0410f8f7e4b5eafc647416c2988495b2e2a43496d3ca84229782f456fd1d",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/ae38a5635d408b9c.jpg",
+  "photo_page": "https://www.flickr.com/photos/prayitnophotography/19299909580",
+  "creator": "Prayitno / Thank you for (9 millions +) views",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/74ea7afe0cda5b9b.jpg",
+  "source": "Open Images V6",
+  "source_id": "74ea7afe0cda5b9b",
+  "physical_group": "flickr-https://www.flickr.com/people/jeepersmedia/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.39875,
+    0.676987,
+    0.823125,
+    0.927197
+   ]
+  ],
+  "sha256": "6583bab5ef692d4e7b11dd117be1a7e0fc3971097cddaa21e59f1257d11ed164",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/74ea7afe0cda5b9b.jpg",
+  "photo_page": "https://www.flickr.com/photos/jeepersmedia/21706347476",
+  "creator": "Mike Mozart",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/8dbecb0ad9da96b2.jpg",
+  "source": "Open Images V6",
+  "source_id": "8dbecb0ad9da96b2",
+  "physical_group": "flickr-https://www.flickr.com/people/39718079@N00/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.00125,
+    0.295497,
+    0.419375,
+    0.976548
+   ]
+  ],
+  "sha256": "136e82f802499dc1cf7834b24924521699805ae965a83267ae2a9615e344a49c",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/8dbecb0ad9da96b2.jpg",
+  "photo_page": "https://www.flickr.com/photos/39718079@N00/12452191453",
+  "creator": "David Blaine",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/ac8c73a28847487f.jpg",
+  "source": "Open Images V6",
+  "source_id": "ac8c73a28847487f",
+  "physical_group": "flickr-https://www.flickr.com/people/vuhung/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.25,
+    0.463119,
+    0.959375,
+    0.910364
+   ]
+  ],
+  "sha256": "12860797da7ddd315c9b0f0a5b26b30bd5c166cd5f4e4e77ba54c0d4473153ed",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/ac8c73a28847487f.jpg",
+  "photo_page": "https://www.flickr.com/photos/vuhung/6782651630",
+  "creator": "Nguyen Hung Vu",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/328808c5af8ea296.jpg",
+  "source": "Open Images V6",
+  "source_id": "328808c5af8ea296",
+  "physical_group": "flickr-https://www.flickr.com/people/bokchoi-snowpea/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.058125,
+    0.216981,
+    0.485,
+    0.889623
+   ]
+  ],
+  "sha256": "5ca813f369d9007403cc197a7a5d1a9ac9ff38ccccaccb45cc41e37335737ab1",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/328808c5af8ea296.jpg",
+  "photo_page": "https://www.flickr.com/photos/bokchoi-snowpea/4388382954",
+  "creator": "snowpea&amp;bokchoi",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/3188bd31e98aeb99.jpg",
+  "source": "Open Images V6",
+  "source_id": "3188bd31e98aeb99",
+  "physical_group": "flickr-https://www.flickr.com/people/alper/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.007407,
+    0.415741,
+    0.334259,
+    0.626852
+   ],
+   [
+    0.05463,
+    0.611111,
+    0.469444,
+    0.872222
+   ],
+   [
+    0.313889,
+    0.368519,
+    0.562963,
+    0.617593
+   ]
+  ],
+  "sha256": "f033cb08e3ab94693475e5ce42f0a919cb86c54c508d83eef000209820ab4816",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/3188bd31e98aeb99.jpg",
+  "photo_page": "https://www.flickr.com/photos/alper/19892220993",
+  "creator": "Alper \u00c7u\u011fun",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/c88cffdb4c610b55.jpg",
+  "source": "Open Images V6",
+  "source_id": "c88cffdb4c610b55",
+  "physical_group": "flickr-https://www.flickr.com/people/spine/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.603125,
+    0.455,
+    0.82875,
+    0.8
+   ]
+  ],
+  "sha256": "01d34753bdfcd036c79f4279eb3779f1a2419f2fadef0da53895502fb743ccbb",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/c88cffdb4c610b55.jpg",
+  "photo_page": "https://www.flickr.com/photos/spine/2461848641",
+  "creator": "rick",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/776996546f8e114d.jpg",
+  "source": "Open Images V6",
+  "source_id": "776996546f8e114d",
+  "physical_group": "flickr-https://www.flickr.com/people/jeffgunn/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.12375,
+    0.254167,
+    0.5575,
+    0.693333
+   ]
+  ],
+  "sha256": "c6d157c1f43cbdc60bb01b22dab7df469427bfa0fc8e7def9ff33119c006f73b",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/776996546f8e114d.jpg",
+  "photo_page": "https://www.flickr.com/photos/jeffgunn/4780317911",
+  "creator": "Jeff Gunn",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/f19fd3bb74cdec90.jpg",
+  "source": "Open Images V6",
+  "source_id": "f19fd3bb74cdec90",
+  "physical_group": "flickr-https://www.flickr.com/people/arthit/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.235938,
+    0.1875,
+    0.419531,
+    0.689583
+   ],
+   [
+    0.378125,
+    0.205208,
+    0.55,
+    0.708333
+   ]
+  ],
+  "sha256": "ac623ad33057e08285deeda1c99097b8218b28357b51059c59f702a28f13dde2",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/f19fd3bb74cdec90.jpg",
+  "photo_page": "https://www.flickr.com/photos/arthit/5029379",
+  "creator": "Arthit Suriyawongkul",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/9014194ebbb2d72b.jpg",
+  "source": "Open Images V6",
+  "source_id": "9014194ebbb2d72b",
+  "physical_group": "flickr-https://www.flickr.com/people/rossination/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.379085,
+    0.178105,
+    0.52451,
+    0.607843
+   ],
+   [
+    0.506536,
+    0.359477,
+    0.614379,
+    0.998366
+   ]
+  ],
+  "sha256": "ad355a22405c49299f1c643bea7997ef388569c1c022fc724f28ae0c0fcb0348",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/9014194ebbb2d72b.jpg",
+  "photo_page": "https://www.flickr.com/photos/rossination/7147279581",
+  "creator": "Daniel Rossi",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/44b70337a3656bc9.jpg",
+  "source": "Open Images V6",
+  "source_id": "44b70337a3656bc9",
+  "physical_group": "flickr-https://www.flickr.com/people/brostad/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.101875,
+    0.394167,
+    0.4825,
+    0.879167
+   ]
+  ],
+  "sha256": "310a24873c20dc310280548db0a6a5e5867364aa2e5d02d59c8ae7ca78f8b2b9",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/44b70337a3656bc9.jpg",
+  "photo_page": "https://www.flickr.com/photos/brostad/3903838484",
+  "creator": "Bernt Rostad",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/ded77f9d32e0054b.jpg",
+  "source": "Open Images V6",
+  "source_id": "ded77f9d32e0054b",
+  "physical_group": "flickr-https://www.flickr.com/people/geishabot/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.18457,
+    0.347889,
+    0.663086,
+    0.52984
+   ],
+   [
+    0.210938,
+    0.449782,
+    0.674805,
+    0.583697
+   ],
+   [
+    0.541992,
+    0.544396,
+    0.791016,
+    0.838428
+   ]
+  ],
+  "sha256": "5d61163e2681a1798fa4b3d147d0b32c1766699b7f5b7c689b71997953380611",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/ded77f9d32e0054b.jpg",
+  "photo_page": "https://www.flickr.com/photos/geishabot/2297154405",
+  "creator": "Janine",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/586b48169a965eba.jpg",
+  "source": "Open Images V6",
+  "source_id": "586b48169a965eba",
+  "physical_group": "flickr-https://www.flickr.com/people/jeepersmedia/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.204375,
+    0.465882,
+    0.690625,
+    0.871373
+   ]
+  ],
+  "sha256": "e8fcb04bb6aa8d1b514dcf38d809135f82d8ef2071221735eda61c1a1deca39f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/586b48169a965eba.jpg",
+  "photo_page": "https://www.flickr.com/photos/jeepersmedia/17141282460",
+  "creator": "Mike Mozart",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/6a57a065dd26ea5e.jpg",
+  "source": "Open Images V6",
+  "source_id": "6a57a065dd26ea5e",
+  "physical_group": "flickr-https://www.flickr.com/people/9870688@N07/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.43125,
+    0.105066,
+    0.741875,
+    0.353659
+   ]
+  ],
+  "sha256": "5980b9707ddaa3861e5f0c167245e449c1a49f245c3faa2b042348ab06e65b3e",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/6a57a065dd26ea5e.jpg",
+  "photo_page": "https://www.flickr.com/photos/9870688@N07/2612142172",
+  "creator": "pangitaun",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/693115cc076606c9.jpg",
+  "source": "Open Images V6",
+  "source_id": "693115cc076606c9",
+  "physical_group": "flickr-https://www.flickr.com/people/puck777/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.058824,
+    0.165033,
+    0.821895,
+    0.686275
+   ]
+  ],
+  "sha256": "b897e7bfc4d51112b4e4a14ed7b771d52314a24e957978c0c2c5a03555323857",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/693115cc076606c9.jpg",
+  "photo_page": "https://www.flickr.com/photos/puck777/17899094915",
+  "creator": "John Ong",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/aa2a4047b3f19736.jpg",
+  "source": "Open Images V6",
+  "source_id": "aa2a4047b3f19736",
+  "physical_group": "flickr-https://www.flickr.com/people/alexanderpf/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.026875,
+    0.38476,
+    0.62625,
+    0.950141
+   ]
+  ],
+  "sha256": "9639617e4220312248b55584c0096f63766ddf853053d97435a96a88ed948083",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/aa2a4047b3f19736.jpg",
+  "photo_page": "https://www.flickr.com/photos/alexanderpf/5961117167/",
+  "creator": "Alexander Pfeiffenberger",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/72b53b7d1396dd68.jpg",
+  "source": "Open Images V6",
+  "source_id": "72b53b7d1396dd68",
+  "physical_group": "flickr-https://www.flickr.com/people/shupty/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.141602,
+    0.127604,
+    0.827148,
+    0.941406
+   ]
+  ],
+  "sha256": "c7c969e97492135f2f492e549e2e258a76610508c96af7f192d537931d9172f9",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/72b53b7d1396dd68.jpg",
+  "photo_page": "https://www.flickr.com/photos/shupty/5360037646",
+  "creator": "\u09ac\u09be\u09ac\u09c1\u09a8\u09bf  \u0987\u09a4\u09aa\u0989\u09b8",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/704ca2d5b82d8947.jpg",
+  "source": "Open Images V6",
+  "source_id": "704ca2d5b82d8947",
+  "physical_group": "flickr-https://www.flickr.com/people/grongar/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.08375,
+    0.043274,
+    0.345625,
+    0.365945
+   ],
+   [
+    0.101875,
+    0.369708,
+    0.38,
+    0.725306
+   ],
+   [
+    0.208125,
+    0.369708,
+    0.566875,
+    0.701787
+   ],
+   [
+    0.305625,
+    0.315146,
+    0.645,
+    0.697084
+   ],
+   [
+    0.414375,
+    0.267168,
+    0.68625,
+    0.579492
+   ],
+   [
+    0.514375,
+    0.232361,
+    0.79,
+    0.537159
+   ],
+   [
+    0.58375,
+    0.158984,
+    0.978125,
+    0.50047
+   ]
+  ],
+  "sha256": "f85ca35ed088af545a879cc9902bfe22bedca989dad37fbe9119c5bc9421abd1",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/704ca2d5b82d8947.jpg",
+  "photo_page": "https://www.flickr.com/photos/grongar/3120632192",
+  "creator": "Rebecca Siegel",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/00ad0955e028c335.jpg",
+  "source": "Open Images V6",
+  "source_id": "00ad0955e028c335",
+  "physical_group": "flickr-https://www.flickr.com/people/yto/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.01125,
+    0.038333,
+    0.879375,
+    0.999167
+   ]
+  ],
+  "sha256": "a65ae6e184547ca8f232765e1e92c1d1cd2a98035fa5c3c8a033a055c25a8bad",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/00ad0955e028c335.jpg",
+  "photo_page": "https://www.flickr.com/photos/yto/4749123404",
+  "creator": "Tatsuo Yamashita",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/e020c59471966b76.jpg",
+  "source": "Open Images V6",
+  "source_id": "e020c59471966b76",
+  "physical_group": "flickr-https://www.flickr.com/people/fuzzy/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.25,
+    0.236458,
+    0.398438,
+    0.691667
+   ]
+  ],
+  "sha256": "7a008a9c0a37aed645783cadf7f920d7f5e24132d4b891d02f6e1734787eb041",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/e020c59471966b76.jpg",
+  "photo_page": "https://www.flickr.com/photos/fuzzy/309244592",
+  "creator": "Fuzzy Gerdes",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/c1cd72f219defbb5.jpg",
+  "source": "Open Images V6",
+  "source_id": "c1cd72f219defbb5",
+  "physical_group": "flickr-https://www.flickr.com/people/jeffreyww/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.020625,
+    0.34619,
+    0.82,
+    0.698965
+   ],
+   [
+    0.379375,
+    0.554092,
+    0.765,
+    0.928504
+   ],
+   [
+    0.71875,
+    0.465663,
+    0.9225,
+    0.789276
+   ]
+  ],
+  "sha256": "c82a2c72f53a5951e31d9bd516d9d00066889348328b0e0f50f30a93ec59b03f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/c1cd72f219defbb5.jpg",
+  "photo_page": "https://www.flickr.com/photos/jeffreyww/4955438962",
+  "creator": "jeffreyw",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/848292f806a90034.jpg",
+  "source": "Open Images V6",
+  "source_id": "848292f806a90034",
+  "physical_group": "flickr-https://www.flickr.com/people/glenmaclarty/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.650625,
+    0.590833,
+    0.90125,
+    0.9525
+   ]
+  ],
+  "sha256": "3c73475c5e9955c5e15282646a11adaaea7f2ca275b50de59459c6f7cb25bbae",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/848292f806a90034.jpg",
+  "photo_page": "https://www.flickr.com/photos/glenmaclarty/5679064276",
+  "creator": "Glen MacLarty",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/9866ddc0fea67efa.jpg",
+  "source": "Open Images V6",
+  "source_id": "9866ddc0fea67efa",
+  "physical_group": "flickr-https://www.flickr.com/people/scaredykat/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.112,
+    0.565333,
+    0.93,
+    0.816
+   ]
+  ],
+  "sha256": "12da80a2b150551f51fab79a6d71d6640845845603b2eec4735dc162412639df",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/9866ddc0fea67efa.jpg",
+  "photo_page": "https://www.flickr.com/photos/scaredykat/462286118/",
+  "creator": "Krista",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/69a4e3b3c4cce0db.jpg",
+  "source": "Open Images V6",
+  "source_id": "69a4e3b3c4cce0db",
+  "physical_group": "flickr-https://www.flickr.com/people/lo_and_behold/",
+  "category": "General waste",
+  "subtype": "food: French fries",
+  "boxes": [
+   [
+    0.335,
+    0.67625,
+    0.6475,
+    0.930625
+   ]
+  ],
+  "sha256": "6c1e45af79cb0f7af0eec2f018e6140a3df03e41fa9519ad1d3195e62883620a",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/69a4e3b3c4cce0db.jpg",
+  "photo_page": "https://www.flickr.com/photos/lo_and_behold/15925842682",
+  "creator": "Shrie Bradford Spangler",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/5d7b3d2d3800462c.jpg",
+  "source": "Open Images V6",
+  "source_id": "5d7b3d2d3800462c",
+  "physical_group": "flickr-https://www.flickr.com/people/crystalflickr/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.090056,
+    0.1575,
+    0.928705,
+    0.959375
+   ]
+  ],
+  "sha256": "717f399d89d60421c7edf35e7a6dcf802557efe4037065001d64765cb29208bd",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/5d7b3d2d3800462c.jpg",
+  "photo_page": "https://www.flickr.com/photos/crystalflickr/481689243",
+  "creator": "Crystal",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/fb3ce3b055eed793.jpg",
+  "source": "Open Images V6",
+  "source_id": "fb3ce3b055eed793",
+  "physical_group": "flickr-https://www.flickr.com/people/manoftaste-de/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.343125,
+    0.298311,
+    0.479375,
+    0.999062
+   ]
+  ],
+  "sha256": "a93cfd1d23e975ef1c253d23c945cbb9c44f8e1ffd80e8e755dfa4bf86daa985",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/fb3ce3b055eed793.jpg",
+  "photo_page": "https://www.flickr.com/photos/manoftaste-de/8950852169",
+  "creator": "Christian Schnettelker",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/50f253d4e6b0b64d.jpg",
+  "source": "Open Images V6",
+  "source_id": "50f253d4e6b0b64d",
+  "physical_group": "flickr-https://www.flickr.com/people/47377615@N06/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.13625,
+    0.693333,
+    0.92875,
+    0.826667
+   ]
+  ],
+  "sha256": "873323192e5a3a489e28aa40d3cc5b766c03e627e0d9384b9396602f52f41e97",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/50f253d4e6b0b64d.jpg",
+  "photo_page": "https://www.flickr.com/photos/47377615@N06/4383697516",
+  "creator": "slockert",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0f38d817a7f277f6.jpg",
+  "source": "Open Images V6",
+  "source_id": "0f38d817a7f277f6",
+  "physical_group": "flickr-https://www.flickr.com/people/jakobhans/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.09625,
+    0.39212,
+    0.41375,
+    0.628518
+   ]
+  ],
+  "sha256": "c7fa20e1f2c677b015988ed6d56188cf5ce2b41c1222c281c7975c4e88531af0",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0f38d817a7f277f6.jpg",
+  "photo_page": "https://www.flickr.com/photos/jakobhans/4943118456",
+  "creator": "Jakob Renpening",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/341c2dccf3727068.jpg",
+  "source": "Open Images V6",
+  "source_id": "341c2dccf3727068",
+  "physical_group": "flickr-https://www.flickr.com/people/7174132@N05/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.0,
+    0.427495,
+    0.61875,
+    0.999058
+   ]
+  ],
+  "sha256": "e74cee681e0a882959b1906be90357b2ca89f323b51765e110000ced00fc0a29",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/341c2dccf3727068.jpg",
+  "photo_page": "https://www.flickr.com/photos/7174132@N05/3879407800",
+  "creator": "Jess Pac",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/23fa2b332cfa8a9f.jpg",
+  "source": "Open Images V6",
+  "source_id": "23fa2b332cfa8a9f",
+  "physical_group": "flickr-https://www.flickr.com/people/spilt-milk/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.16125,
+    0.102444,
+    0.999375,
+    0.99906
+   ],
+   [
+    0.16125,
+    0.102444,
+    0.999375,
+    0.99906
+   ]
+  ],
+  "sha256": "ca42478cc918d829be8dee52e8c883b60bcc0a1c1927cb6b6110db51df76f2bd",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/23fa2b332cfa8a9f.jpg",
+  "photo_page": "https://www.flickr.com/photos/spilt-milk/2578600060",
+  "creator": "yoppy",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/04f0851f0fea5d34.jpg",
+  "source": "Open Images V6",
+  "source_id": "04f0851f0fea5d34",
+  "physical_group": "flickr-https://www.flickr.com/people/armydre2008/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.0,
+    0.456522,
+    0.853333,
+    0.914032
+   ]
+  ],
+  "sha256": "c5fa30d148655e63f0c1a1e2be518573e1faf73ffa9141e46d309734a47be43a",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/04f0851f0fea5d34.jpg",
+  "photo_page": "https://www.flickr.com/photos/armydre2008/3838292262",
+  "creator": "frankieleon",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/9919d47ed1df3c73.jpg",
+  "source": "Open Images V6",
+  "source_id": "9919d47ed1df3c73",
+  "physical_group": "flickr-https://www.flickr.com/people/10413717@N08/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.255,
+    0.558728,
+    0.721875,
+    0.966558
+   ]
+  ],
+  "sha256": "1394433fb47c2069bbb71f90241169809c579dad6d4aed0bcf3742102867e56e",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/9919d47ed1df3c73.jpg",
+  "photo_page": "https://www.flickr.com/photos/10413717@N08/6811074746",
+  "creator": "Smabs Sputzer",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/d3854c5794172f2d.jpg",
+  "source": "Open Images V6",
+  "source_id": "d3854c5794172f2d",
+  "physical_group": "flickr-https://www.flickr.com/people/camilasegura/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.051151,
+    0.147465,
+    0.860614,
+    0.864055
+   ]
+  ],
+  "sha256": "56f6a24864e368cde3ed19d0e8ad401c7276547ae01237ec08a03e0c248fa47a",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/d3854c5794172f2d.jpg",
+  "photo_page": "https://www.flickr.com/photos/camilasegura/557776864",
+  "creator": "KmilaS",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/08ea5355fe48bb7f.jpg",
+  "source": "Open Images V6",
+  "source_id": "08ea5355fe48bb7f",
+  "physical_group": "flickr-https://www.flickr.com/people/stevensnodgrass/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.088125,
+    0.069614,
+    0.4475,
+    0.967074
+   ],
+   [
+    0.090625,
+    0.071496,
+    0.446875,
+    0.96143
+   ]
+  ],
+  "sha256": "5b49c3fb43f2e44d6799d7d9dd0ec29819fe6386b61e5c18d0597b8b4646120a",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/08ea5355fe48bb7f.jpg",
+  "photo_page": "https://www.flickr.com/photos/stevensnodgrass/4025528825",
+  "creator": "Steve Snodgrass",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/01118f34aacd390f.jpg",
+  "source": "Open Images V6",
+  "source_id": "01118f34aacd390f",
+  "physical_group": "flickr-https://www.flickr.com/people/27807834@N02/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.280576,
+    0.081725,
+    0.739209,
+    0.998865
+   ]
+  ],
+  "sha256": "51a872ebdae55204ede0721ad093639179307834e351be3372cd51dc39953c7c",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/01118f34aacd390f.jpg",
+  "photo_page": "https://www.flickr.com/photos/27807834@N02/3284470627",
+  "creator": "SamahR",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/87875066f725d47a.jpg",
+  "source": "Open Images V6",
+  "source_id": "87875066f725d47a",
+  "physical_group": "flickr-https://www.flickr.com/people/hotdirt/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.0,
+    0.131667,
+    0.99875,
+    0.825
+   ]
+  ],
+  "sha256": "bf70fcd76fe6b650ce557134c6256286f29cb94e641251734521cd1f259da79f",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/87875066f725d47a.jpg",
+  "photo_page": "https://www.flickr.com/photos/hotdirt/276747361",
+  "creator": "Marcus Nelson",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/edd25e0d66be4334.jpg",
+  "source": "Open Images V6",
+  "source_id": "edd25e0d66be4334",
+  "physical_group": "flickr-https://www.flickr.com/people/robellisphotography/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.428125,
+    0.076389,
+    0.53125,
+    0.927083
+   ]
+  ],
+  "sha256": "40e7f4a5cebb0d1fc0b5bb0f78127d1fdb5f65f9f2bbd789e4eece9c0bce7842",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/edd25e0d66be4334.jpg",
+  "photo_page": "https://www.flickr.com/photos/robellisphotography/4710332572",
+  "creator": "Rob Ellis",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/7262014e66834ec7.jpg",
+  "source": "Open Images V6",
+  "source_id": "7262014e66834ec7",
+  "physical_group": "flickr-https://www.flickr.com/people/philandpam/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.128125,
+    0.526667,
+    0.355625,
+    0.999167
+   ]
+  ],
+  "sha256": "35eb5ab541451c9f6d30f8bf9882fd7c49fba0e106ddcf78a21aa1d586cda96d",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/7262014e66834ec7.jpg",
+  "photo_page": "https://www.flickr.com/photos/philandpam/2404676672",
+  "creator": "Phil and Pam Gradwell (to be)",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/67b83481f06b6225.jpg",
+  "source": "Open Images V6",
+  "source_id": "67b83481f06b6225",
+  "physical_group": "flickr-https://www.flickr.com/people/centralasian/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.252137,
+    0.287009,
+    0.452991,
+    0.725076
+   ],
+   [
+    0.440171,
+    0.054381,
+    0.615385,
+    0.767372
+   ],
+   [
+    0.675214,
+    0.250755,
+    0.82265,
+    0.867069
+   ]
+  ],
+  "sha256": "e8f64f2f0ffaca4edf3e308ddf03cafdaf77a79790adf2164c69244b8b3e4853",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/67b83481f06b6225.jpg",
+  "photo_page": "https://www.flickr.com/photos/centralasian/4731487226",
+  "creator": "cea +",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/4046f805db2c7e44.jpg",
+  "source": "Open Images V6",
+  "source_id": "4046f805db2c7e44",
+  "physical_group": "flickr-https://www.flickr.com/people/emilianohorcada/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.175781,
+    0.062353,
+    0.3125,
+    0.930588
+   ]
+  ],
+  "sha256": "3455f4394f1e0a96cc2a474bfdd9769490c606aeef2630fead8f068e7c04b429",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/4046f805db2c7e44.jpg",
+  "photo_page": "https://www.flickr.com/photos/emilianohorcada/3699764928",
+  "creator": "Emiliano Horcada",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/c81ccfd164267bcd.jpg",
+  "source": "Open Images V6",
+  "source_id": "c81ccfd164267bcd",
+  "physical_group": "flickr-https://www.flickr.com/people/lydiayalba/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.364167,
+    0.023125,
+    0.529167,
+    0.646875
+   ]
+  ],
+  "sha256": "8d95a475767e7d543c5cae2ad51a783d39de36cec6052ffbc382ab987c56f6f1",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/c81ccfd164267bcd.jpg",
+  "photo_page": "https://www.flickr.com/photos/lydiayalba/8927393277",
+  "creator": "El objetivo Aldia",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/5fdc6598d9682548.jpg",
+  "source": "Open Images V6",
+  "source_id": "5fdc6598d9682548",
+  "physical_group": "flickr-https://www.flickr.com/people/alisdair/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.395833,
+    0.0,
+    0.584167,
+    0.99875
+   ]
+  ],
+  "sha256": "6f350ffb146d7ab1d92b634d784e0dd6b9386273ec244676617d83b247622c24",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/5fdc6598d9682548.jpg",
+  "photo_page": "https://www.flickr.com/photos/alisdair/482487474",
+  "creator": "alisdair",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/af3719e83f68da13.jpg",
+  "source": "Open Images V6",
+  "source_id": "af3719e83f68da13",
+  "physical_group": "flickr-https://www.flickr.com/people/yto/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.085,
+    0.033125,
+    0.365,
+    0.8775
+   ]
+  ],
+  "sha256": "bf38bdbfc9e9ffdaeaf30666250c9ee18db48fa9da2d3fe7caab870f37b6c0a4",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/af3719e83f68da13.jpg",
+  "photo_page": "https://www.flickr.com/photos/yto/16627836864",
+  "creator": "Tatsuo Yamashita",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/70d63a37bca80da8.jpg",
+  "source": "Open Images V6",
+  "source_id": "70d63a37bca80da8",
+  "physical_group": "flickr-https://www.flickr.com/people/erix/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.69,
+    0.28,
+    0.849375,
+    0.761667
+   ]
+  ],
+  "sha256": "b062f6592a1b89b52d227a7d6b2673a2a0258c02bdf9b2b39b04868a1f6c47a5",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/70d63a37bca80da8.jpg",
+  "photo_page": "https://www.flickr.com/photos/erix/14893224",
+  "creator": "Erich Ferdinand",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/226bcd19e667f153.jpg",
+  "source": "Open Images V6",
+  "source_id": "226bcd19e667f153",
+  "physical_group": "flickr-https://www.flickr.com/people/oskay/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.0,
+    0.238281,
+    0.947266,
+    0.513021
+   ]
+  ],
+  "sha256": "3642e311e152e3e6e453c41cef3ce12276512c71c68e683146c84ab99a7ddfe5",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/226bcd19e667f153.jpg",
+  "photo_page": "https://www.flickr.com/photos/oskay/2122516536",
+  "creator": "Windell Oskay",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/09d9881a3e198e36.jpg",
+  "source": "Open Images V6",
+  "source_id": "09d9881a3e198e36",
+  "physical_group": "flickr-https://www.flickr.com/people/hotel365/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.25,
+    0.093985,
+    0.6025,
+    0.883459
+   ],
+   [
+    0.3325,
+    0.206767,
+    0.79625,
+    0.870301
+   ]
+  ],
+  "sha256": "fe6b0c8abcfc63c01c05121d909acdf337725e3f767f2adda0b60359b7f3aa86",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/09d9881a3e198e36.jpg",
+  "photo_page": "https://www.flickr.com/photos/hotel365/6880427190",
+  "creator": "Sealy Leung",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/030d753cba0cfe5c.jpg",
+  "source": "Open Images V6",
+  "source_id": "030d753cba0cfe5c",
+  "physical_group": "flickr-https://www.flickr.com/people/formulaexo/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.518125,
+    0.4025,
+    0.72875,
+    0.7575
+   ]
+  ],
+  "sha256": "34227e7b7be8a7bf6383b3d673df7f4d721dfcb6b461ba722195469c35b70418",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/030d753cba0cfe5c.jpg",
+  "photo_page": "https://www.flickr.com/photos/formulaexo/6199013555",
+  "creator": "Manitoba Coupon Maven - Michelle Roy",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/9dd8e477ff129a00.jpg",
+  "source": "Open Images V6",
+  "source_id": "9dd8e477ff129a00",
+  "physical_group": "flickr-https://www.flickr.com/people/basykes/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.101562,
+    0.622917,
+    0.596875,
+    0.923958
+   ]
+  ],
+  "sha256": "04ca4c6d71a961598e31ee41a8328e473c03757d3d35a8e17e837eac5a4e22ec",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/9dd8e477ff129a00.jpg",
+  "photo_page": "https://www.flickr.com/photos/basykes/7058859",
+  "creator": "Bev Sykes",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/1a4c60119cc977f6.jpg",
+  "source": "Open Images V6",
+  "source_id": "1a4c60119cc977f6",
+  "physical_group": "flickr-https://www.flickr.com/people/miss_pupik/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.027311,
+    0.15,
+    0.264706,
+    0.995833
+   ],
+   [
+    0.214286,
+    0.15,
+    0.581933,
+    0.997917
+   ],
+   [
+    0.64916,
+    0.272917,
+    0.966387,
+    0.995833
+   ]
+  ],
+  "sha256": "3ed803c16039e1ea860ab7a669f87f5a3d13e9a9f71661a3b8c68d6938e89ea1",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/1a4c60119cc977f6.jpg",
+  "photo_page": "https://www.flickr.com/photos/miss_pupik/26586234",
+  "creator": "shira gal",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/895fad88474c11c7.jpg",
+  "source": "Open Images V6",
+  "source_id": "895fad88474c11c7",
+  "physical_group": "flickr-https://www.flickr.com/people/wwarby/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.0,
+    0.334951,
+    0.855625,
+    0.799029
+   ]
+  ],
+  "sha256": "fc91d1017e84092e60018091b748b93679a6ee2d50c5d86744385b17693bc8ed",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/895fad88474c11c7.jpg",
+  "photo_page": "https://www.flickr.com/photos/wwarby/11693757123",
+  "creator": "William Warby",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/69144c1792117db2.jpg",
+  "source": "Open Images V6",
+  "source_id": "69144c1792117db2",
+  "physical_group": "flickr-https://www.flickr.com/people/funnypolynomial/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.419375,
+    0.155833,
+    0.608125,
+    0.783333
+   ]
+  ],
+  "sha256": "7e2b7d2fe04fa048610d139b48b99b184c4361897501215232523f1fd8c61750",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/69144c1792117db2.jpg",
+  "photo_page": "https://www.flickr.com/photos/funnypolynomial/8851087098",
+  "creator": "Mark Wilson",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/c93ffa8775a09c2d.jpg",
+  "source": "Open Images V6",
+  "source_id": "c93ffa8775a09c2d",
+  "physical_group": "flickr-https://www.flickr.com/people/jessicafm/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.119375,
+    0.116311,
+    0.483125,
+    0.999312
+   ]
+  ],
+  "sha256": "0255f4ee64fbc4e3adfe7b054c6abedc90fdf59f692f6ffa4106e62b584570f0",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/c93ffa8775a09c2d.jpg",
+  "photo_page": "https://www.flickr.com/photos/jessicafm/72149137",
+  "creator": "Jessica Merz",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/d7f47ae107e51dfa.jpg",
+  "source": "Open Images V6",
+  "source_id": "d7f47ae107e51dfa",
+  "physical_group": "flickr-https://www.flickr.com/people/ektogamat/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.091875,
+    0.201878,
+    0.365625,
+    0.830986
+   ]
+  ],
+  "sha256": "35dbc185c0cb2902ad6c10719c47a47b68cd7a63f76d7df35f2efcb6a5cffeef",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/d7f47ae107e51dfa.jpg",
+  "photo_page": "https://www.flickr.com/photos/ektogamat/2952129288",
+  "creator": "Anderson Mancini",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/d11349aeb3f3a2eb.jpg",
+  "source": "Open Images V6",
+  "source_id": "d11349aeb3f3a2eb",
+  "physical_group": "flickr-https://www.flickr.com/people/axelnaud/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.425,
+    0.272045,
+    0.583125,
+    0.745779
+   ]
+  ],
+  "sha256": "927ddc2380534324082d5389420e86a3a8c22d031745eb992b854a3f0a1c2d00",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/d11349aeb3f3a2eb.jpg",
+  "photo_page": "https://www.flickr.com/photos/axelnaud/15400050870",
+  "creator": "Axel Naud",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/e75d48087c96ea9c.jpg",
+  "source": "Open Images V6",
+  "source_id": "e75d48087c96ea9c",
+  "physical_group": "flickr-https://www.flickr.com/people/zetotal/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.76375,
+    0.199812,
+    0.88125,
+    0.859287
+   ]
+  ],
+  "sha256": "0b23f6b08db68d6cda133f98361255aa0494b48f25bdb2fa8962a5e1793c9364",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/e75d48087c96ea9c.jpg",
+  "photo_page": "https://www.flickr.com/photos/zetotal/4320286404",
+  "creator": "Rodrigo Amorim",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/13dc33358740b44a.jpg",
+  "source": "Open Images V6",
+  "source_id": "13dc33358740b44a",
+  "physical_group": "flickr-https://www.flickr.com/people/lars_p/",
+  "category": "General waste",
+  "subtype": "discarded toothbrush",
+  "boxes": [
+   [
+    0.0,
+    0.472593,
+    0.775833,
+    0.92
+   ]
+  ],
+  "sha256": "e340d075e54263cfd21b5297e8550d5c9d7ebdaa8e52d20a613587dd845e3432",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/13dc33358740b44a.jpg",
+  "photo_page": "https://www.flickr.com/photos/lars_p/4468022966",
+  "creator": "Lars P.",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/e8c26b6bcc6bd2a7.jpg",
+  "source": "Open Images V6",
+  "source_id": "e8c26b6bcc6bd2a7",
+  "physical_group": "flickr-https://www.flickr.com/people/watershedpost/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.253634,
+    0.6125,
+    0.523983,
+    0.98375
+   ],
+   [
+    0.505814,
+    0.575625,
+    0.780523,
+    0.920625
+   ]
+  ],
+  "sha256": "1394a2ac17359e487a63bfeaaabd281483904f27f1c8094f3bd98d6fe316f8c5",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/e8c26b6bcc6bd2a7.jpg",
+  "photo_page": "https://www.flickr.com/photos/watershedpost/15231164736",
+  "creator": "Watershed Post",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/10d411540130a7d7.jpg",
+  "source": "Open Images V6",
+  "source_id": "10d411540130a7d7",
+  "physical_group": "flickr-https://www.flickr.com/people/santaolalla/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.36625,
+    0.195122,
+    0.6075,
+    0.79925
+   ]
+  ],
+  "sha256": "8ea02aa648b30c2dded7039d0ba97700da3b45ab8dc4904f54f2d84d81d7ef85",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/10d411540130a7d7.jpg",
+  "photo_page": "https://www.flickr.com/photos/santaolalla/6315764544",
+  "creator": "David Santaolalla",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/75ae0851fd69cf84.jpg",
+  "source": "Open Images V6",
+  "source_id": "75ae0851fd69cf84",
+  "physical_group": "flickr-https://www.flickr.com/people/applesnpearsau/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.290807,
+    0.31875,
+    0.709193,
+    0.68625
+   ]
+  ],
+  "sha256": "843a3e557282944b3273f7d2b2d47536d42cc5ace332e03326316b630486c4ea",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/75ae0851fd69cf84.jpg",
+  "photo_page": "https://www.flickr.com/photos/applesnpearsau/15831424344",
+  "creator": "Apple and Pear Australia Ltd",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/aa7705311eeb1c28.jpg",
+  "source": "Open Images V6",
+  "source_id": "aa7705311eeb1c28",
+  "physical_group": "flickr-https://www.flickr.com/people/61800045@N02/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.19169,
+    0.19125,
+    0.931067,
+    0.7425
+   ]
+  ],
+  "sha256": "894fcfc0d9c47deb0a031771b1abb8a7b0b91228eaad1c1e5c2312c375273d62",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/aa7705311eeb1c28.jpg",
+  "photo_page": "https://www.flickr.com/photos/61800045@N02/12396431443",
+  "creator": "bertholf",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/2ae974460c9345c0.jpg",
+  "source": "Open Images V6",
+  "source_id": "2ae974460c9345c0",
+  "physical_group": "flickr-https://www.flickr.com/people/applesnpearsau/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.4175,
+    0.296435,
+    0.62625,
+    0.723265
+   ],
+   [
+    0.581875,
+    0.382739,
+    0.8475,
+    0.750469
+   ]
+  ],
+  "sha256": "b3d3fd5eb67b2d11d529370fdbbb8e549a0b0d7402f391b8997cb7b02b1fcd76",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/2ae974460c9345c0.jpg",
+  "photo_page": "https://www.flickr.com/photos/applesnpearsau/16713617819",
+  "creator": "Apple and Pear Australia Ltd",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/03a3f3e8d7b15e77.jpg",
+  "source": "Open Images V6",
+  "source_id": "03a3f3e8d7b15e77",
+  "physical_group": "flickr-https://www.flickr.com/people/63723146@N08/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.060625,
+    0.318949,
+    0.515625,
+    0.878987
+   ],
+   [
+    0.555,
+    0.227017,
+    0.894375,
+    0.831144
+   ],
+   [
+    0.555,
+    0.219512,
+    0.9,
+    0.831144
+   ]
+  ],
+  "sha256": "841ab4f391fd04d75c47dc821ce77d554e13f7bb36377a68cbd7b78ea31da0fe",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/03a3f3e8d7b15e77.jpg",
+  "photo_page": "https://www.flickr.com/photos/63723146@N08/20841273840",
+  "creator": "david pacey",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/cc96d7e6badc11af.jpg",
+  "source": "Open Images V6",
+  "source_id": "cc96d7e6badc11af",
+  "physical_group": "flickr-https://www.flickr.com/people/26023255@N03/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.31,
+    0.075625,
+    0.77,
+    0.7
+   ]
+  ],
+  "sha256": "361f095508f6b6c7834bd5d7746785a08e24484955ace12a5ffb0637450f22a2",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/cc96d7e6badc11af.jpg",
+  "photo_page": "https://www.flickr.com/photos/26023255@N03/9026922214",
+  "creator": "Jenifer Corr\u00eaa",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/b0306b97c7a9c21b.jpg",
+  "source": "Open Images V6",
+  "source_id": "b0306b97c7a9c21b",
+  "physical_group": "flickr-https://www.flickr.com/people/47421998@N08/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.044294,
+    0.24875,
+    0.45045,
+    0.650625
+   ],
+   [
+    0.385135,
+    0.465625,
+    0.789039,
+    0.89625
+   ],
+   [
+    0.47973,
+    0.134375,
+    0.92042,
+    0.618125
+   ]
+  ],
+  "sha256": "9514e9da23175b443ede6454af8708641604a4333afe04c637241f3cfa5ad495",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/b0306b97c7a9c21b.jpg",
+  "photo_page": "https://www.flickr.com/photos/47421998@N08/4379350135",
+  "creator": "Gary Owens",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/49283dfdca1a8d2e.jpg",
+  "source": "Open Images V6",
+  "source_id": "49283dfdca1a8d2e",
+  "physical_group": "flickr-https://www.flickr.com/people/brunifia/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.09375,
+    0.389356,
+    0.381875,
+    0.714286
+   ]
+  ],
+  "sha256": "319517069800a37c56d79b23954d36ec8e5e1506127c1769713d08ae7ab38fee",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/49283dfdca1a8d2e.jpg",
+  "photo_page": "https://www.flickr.com/photos/brunifia/5937585529/",
+  "creator": "brunifia",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/3566a4b41972d6f9.jpg",
+  "source": "Open Images V6",
+  "source_id": "3566a4b41972d6f9",
+  "physical_group": "flickr-https://www.flickr.com/people/enerva/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.526667,
+    0.215625,
+    0.8925,
+    0.538125
+   ]
+  ],
+  "sha256": "757c998776d9077cfd7ada6774d0a79d4d0d1e756aee8d31828a371084b58858",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/3566a4b41972d6f9.jpg",
+  "photo_page": "https://www.flickr.com/photos/enerva/9113816368",
+  "creator": "Sonny Abesamis",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/16717a8e7f1bcb7e.jpg",
+  "source": "Open Images V6",
+  "source_id": "16717a8e7f1bcb7e",
+  "physical_group": "flickr-https://www.flickr.com/people/dinnerseries/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.344278,
+    0.434375,
+    0.801126,
+    0.769375
+   ]
+  ],
+  "sha256": "08f279bf3e79b105e9e0be7a95b5d85f1298a698114e5efab849bd53b9020bb2",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/16717a8e7f1bcb7e.jpg",
+  "photo_page": "https://www.flickr.com/photos/dinnerseries/15112981643",
+  "creator": "Didriks",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/214d270da56de56e.jpg",
+  "source": "Open Images V6",
+  "source_id": "214d270da56de56e",
+  "physical_group": "flickr-https://www.flickr.com/people/richardnorth/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.080675,
+    0.085625,
+    0.924953,
+    0.81
+   ]
+  ],
+  "sha256": "c1c68a109e0a3633d9337b2d739a273cd850aff69190f987da80d9f6290cc06e",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/214d270da56de56e.jpg",
+  "photo_page": "https://www.flickr.com/photos/richardnorth/7037223537",
+  "creator": "Richard North",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/eed35e9d04814071.jpg",
+  "source": "Open Images V6",
+  "source_id": "eed35e9d04814071",
+  "physical_group": "flickr-https://www.flickr.com/people/biodivlibrary/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.099559,
+    0.4975,
+    0.447577,
+    0.783125
+   ],
+   [
+    0.397357,
+    0.51,
+    0.652863,
+    0.76625
+   ]
+  ],
+  "sha256": "75dd1c2e2e67ea6507c86f63d267d76638b71f532dbf2831883ae357618c12af",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/eed35e9d04814071.jpg",
+  "photo_page": "https://www.flickr.com/photos/biodivlibrary/10172310355",
+  "creator": "Biodiversity Heritage Library",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/ba5290fdccc8e7fe.jpg",
+  "source": "Open Images V6",
+  "source_id": "ba5290fdccc8e7fe",
+  "physical_group": "flickr-https://www.flickr.com/people/forest-and-kim/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.00125,
+    0.353333,
+    0.359375,
+    0.818333
+   ],
+   [
+    0.31,
+    0.2775,
+    0.65125,
+    0.735833
+   ],
+   [
+    0.45625,
+    0.069167,
+    0.719375,
+    0.401667
+   ],
+   [
+    0.61625,
+    0.243333,
+    0.945625,
+    0.75
+   ]
+  ],
+  "sha256": "8f73a52f91224d059d14b2387af670978494d5e8acee43bf70b6d83aae09199d",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/ba5290fdccc8e7fe.jpg",
+  "photo_page": "https://www.flickr.com/photos/forest-and-kim/12222938413",
+  "creator": "Forest Starr and Kim Starr",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/2843dfd56cf57ca4.jpg",
+  "source": "Open Images V6",
+  "source_id": "2843dfd56cf57ca4",
+  "physical_group": "flickr-https://www.flickr.com/people/applesnpearsau/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.329375,
+    0.234183,
+    0.501875,
+    0.671388
+   ]
+  ],
+  "sha256": "3f9a016373a0869888b2dbd1e7cb988c6990157af56cbfc1657b78a8671c6620",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/2843dfd56cf57ca4.jpg",
+  "photo_page": "https://www.flickr.com/photos/applesnpearsau/12336043844",
+  "creator": "Apple and Pear Australia Ltd",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/e300221dcd27cce5.jpg",
+  "source": "Open Images V6",
+  "source_id": "e300221dcd27cce5",
+  "physical_group": "flickr-https://www.flickr.com/people/applesnpearsau/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.128852,
+    0.269375,
+    0.807656,
+    0.89375
+   ]
+  ],
+  "sha256": "a30ffcd9bdcb3fbd9685fac68f17ab784d1450e99b3f7403c2ba90cc39dc5d7e",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/e300221dcd27cce5.jpg",
+  "photo_page": "https://www.flickr.com/photos/applesnpearsau/12197026185",
+  "creator": "Apple and Pear Australia Ltd",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/0b35eb494ab1fe52.jpg",
+  "source": "Open Images V6",
+  "source_id": "0b35eb494ab1fe52",
+  "physical_group": "flickr-https://www.flickr.com/people/applesnpearsau/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.182295,
+    0.28,
+    0.560656,
+    0.778125
+   ],
+   [
+    0.447869,
+    0.4575,
+    0.892459,
+    0.865625
+   ]
+  ],
+  "sha256": "a7adc8f8e580d71d54ea86af2eebee0b5564c62afe7dc6b0c730281c025b5cfa",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/0b35eb494ab1fe52.jpg",
+  "photo_page": "https://www.flickr.com/photos/applesnpearsau/16452106991",
+  "creator": "Apple and Pear Australia Ltd",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/5f91c683fde2a9d0.jpg",
+  "source": "Open Images V6",
+  "source_id": "5f91c683fde2a9d0",
+  "physical_group": "flickr-https://www.flickr.com/people/37884983@N03/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.045,
+    0.5925,
+    0.4375,
+    0.9475
+   ]
+  ],
+  "sha256": "d5b469145738c8b95bc155ad7c94f3eca4b2c93c1d51a824afbf6799296a7334",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/5f91c683fde2a9d0.jpg",
+  "photo_page": "https://www.flickr.com/photos/37884983@N03/3838745948",
+  "creator": "Market Manager",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/b5db19bf61c0222c.jpg",
+  "source": "Open Images V6",
+  "source_id": "b5db19bf61c0222c",
+  "physical_group": "flickr-https://www.flickr.com/people/applesnpearsau/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.292683,
+    0.320625,
+    0.723265,
+    0.71875
+   ]
+  ],
+  "sha256": "c395ccd432765207a7a2b48e1da69b1a7d28016e1ab45dc2c43d98b748e2cf59",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/b5db19bf61c0222c.jpg",
+  "photo_page": "https://www.flickr.com/photos/applesnpearsau/16268049287",
+  "creator": "Apple and Pear Australia Ltd",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/b5c9f41071afbd4a.jpg",
+  "source": "Open Images V6",
+  "source_id": "b5c9f41071afbd4a",
+  "physical_group": "flickr-https://www.flickr.com/people/applesnpearsau/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.150327,
+    0.353125,
+    0.81606,
+    0.889375
+   ]
+  ],
+  "sha256": "30f0f1093862f564cb1b333ae50ed078d5cee06bc05aaa3171126c2a3ddd8922",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/b5c9f41071afbd4a.jpg",
+  "photo_page": "https://www.flickr.com/photos/applesnpearsau/12197259243",
+  "creator": "Apple and Pear Australia Ltd",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/2472b7ed912585ad.jpg",
+  "source": "Open Images V6",
+  "source_id": "2472b7ed912585ad",
+  "physical_group": "flickr-https://www.flickr.com/people/brankomaster/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.40375,
+    0.204167,
+    0.63125,
+    0.504167
+   ]
+  ],
+  "sha256": "9913fb298253a5552c5afe94e87e787b55ea2e68cb6a94098370107fdb128f2b",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/2472b7ed912585ad.jpg",
+  "photo_page": "https://www.flickr.com/photos/brankomaster/6101401428",
+  "creator": "brankomaster",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/872438221c0c3610.jpg",
+  "source": "Open Images V6",
+  "source_id": "872438221c0c3610",
+  "physical_group": "flickr-https://www.flickr.com/people/free-stock/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.139583,
+    0.313889,
+    0.802083,
+    0.919444
+   ],
+   [
+    0.189583,
+    0.011111,
+    0.852083,
+    0.591667
+   ]
+  ],
+  "sha256": "624dae2a709209ffb9269c3c2c0b96d6650c0b62c745faaa1b4b0b5708f587fc",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/872438221c0c3610.jpg",
+  "photo_page": "https://www.flickr.com/photos/free-stock/4791921361",
+  "creator": "Emilian Robert Vicol",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/60860cb2b27ef30a.jpg",
+  "source": "Open Images V6",
+  "source_id": "60860cb2b27ef30a",
+  "physical_group": "flickr-https://www.flickr.com/people/applesnpearsau/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.383125,
+    0.365854,
+    0.616875,
+    0.810507
+   ],
+   [
+    0.6025,
+    0.388368,
+    0.815,
+    0.807692
+   ]
+  ],
+  "sha256": "2e2c970acb15c17355d65e6b0507e5da8f29cc580a5f983a7ad5232d459ab241",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/60860cb2b27ef30a.jpg",
+  "photo_page": "https://www.flickr.com/photos/applesnpearsau/16452215751",
+  "creator": "Apple and Pear Australia Ltd",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/db3e29c916614e26.jpg",
+  "source": "Open Images V6",
+  "source_id": "db3e29c916614e26",
+  "physical_group": "flickr-https://www.flickr.com/people/richardnorth/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.226875,
+    0.060976,
+    0.855625,
+    0.839587
+   ]
+  ],
+  "sha256": "6a323d0540b9df4d76a065d9585ba989bfe7491d17e2fd1a4cf3768b283ba198",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/db3e29c916614e26.jpg",
+  "photo_page": "https://www.flickr.com/photos/richardnorth/7037225197",
+  "creator": "Richard North",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/3a95fe273f81068e.jpg",
+  "source": "Open Images V6",
+  "source_id": "3a95fe273f81068e",
+  "physical_group": "flickr-https://www.flickr.com/people/santaolalla/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.171642,
+    0.227778,
+    0.514925,
+    0.714815
+   ],
+   [
+    0.548507,
+    0.2,
+    0.870647,
+    0.877778
+   ]
+  ],
+  "sha256": "399917c67e4b0e016051f40ff6cd2a99efed6a954542c77d05097b0320d3f0b8",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/3a95fe273f81068e.jpg",
+  "photo_page": "https://www.flickr.com/photos/santaolalla/5355519206",
+  "creator": "David Santaolalla",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/dd85eb4173139de0.jpg",
+  "source": "Open Images V6",
+  "source_id": "dd85eb4173139de0",
+  "physical_group": "flickr-https://www.flickr.com/people/stephaniewatson/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.328125,
+    0.166667,
+    0.754687,
+    0.885417
+   ]
+  ],
+  "sha256": "7920a98f4ae68902a8d10a4b39463c5c9ebb21190ba19c0ecc327c170709c4a6",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/dd85eb4173139de0.jpg",
+  "photo_page": "https://www.flickr.com/photos/stephaniewatson/3983972479",
+  "creator": "Stephanie Watson",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/c0ca35085c7bb284.jpg",
+  "source": "Open Images V6",
+  "source_id": "c0ca35085c7bb284",
+  "physical_group": "flickr-https://www.flickr.com/people/joyosity/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.195,
+    0.07875,
+    0.603333,
+    0.6325
+   ],
+   [
+    0.201667,
+    0.0925,
+    0.598333,
+    0.62375
+   ],
+   [
+    0.305,
+    0.32,
+    0.863333,
+    0.92875
+   ]
+  ],
+  "sha256": "f317574fb7d70c94edc745c97067f4c1ad5f00ee1a3ec93d46f752af6ade241d",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/c0ca35085c7bb284.jpg",
+  "photo_page": "https://www.flickr.com/photos/joyosity/3301011685",
+  "creator": "Joy",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/4608fa54b3abc105.jpg",
+  "source": "Open Images V6",
+  "source_id": "4608fa54b3abc105",
+  "physical_group": "flickr-https://www.flickr.com/people/applesnpearsau/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.586304,
+    0.30625,
+    0.893996,
+    0.569375
+   ]
+  ],
+  "sha256": "0ccf3d85d8dd99e2fa3e532908cbe87d1f2e3df60fc09414f5723d19f50bd70c",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/4608fa54b3abc105.jpg",
+  "photo_page": "https://www.flickr.com/photos/applesnpearsau/16266294338",
+  "creator": "Apple and Pear Australia Ltd",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/dadce8da28945d49.jpg",
+  "source": "Open Images V6",
+  "source_id": "dadce8da28945d49",
+  "physical_group": "flickr-https://www.flickr.com/people/vialbost/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.063125,
+    0.193992,
+    0.581875,
+    0.911765
+   ],
+   [
+    0.41625,
+    0.250313,
+    0.931875,
+    0.956195
+   ]
+  ],
+  "sha256": "8280ab72fbc2a6ffed6e2f69a15155ad77f9948bf18756e300573331e9e78db8",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/dadce8da28945d49.jpg",
+  "photo_page": "https://www.flickr.com/photos/vialbost/8160646731",
+  "creator": "Fr\u00e9d\u00e9rique Voisin-Demery",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/32461ed3188c560f.jpg",
+  "source": "Open Images V6",
+  "source_id": "32461ed3188c560f",
+  "physical_group": "flickr-https://www.flickr.com/people/applesnpearsau/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.155625,
+    0.274875,
+    0.496875,
+    0.798855
+   ],
+   [
+    0.515,
+    0.27917,
+    0.84,
+    0.76378
+   ]
+  ],
+  "sha256": "3d67c5b733394e8c5c5483e635c157d6c604ef284d2a0818d36e62e452422c1d",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/32461ed3188c560f.jpg",
+  "photo_page": "https://www.flickr.com/photos/applesnpearsau/16898576302",
+  "creator": "Apple and Pear Australia Ltd",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/9f0df430e2804de0.jpg",
+  "source": "Open Images V6",
+  "source_id": "9f0df430e2804de0",
+  "physical_group": "flickr-https://www.flickr.com/people/13522070@N06/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.0325,
+    0.372287,
+    0.32125,
+    0.859766
+   ],
+   [
+    0.283125,
+    0.124374,
+    0.56,
+    0.469115
+   ]
+  ],
+  "sha256": "9e00cbb1376992cc06e28a907f78f8c002b8a80801b028e87ea6be14735c88e7",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/9f0df430e2804de0.jpg",
+  "photo_page": "https://www.flickr.com/photos/13522070@N06/5814773450/",
+  "creator": "bogoni",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/oi-general/e430692b942acc66.jpg",
+  "source": "Open Images V6",
+  "source_id": "e430692b942acc66",
+  "physical_group": "flickr-https://www.flickr.com/people/glenbowman/",
+  "category": "General waste",
+  "subtype": "food: Pear",
+  "boxes": [
+   [
+    0.224203,
+    0.21875,
+    0.75985,
+    0.88875
+   ]
+  ],
+  "sha256": "994fcda9c5fc4ad13eb7000dd7b987dcf88c5c93430a0423368013c0f58c6a70",
+  "url": "https://open-images-dataset.s3.amazonaws.com/train/e430692b942acc66.jpg",
+  "photo_page": "https://www.flickr.com/photos/glenbowman/10885194643/",
+  "creator": "Glen Bowman",
+  "license": "https://creativecommons.org/licenses/by/2.0/"
+ }
+]

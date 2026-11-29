@@ -1,0 +1,56 @@
+{
+  "model": "YOLO-E 26s \u00b7 61 waste prompts",
+  "threshold": 0.38,
+  "manifest_sha256": "c04c1cdba46602cedcc58cfddee8caaca347f599954a34dda6d2dce7aa8b15c2",
+  "by_category": {
+    "Can": {
+      "n": 100,
+      "statuses": {
+        "multiple": 10,
+        "single": 87,
+        "none": 3
+      },
+      "fallback": 5,
+      "correct": 71,
+      "wrong": 16,
+      "no_single": 13
+    },
+    "General waste": {
+      "n": 100,
+      "statuses": {
+        "single": 82,
+        "multiple": 6,
+        "none": 12
+      },
+      "fallback": 17,
+      "correct": 58,
+      "wrong": 24,
+      "no_single": 18
+    },
+    "Paper": {
+      "n": 100,
+      "statuses": {
+        "single": 85,
+        "multiple": 13,
+        "none": 2
+      },
+      "fallback": 10,
+      "correct": 51,
+      "wrong": 34,
+      "no_single": 15
+    },
+    "Plastic": {
+      "n": 100,
+      "statuses": {
+        "single": 89,
+        "multiple": 7,
+        "none": 4
+      },
+      "fallback": 9,
+      "correct": 18,
+      "wrong": 71,
+      "no_single": 11
+    }
+  },
+  "model_version": "prompted-yoloe-26s-recyclables-v8-2026-11-28"
+}

@@ -1,0 +1,208 @@
+#selected-bin {
+  --inspector-ink: #f4f5e7;
+  --inspector-muted: #c0cdc0;
+  --inspector-font: "Instrument Sans", "Segoe UI", sans-serif;
+  --inspector-inset: clamp(7px, 3.2cqi, 23px);
+  container-type: inline-size;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--inspector-ink);
+  font-family: var(--inspector-font);
+}
+#selected-bin .bin-hero {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px var(--inspector-inset) 0;
+}
+#selected-bin .hero-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--inspector-muted);
+  font-size: 14px;
+  line-height: 1.4;
+}
+#selected-bin #bin-id { color: #d4e6a1; font-weight: 650; }
+#selected-bin #bin-state::before {
+  content: "";
+  display: inline-block;
+  width: 3px;
+  height: 3px;
+  margin: 0 8px 3px 0;
+  border-radius: 50%;
+  background: #91a184;
+}
+#selected-bin .bin-hero h2 {
+  margin: 7px 0 3px;
+  color: var(--inspector-ink);
+  font: 500 clamp(32px, 8.3cqi, 38px)/1.08 var(--inspector-font);
+  letter-spacing: -.045em;
+}
+#selected-bin .bin-hero p {
+  margin: 0;
+  color: var(--inspector-muted);
+  font-size: 15px;
+  line-height: 1.4;
+}
+#selected-bin .camera-jump {
+  flex: none;
+  color: #d9e7ad;
+  font-size: 14px;
+  text-underline-offset: 4px;
+}
+#selected-bin .camera-jump:hover { text-decoration: underline; }
+#selected-bin .bin-readings { padding-inline: var(--inspector-inset); }
+#selected-bin .capacity { margin: 21px 0 0; }
+#selected-bin .sectionhead h3 {
+  margin: 0;
+  color: var(--inspector-ink);
+  font: 550 clamp(19px, 4.8cqi, 23px)/1.2 var(--inspector-font);
+  letter-spacing: -.035em;
+}
+
+/* One pool of light and one shared plane for the four material portraits. */
+#selected-bin .material-ensemble {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  column-gap: clamp(6px, 2cqi, 14px);
+  align-items: end;
+  justify-items: center;
+  width: 100%;
+  height: clamp(86px, 24cqi, 123px);
+  margin: 1px auto 10px;
+  background:
+    radial-gradient(ellipse 47% 18% at 50% 80%, rgb(136 157 110 / 28%), transparent 100%),
+    radial-gradient(ellipse 46% 45% at 47% 53%, rgb(139 170 119 / 14%), transparent 100%);
+}
+#selected-bin .material-ensemble::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 69% 4% 0;
+  background: radial-gradient(ellipse, rgb(12 28 16 / 45%) 5%, transparent 72%);
+  filter: blur(3px);
+}
+#selected-bin .material-portrait {
+  --tile: 0 0;
+  display: block;
+  position: relative;
+  width: 100%;
+  max-width: 111px;
+  aspect-ratio: 1;
+  flex: none;
+}
+#selected-bin .material-portrait:nth-child(2) { --tile: 100% 0; margin-bottom: 3px; }
+#selected-bin .material-portrait:nth-child(3) { --tile: 0 100%; margin-bottom: 1px; }
+#selected-bin .material-portrait:nth-child(4) { --tile: 100% 100%; }
+#selected-bin .material-portrait::before {
+  content: "";
+  position: absolute;
+  inset: 83% 7% 1%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgb(6 18 11 / 78%), transparent 70%);
+  filter: blur(2px);
+}
+#selected-bin .material-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url(waste-avatars.webp) var(--tile) / 200% 200% no-repeat;
+  filter: drop-shadow(1px 3px 2px rgb(13 27 18 / 28%));
+}
+#selected-bin .compartments {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: clamp(6px, 2cqi, 14px);
+  text-align: center;
+}
+#selected-bin .compartment {
+  --meter-start: #8eab71;
+  --meter-end: #cfdf9d;
+  min-width: 0;
+}
+#selected-bin .compartment:nth-child(2) { --meter-start: #85a68b; --meter-end: #c6d6bb; }
+#selected-bin .compartment:nth-child(3) { --meter-start: #74a388; --meter-end: #a6cfb4; }
+#selected-bin .compartment:nth-child(4) { --meter-start: #aea970; --meter-end: #dec98b; }
+#selected-bin .compartment h4 {
+  margin: 0;
+  font: 600 15px/1.3 var(--inspector-font);
+  letter-spacing: -.015em;
+}
+#selected-bin .space-value {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 1px 5px;
+  margin: 1px 0 0;
+  color: var(--inspector-muted);
+  font-size: 14px;
+  line-height: 1.2;
+}
+#selected-bin .space-value strong {
+  color: var(--inspector-ink);
+  font: 500 clamp(24px, 6.1cqi, 29px)/1.12 var(--inspector-font);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.055em;
+}
+#selected-bin .space-meter {
+  height: 4px;
+  margin-top: 6px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: rgb(169 199 152 / 19%);
+}
+#selected-bin .space-meter > span {
+  display: block;
+  width: var(--available, 0%);
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--meter-start), var(--meter-end));
+}
+#selected-bin .occupied, #selected-bin .hygiene dt {
+  color: var(--inspector-muted);
+  font-size: 14px;
+  line-height: 1.35;
+}
+#selected-bin .occupied { margin: 3px 0 0; font-variant-numeric: tabular-nums; }
+@container (max-width: 410px) {
+  #selected-bin .compartment h4 { display: flex; min-height: 2.6em; align-items: end; justify-content: center; font-size: 14px; }
+  #selected-bin .occupied { font-size: 13px; }
+}
+#selected-bin .hygiene { margin: 22px 0 0; }
+#selected-bin .hygiene-readings {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 9px 0 0;
+}
+#selected-bin .hygiene-readings dd {
+  margin: 3px 0 0;
+  font: 500 clamp(16px, 4.1cqi, 20px)/1.22 var(--inspector-font);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.025em;
+}
+#selected-bin .bin-condition {
+  display: flex;
+  align-items: baseline;
+  gap: 3px 8px;
+  flex-wrap: wrap;
+  margin: 13px 0 0;
+  padding: 0 0 6px;
+  color: var(--inspector-muted);
+  font-size: 14px;
+  line-height: 1.4;
+}
+#selected-bin .bin-condition strong { color: #d0e49c; font-weight: 600; }
+#selected-bin .bin-condition[data-condition="attention"] strong { color: #e6ce96; }
+#selected-bin .bin-condition[data-condition="urgent"] strong { color: #f0ba96; }
+#selected-bin .bin-condition p { flex: 1 1 145px; margin: 0; }

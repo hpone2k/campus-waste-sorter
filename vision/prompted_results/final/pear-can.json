@@ -1,0 +1,15 @@
+{
+  "model": "YOLO-E 26s \u00b7 32 waste prompts",
+  "model_version": "prompted-yoloe-26s-four-v2-2026-11-28",
+  "threshold": 0.38,
+  "manifest_sha256": "bcc4142f25e565a991767102d686d589b9cc746ff86c0b335bf1663aeb6f0ceb",
+  "n": 6,
+  "can_correct_box": 5,
+  "pear_correct_box": 2,
+  "both_correct_boxes_multiple": 2,
+  "both_and_exactly_two": 2,
+  "statuses": {
+    "multiple": 2,
+    "single": 4
+  }
+}

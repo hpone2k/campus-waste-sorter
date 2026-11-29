@@ -1,0 +1,408 @@
+[
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-1366.jpg",
+  "sha256": "1a6dd86ac5a36f7c9952c2280a28168d3dbf2268a4e8615d419572d979e00f7a",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K0957CCDSV204_245.jpg",
+  "physical_group": "JAMSTEC:dive:2K0957",
+  "group": "JAMSTEC:dive:2K0957",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.375,
+    0.4361111111111111,
+    0.44583333333333336,
+    0.6416666666666667
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-003/2K0957CCDSV204_245.jpg",
+  "split": "val",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   212
+  ],
+  "source_file": "images/part-003/2K0957CCDSV204_245.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-1950.jpg",
+  "sha256": "6b52af79835d56f4da0e1e75cfdcbb8a49d88afdfd94d1b624885218dc98d7e8",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K1253CCDDB104_240.jpg",
+  "physical_group": "JAMSTEC:dive:2K1253",
+  "group": "JAMSTEC:dive:2K1253",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.25416666666666665,
+    0.6194444444444445,
+    0.4375,
+    0.8166666666666667
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/2K1253CCDDB104_240.jpg",
+  "split": "train",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   363
+  ],
+  "source_file": "images/part-002/2K1253CCDDB104_240.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-1956.jpg",
+  "sha256": "46ab3289f1fb06f5ef31c14412ed02f13e72064b684f0299dfb241c27e8f2a76",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "2K1255CCDDB109_360.jpg",
+  "physical_group": "JAMSTEC:dive:2K1255",
+  "group": "JAMSTEC:dive:2K1255",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.44583333333333336,
+    0.44166666666666665,
+    0.6145833333333334,
+    0.8222222222222222
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/2K1255CCDDB109_360.jpg",
+  "split": "train",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   369
+  ],
+  "source_file": "images/part-002/2K1255CCDDB109_360.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-6013.jpg",
+  "sha256": "9058dc18d4569c8fe7f260babb079012938ab1b3488078ba41843e8aa17c9494",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K1693C1H-048_31000.jpg",
+  "physical_group": "JAMSTEC:dive:6K1693",
+  "group": "JAMSTEC:dive:6K1693",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.40520833333333334,
+    0.8861111111111111,
+    0.48072916666666665,
+    0.987037037037037
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K1693C1H-048_31000.jpg",
+  "split": "train",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   1948
+  ],
+  "source_file": "images/part-002/6K1693C1H-048_31000.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-6206.jpg",
+  "sha256": "ce4500abe9fa0c214ca5e353aeaf13cbf5f4cc1a6f57b0a047c31c2de159a0ca",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K1697C1H-048_10400.jpg",
+  "physical_group": "JAMSTEC:dive:6K1697",
+  "group": "JAMSTEC:dive:6K1697",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.4421875,
+    0.875,
+    0.484375,
+    0.9277777777777778
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K1697C1H-048_10400.jpg",
+  "split": "train",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   2153
+  ],
+  "source_file": "images/part-002/6K1697C1H-048_10400.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-6276.jpg",
+  "sha256": "b1665bf5ec4634c8f3f82627bcba96edc35c7ab1fc92168c383eaecf06a3adf1",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "6K1735C1H-009_4800.jpg",
+  "physical_group": "JAMSTEC:dive:6K1735",
+  "group": "JAMSTEC:dive:6K1735",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.3776041666666667,
+    0.7398148148148148,
+    0.40729166666666666,
+    0.7694444444444445
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-002/6K1735C1H-009_4800.jpg",
+  "split": "val",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   2260
+  ],
+  "source_file": "images/part-002/6K1735C1H-009_4800.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-9116.jpg",
+  "sha256": "248f3fc0705463f05ef030500d6cde9d842e4866cdb8d13a3b34d292f0066885",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD1311CCDDB405_1130.jpg",
+  "physical_group": "JAMSTEC:dive:HPD1311",
+  "group": "JAMSTEC:dive:HPD1311",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.47291666666666665,
+    0.38055555555555554,
+    0.8541666666666666,
+    0.9694444444444444
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD1311CCDDB405_1130.jpg",
+  "split": "train",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   3781
+  ],
+  "source_file": "images/part-001/HPD1311CCDDB405_1130.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-9245.jpg",
+  "sha256": "1e933ad19fe9e3f4cb6a2e862253d1d2abe6d1a5f0c1ac1c0510cec07538e22a",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD1384C2DB304_360.jpg",
+  "physical_group": "JAMSTEC:dive:HPD1384",
+  "group": "JAMSTEC:dive:HPD1384",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.5729166666666666,
+    0.28888888888888886,
+    0.9770833333333333,
+    0.8111111111111111
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD1384C2DB304_360.jpg",
+  "split": "val",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   3820
+  ],
+  "source_file": "images/part-001/HPD1384C2DB304_360.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-9391.jpg",
+  "sha256": "0fe9da0c100c2d6215d0c381e9a581c7ca4624a758de4089507a90d19cf50dcd",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD1560C1HDF1065_724.jpg",
+  "physical_group": "JAMSTEC:dive:HPD1560",
+  "group": "JAMSTEC:dive:HPD1560",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.13958333333333334,
+    0.25555555555555554,
+    0.48125,
+    0.5444444444444444
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD1560C1HDF1065_724.jpg",
+  "split": "train",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   3865
+  ],
+  "source_file": "images/part-001/HPD1560C1HDF1065_724.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-9712.jpg",
+  "sha256": "8d088dd5d8f4ddf7d482d355e20668c0a12e85fabd01e90b49487b5f534959c1",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD1684C1HDF1049_897.jpg",
+  "physical_group": "JAMSTEC:dive:HPD1684",
+  "group": "JAMSTEC:dive:HPD1684",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.01875,
+    0.21481481481481482,
+    0.22708333333333333,
+    0.42962962962962964
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD1684C1HDF1049_897.jpg",
+  "split": "val",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   3954
+  ],
+  "source_file": "images/part-001/HPD1684C1HDF1049_897.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-9989.jpg",
+  "sha256": "ec179bcac2884b3a9c60e1aebb5605a367fe3033a8170e5b15da0a3f20bc82fb",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD1938C2HDF1023_360.jpg",
+  "physical_group": "JAMSTEC:dive:HPD1938",
+  "group": "JAMSTEC:dive:HPD1938",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.6166666666666667,
+    0.17407407407407408,
+    0.7375,
+    0.3814814814814815
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD1938C2HDF1023_360.jpg",
+  "split": "train",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   4034
+  ],
+  "source_file": "images/part-001/HPD1938C2HDF1023_360.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-10069.jpg",
+  "sha256": "9ca75332d02e1fa207b165b6696c48fb4b46605e34bceaa0644de7c27ee6049b",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD2025C1HDF1034_360.jpg",
+  "physical_group": "JAMSTEC:dive:HPD2025",
+  "group": "JAMSTEC:dive:HPD2025",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.475,
+    0.6481481481481481,
+    0.7270833333333333,
+    0.8851851851851852
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD2025C1HDF1034_360.jpg",
+  "split": "train",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   4064
+  ],
+  "source_file": "images/part-001/HPD2025C1HDF1034_360.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-10342.jpg",
+  "sha256": "7bcd2a5ccf0a05666c0ef15ab0aad3cfbebd8a31a428526203ceb6345edd2d98",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "HPD2246C1H_235170.jpg",
+  "physical_group": "JAMSTEC:dive:HPD2246",
+  "group": "JAMSTEC:dive:HPD2246",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.4609375,
+    0.5731481481481482,
+    0.5994791666666667,
+    0.7268518518518519
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/HPD2246C1H_235170.jpg",
+  "split": "train",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   4218
+  ],
+  "source_file": "images/part-001/HPD2246C1H_235170.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ },
+ {
+  "path": "vision/.runtime/closedset-data/field-cans/jl-11077.jpg",
+  "sha256": "01ae5f46acc57c58f92a7a36a9693b4d983e6e7f860d63a558aaf1fc1adce4aa",
+  "source": "JAMSTEC J-Litter",
+  "source_id": "KAIKO0378TV2SV2011_226.jpg",
+  "physical_group": "JAMSTEC:dive:KAIKO0378",
+  "group": "JAMSTEC:dive:KAIKO0378",
+  "category": "Plastic",
+  "subtype": "submerged discarded plastic bottle",
+  "boxes": [
+   [
+    0.2375,
+    0.8694444444444445,
+    0.41875,
+    0.9888888888888889
+   ]
+  ],
+  "url": "https://huggingface.co/datasets/LianhangZ/J-Litter/resolve/2ad2bdaa094aea00052541612008cc2d30ed5613/images/part-001/KAIKO0378TV2SV2011_226.jpg",
+  "split": "train",
+  "source_label": "plastic-bottle",
+  "annotation_ids": [
+   4562
+  ],
+  "source_file": "images/part-001/KAIKO0378TV2SV2011_226.jpg",
+  "source_page": "https://doi.org/10.17596/0004172",
+  "license": "CC BY-NC-SA 4.0 (COCO images license 0); JAMSTEC data policy",
+  "license_reference": "https://www.jamstec.go.jp/datadoi/doi/10.17596/0004172.html",
+  "box_origin": "Publisher COCO bounding box; visually reviewed"
+ }
+]

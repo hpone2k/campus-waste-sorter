@@ -1,0 +1,248 @@
+[
+  {
+    "source": "Household Objects in Tabletop Scenarios (HOTS)",
+    "source_id": "table_8_top_raw_4",
+    "source_page": "https://github.com/gtziafas/HOTS/tree/c8ddb27143876b805b9b611dde753659de2280be",
+    "archive_url": "https://drive.usercontent.google.com/download?id=1dldyn6CnUe_K-eDqr5lKmcIq1FkAp-Or&export=download&confirm=t",
+    "archive_sha256": "82adc4910a46647931b07d05b828a08b230ab95a19fbeb58ed06031c48d06399",
+    "photo_member": "HOTS_v1/scene/RGB/table_8_top_raw_4.png",
+    "photo_sha256": "c984b3db42d4d8d92ecd5b41890f8f6b364f4d9b57d5a550ef96aa630e2383c3",
+    "annotation_member": "HOTS_v1/scene/ObjectDetection/Annotations/table_8_top_raw_4.xml",
+    "annotation_sha256": "feb71586fa487abd3cd586f3f6aa9634c0ba1ad1f8f729c597db291c84485355",
+    "crop_xyxy": [
+      310,
+      86,
+      361,
+      223
+    ],
+    "size": [
+      51,
+      137
+    ],
+    "expected": {
+      "Can": [
+        0.21568627,
+        0.05109489,
+        0.8627451,
+        0.51094891
+      ],
+      "General waste": [
+        0.1372549,
+        0.68613139,
+        0.84313725,
+        0.94890511
+      ]
+    },
+    "physical_objects": [
+      "can_pepsi",
+      "pear"
+    ],
+    "path": "vision/.runtime/prompted-checks/table_8_top_raw_4-pear-can.png",
+    "sha256": "b8675d8d883656b2d2eaa7e5efec9d230ee4deea42fe1051321e45bbe5b94794"
+  },
+  {
+    "source": "Household Objects in Tabletop Scenarios (HOTS)",
+    "source_id": "table_7_top_raw_6",
+    "source_page": "https://github.com/gtziafas/HOTS/tree/c8ddb27143876b805b9b611dde753659de2280be",
+    "archive_url": "https://drive.usercontent.google.com/download?id=1dldyn6CnUe_K-eDqr5lKmcIq1FkAp-Or&export=download&confirm=t",
+    "archive_sha256": "82adc4910a46647931b07d05b828a08b230ab95a19fbeb58ed06031c48d06399",
+    "photo_member": "HOTS_v1/scene/RGB/table_7_top_raw_6.png",
+    "photo_sha256": "eafa0d85b25785fd00fa897b7702d5163f39ef5eaacb0d75175476d5b2ed1a39",
+    "annotation_member": "HOTS_v1/scene/ObjectDetection/Annotations/table_7_top_raw_6.xml",
+    "annotation_sha256": "d49c839fa278e69e84cf207938fb542b898e658d7676127f3b87999c5a0029ce",
+    "crop_xyxy": [
+      79,
+      61,
+      149,
+      220
+    ],
+    "size": [
+      70,
+      159
+    ],
+    "expected": {
+      "Can": [
+        0.27142857,
+        0.04402516,
+        0.88571429,
+        0.42767296
+      ],
+      "General waste": [
+        0.1,
+        0.72955975,
+        0.9,
+        0.95597484
+      ]
+    },
+    "physical_objects": [
+      "can_coke",
+      "pear"
+    ],
+    "path": "vision/.runtime/prompted-checks/table_7_top_raw_6-pear-can.png",
+    "sha256": "e046ec0d26bfe371719676ed50f608612b75bd3ff075f8324236d7ed8e5cbd6a"
+  },
+  {
+    "source": "Household Objects in Tabletop Scenarios (HOTS)",
+    "source_id": "mix_1_top_raw_16",
+    "source_page": "https://github.com/gtziafas/HOTS/tree/c8ddb27143876b805b9b611dde753659de2280be",
+    "archive_url": "https://drive.usercontent.google.com/download?id=1dldyn6CnUe_K-eDqr5lKmcIq1FkAp-Or&export=download&confirm=t",
+    "archive_sha256": "82adc4910a46647931b07d05b828a08b230ab95a19fbeb58ed06031c48d06399",
+    "photo_member": "HOTS_v1/scene/RGB/mix_1_top_raw_16.png",
+    "photo_sha256": "931394dfb3b402d89792d3cc68a000b12bff464ef623054b9cb53900ab5a376a",
+    "annotation_member": "HOTS_v1/scene/ObjectDetection/Annotations/mix_1_top_raw_16.xml",
+    "annotation_sha256": "205be74ae154c902653fdc422ed541b57b778e71e683467a6ce1e190d6ae39c5",
+    "crop_xyxy": [
+      424,
+      127,
+      537,
+      259
+    ],
+    "size": [
+      113,
+      132
+    ],
+    "expected": {
+      "Can": [
+        0.47787611,
+        0.41666667,
+        0.9380531,
+        0.9469697
+      ],
+      "General waste": [
+        0.0619469,
+        0.0530303,
+        0.53097345,
+        0.3030303
+      ]
+    },
+    "physical_objects": [
+      "can_cassis",
+      "pear"
+    ],
+    "path": "vision/.runtime/prompted-checks/mix_1_top_raw_16-pear-can.png",
+    "sha256": "0cab4f36913a8f605616143027f1ac2424af46fadb9120dd096d930111ab89ad"
+  },
+  {
+    "source": "Household Objects in Tabletop Scenarios (HOTS)",
+    "source_id": "table_8_top_raw_8",
+    "source_page": "https://github.com/gtziafas/HOTS/tree/c8ddb27143876b805b9b611dde753659de2280be",
+    "archive_url": "https://drive.usercontent.google.com/download?id=1dldyn6CnUe_K-eDqr5lKmcIq1FkAp-Or&export=download&confirm=t",
+    "archive_sha256": "82adc4910a46647931b07d05b828a08b230ab95a19fbeb58ed06031c48d06399",
+    "photo_member": "HOTS_v1/scene/RGB/table_8_top_raw_8.png",
+    "photo_sha256": "c67e57670dc71d0c73725430bed9e50e23ab5306f78f5f411967f5699e0fcac9",
+    "annotation_member": "HOTS_v1/scene/ObjectDetection/Annotations/table_8_top_raw_8.xml",
+    "annotation_sha256": "21184f54337947be2b44e13b820bc1821e6c34ea0bb6bee8850ede4cc3faf62e",
+    "crop_xyxy": [
+      177,
+      52,
+      247,
+      201
+    ],
+    "size": [
+      70,
+      149
+    ],
+    "expected": {
+      "Can": [
+        0.25714286,
+        0.5033557,
+        0.9,
+        0.95302013
+      ],
+      "General waste": [
+        0.1,
+        0.04697987,
+        0.52857143,
+        0.27516779
+      ]
+    },
+    "physical_objects": [
+      "can_cassis",
+      "pear"
+    ],
+    "path": "vision/.runtime/prompted-checks/table_8_top_raw_8-pear-can.png",
+    "sha256": "1a28288cf710053ec209b194479b526c7b0b1ec8d861ded1f018ada1ed04df6e"
+  },
+  {
+    "source": "Household Objects in Tabletop Scenarios (HOTS)",
+    "source_id": "mix_1_top_raw_7",
+    "source_page": "https://github.com/gtziafas/HOTS/tree/c8ddb27143876b805b9b611dde753659de2280be",
+    "archive_url": "https://drive.usercontent.google.com/download?id=1dldyn6CnUe_K-eDqr5lKmcIq1FkAp-Or&export=download&confirm=t",
+    "archive_sha256": "82adc4910a46647931b07d05b828a08b230ab95a19fbeb58ed06031c48d06399",
+    "photo_member": "HOTS_v1/scene/RGB/mix_1_top_raw_7.png",
+    "photo_sha256": "c3a520ce3cd5ae9d54b0387c213f7dfad2a991d86efe87179c28814655eb3d81",
+    "annotation_member": "HOTS_v1/scene/ObjectDetection/Annotations/mix_1_top_raw_7.xml",
+    "annotation_sha256": "4580cbf9961fdf39b75902e3237806debfa0d2a8f1124fd1bcfad126916ea023",
+    "crop_xyxy": [
+      287,
+      70,
+      380,
+      193
+    ],
+    "size": [
+      93,
+      123
+    ],
+    "expected": {
+      "Can": [
+        0.07526882,
+        0.40650407,
+        0.49462366,
+        0.94308943
+      ],
+      "General waste": [
+        0.55913978,
+        0.05691057,
+        0.92473118,
+        0.31707317
+      ]
+    },
+    "physical_objects": [
+      "can_jumbo",
+      "pear"
+    ],
+    "path": "vision/.runtime/prompted-checks/mix_1_top_raw_7-pear-can.png",
+    "sha256": "90631b18bc0a25a9e1be52ae5c0031fd712ba4cf9255a87310582a82057273ae"
+  },
+  {
+    "source": "Household Objects in Tabletop Scenarios (HOTS)",
+    "source_id": "table_7_top_raw_9",
+    "source_page": "https://github.com/gtziafas/HOTS/tree/c8ddb27143876b805b9b611dde753659de2280be",
+    "archive_url": "https://drive.usercontent.google.com/download?id=1dldyn6CnUe_K-eDqr5lKmcIq1FkAp-Or&export=download&confirm=t",
+    "archive_sha256": "82adc4910a46647931b07d05b828a08b230ab95a19fbeb58ed06031c48d06399",
+    "photo_member": "HOTS_v1/scene/RGB/table_7_top_raw_9.png",
+    "photo_sha256": "e8fb0278eff9ae578df62a7929f73a23c9971e764fc61ed02de8ab422d43a8ea",
+    "annotation_member": "HOTS_v1/scene/ObjectDetection/Annotations/table_7_top_raw_9.xml",
+    "annotation_sha256": "ec7c17a32bd26bcc21f4885da9e8ed1fa9d247f4d514f03de58f51c311d65d90",
+    "crop_xyxy": [
+      244,
+      223,
+      493,
+      382
+    ],
+    "size": [
+      249,
+      159
+    ],
+    "expected": {
+      "Can": [
+        0.02811245,
+        0.49056604,
+        0.21285141,
+        0.95597484
+      ],
+      "General waste": [
+        0.73895582,
+        0.04402516,
+        0.97188755,
+        0.28930818
+      ]
+    },
+    "physical_objects": [
+      "can_fanta",
+      "pear"
+    ],
+    "path": "vision/.runtime/prompted-checks/table_7_top_raw_9-pear-can.png",
+    "sha256": "da282749c49b6a4c71e7624363f2cd6fab6b4bca6362a751ae1ab93c30ef6671"
+  }
+]

@@ -1,0 +1,43 @@
+The drink can, newspaper, crushed paper and plastic bottle photographs come from
+TrashNet by Gary Thung and Mindy Yang. The original files are metal7.jpg,
+paper1.jpg, paper123.jpg and plastic7.jpg in dataset-resized. The original license is
+in TRASHNET-LICENSE.txt.
+https://github.com/garythung/trashnet
+
+Discarded orange peel is cropped from 000054.JPG by pedro proenza, via the
+TACO dataset (image 924). Cropped and re-encoded for this dashboard.
+Creative Commons Attribution 2.0 Generic.
+https://www.flickr.com/photos/161647545@N08/47066650354/
+https://creativecommons.org/licenses/by/2.0/
+
+Banana-Single.jpg by Evan-Amos. Resized and re-encoded for the dashboard.
+This version is available under the same Creative Commons Attribution-ShareAlike
+3.0 Unported license.
+https://commons.wikimedia.org/wiki/File:Banana-Single.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Dashboard illustrations
+
+forest-canopy.webp was created for the forest-green masthead with the built-in ImageGen tool.
+
+Forest canopy generation prompt
+
+Create a cinematic ultra-wide environmental photograph for a refined botanical web masthead. Wide landscape about 3:1. A real Southeast Asian campus woodland botanical garden at first light. The right two thirds carry detailed graceful fern fronds and sunlit translucent leaves above a winding stone walking path, tall trunks at right, shafts of pale citrine/golden light piercing soft dawn mist diagonally from the upper right toward the center. Layered authentic rainforest canopy and fern silhouettes, realistic and inviting, natural magazine art direction, deep depth with one beautiful focal area. The left third is quiet dark forest shadow (pine #1d3424, olive #2f4026), delicately textured, so a designer can overlay text. Right is richly luminous moss #657b54, silver sage #86aa6e, fresh leaf-lime #a2b767 and pale gold-green #bfd283. Leaflets along the top and far-right frame the light. A few very small white-gold motes in the air. Keep all important detail around the middle of the image vertically as the image will be cropped into a shallow panoramic banner. Light falls on leaves and path in organically irregular patches, no concentric circles, no exaggerated lens flares, no fantasy people or animals, no text, signs, lettering, graphic design or border. Make it feel like a still from a natural history documentary with the luminosity of an old botanical print.
+
+campus-dusk.webp and waste-avatars.webp are original illustrations made for
+this campus scenario with the built-in ImageGen tool. The atlas depicts an
+imaginary campus. Buildings and paths are part of the illustration. Bin
+markers, status badges and place names are rendered by the dashboard.
+
+Campus atlas generation prompt
+
+Generate a high-end architectural campus atlas base map, an ultra-wide landscape composition with approximate 2:1 aspect ratio. It will occupy 900x450 in a dark-themed real dashboard and twenty interactive map markers are overlaid separately. Draw no text, signs, route numbers, pins, logos, UI, legend or lettering anywhere. Fill the full bleed orthographic aerial plan, geographic and plausible, with a very slight architectural axonometric projection looking down from high altitude; no skyline or perspective horizon. Overall a meticulously built architecture competition presentation model after blue hour, art directed like an actual city wayfinding plan. Palette: rich ink and petroleum-blue shadows, a clear deep turquoise lake, desaturated periwinkle/slate slate roofs, illuminated warm ivory and antique brass window slits and walkway edges. Preserve clear midtones on paths and buildings. Make the thoughtfully designed paths and roof silhouettes visually legible in a small web map, no hazy bloom, cyberpunk neon, purple photographic color wash or busy high-frequency textures. Map extent: a broad modern university, the library (distinctive split-level academic building at x20% y28%), engineering buildings with skylights at x49% y26%, unmistakable athletic running track and green playing field upper right x82% y25%, irregular natural turquoise pond x20% y51% with an arching footbridge near its southeast bank x30% y53%, sculptural cafeteria with curved canopy courtyard just left of centre at x45% y55%, round auditorium toward x68% y62%, south central landscaped gardens and curving walking paths at x48% y75%, student centre x17% y77%, southern gate x57% y90%. Connect clusters with tastefully curved walkways and streets, subdued planted strips, mature irregular trees. Precise fine white linework and varied building footprints, pools of soft evening light at entrances and paths. Edge-to-edge campus with one crisp continuous composition. Balance generous negative space, rich color and intricately crafted areas. The final art is a spatial base layer, not a web mockup.
+
+Material avatar generation prompt
+
+Generate ONE square transparent 2×2 sprite sheet for a sophisticated campus waste-sorting dashboard. Four separate original miniature material characters, photographed like a tactile limited-edition industrial designer's object collection. In the exact center of each of four equal quadrants arrange one compact freestanding object: TOP LEFT a tidy folded ivory paper-sheet stack, curved upper flap, subtle lavender edge shadow and two tiny navy raised-dot eyes; TOP RIGHT a partly crumpled brushed aluminum soda can, unmistakable open ring-pull top and strong soft folds, a tiny indigo/deep-purple side accent and two tiny dot eyes; BOTTOM LEFT a slightly squashed translucent ice-cyan ribbed PET drink bottle, indigo screw cap, two small pin-dot eyes; BOTTOM RIGHT a gently curled tangerine peel forming a low, naturally coiled orange rind spiral with visible pale pith and two small dot eyes on the orange surface. Expressive via the material shape itself. All four appear part of the same commissioned collectible family. Eye-level slightly elevated consistent three-quarter view, realistic paper grain, brushed metal speculars, delicate optically clear plastic and dimpled citrus skin. Broad softbox light upper left, crisp sculptural silhouettes, strong material contrast at just 50 pixels. Muted warm-white, old silver/lilac, ice-blue and copper-orange. Absolutely transparent background through all empty areas, no shadows on a ground plane, no boxes/tiles, no platforms, grid lines, outlines, words, lettering, brands, arms or legs. Equal optical mass and scale, each subject fully contained within the inner 75% of its quadrant, generous clear gutters in the center and edges. Produce just the single 4-character square sheet.
+
+campus-collection.webp was generated for this dashboard with OpenAI ImageGen.
+It depicts a fictional university walkway and four green wheeled bins.
+Generation prompt
+Wide cinematic editorial environmental photograph for the masthead of a campus waste-operations website. Landscape panorama, intended 3:1 crop. An ordinary, beautifully maintained present-day university pedestrian walkway after an early morning rain, matte brick and concrete academic building, glass windows with quiet reflections, planted grasses, shade trees and a concrete seat wall. The protagonists are four clearly recognizable medium-size municipal wheeled waste bins with closed hinged lids and slightly different muted green colors, carefully lined up with a little real space between them along the walkway. Their group is center-right (roughly 55–79% across the frame), standing on the same plane, seen from a low, slightly oblique pedestrian's eye level. Give the bins convincing clean rubber wheels, molded handles, lid rims catching directional light, minor normal scuffs, no labels or symbols. Frame from a moderate distance so all four complete silhouettes occupy the middle vertical band, approximately 37–70% of the height, with landscape above and pavement below for flexible ultra-wide crop. The left third is quietly, naturally shaded by trees, with low-detail planting, no subject or contrast competing with overlaid text. Soft dappled morning sun falling across bins and paving; warm highlights, restrained forest-green and sage palette, natural dynamic range. High-end architectural documentary photography shot on a real 35mm lens; grounded, contemporary, unposed, unglamorous, gently textured, sharp where it counts. Edge-to-edge photographic image only. No people, text, legible lettering, logos, recycling symbols, graffiti, watermarks, signage, dustbins on left, sci-fi design, fantastical scenery, illustration, heavy artificial vignette or graphic overlay.

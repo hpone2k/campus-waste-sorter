@@ -1,0 +1,131 @@
+{
+ "min_confidence": 0.38,
+ "checks": [
+  {
+   "id": "hand-1",
+   "status": "none",
+   "wait_s": 0.282,
+   "model": "YOLO-E 26s \u00b7 32 waste prompts",
+   "version": "prompted-yoloe-26s-four-2026-11-28",
+   "detects": [],
+   "threshold": {
+    "Plastic": 0.38,
+    "Paper": 0.38,
+    "Can": 0.38,
+    "General waste": 0.38
+   },
+   "message": null,
+   "sha256": "7a06ab68ddc35cb3d6362ffc18393e69645ac555e9810510fe231d6a44dc14e2",
+   "url": "https://commons.wikimedia.org/wiki/File:Human_hand.jpg",
+   "publisher": "Wikimedia Commons",
+   "author": "FrognerSvart",
+   "license": "CC0"
+  },
+  {
+   "id": "hand-2",
+   "status": "single",
+   "wait_s": 0.312,
+   "model": "YOLO-E 26s \u00b7 32 waste prompts",
+   "version": "prompted-yoloe-26s-four-2026-11-28",
+   "detects": [
+    {
+     "label": "General waste",
+     "category": "General waste",
+     "confidence": 0.22076739370822906,
+     "model_category": "General waste",
+     "model_confidence": 0.22076739370822906,
+     "routing_reason": "below_threshold",
+     "box": [
+      0.00097,
+      0.76911,
+      0.17083,
+      0.94574
+     ]
+    }
+   ],
+   "threshold": {
+    "Plastic": 0.38,
+    "Paper": 0.38,
+    "Can": 0.38,
+    "General waste": 0.38
+   },
+   "message": null,
+   "sha256": "e53df0d83a9d8c69f10f562915e49701cde26b28a572b14ccd76f2f3ed2326d5",
+   "url": "https://commons.wikimedia.org/wiki/File:Humans_Hand.jpg",
+   "publisher": "Wikimedia Commons",
+   "author": "Jkkklll m",
+   "license": "CC0"
+  },
+  {
+   "id": "solid-gray",
+   "status": "none",
+   "wait_s": 0.281,
+   "model": "YOLO-E 26s \u00b7 32 waste prompts",
+   "version": "prompted-yoloe-26s-four-2026-11-28",
+   "detects": [],
+   "threshold": {
+    "Plastic": 0.38,
+    "Paper": 0.38,
+    "Can": 0.38,
+    "General waste": 0.38
+   },
+   "message": null,
+   "sha256": "634e1d3beafc90f8cb9b7f50964490398224aaf72676b8af6ec447284754181d",
+   "publisher": "locally generated uniform baseline"
+  },
+  {
+   "id": "solid-white",
+   "status": "none",
+   "wait_s": 0.297,
+   "model": "YOLO-E 26s \u00b7 32 waste prompts",
+   "version": "prompted-yoloe-26s-four-2026-11-28",
+   "detects": [],
+   "threshold": {
+    "Plastic": 0.38,
+    "Paper": 0.38,
+    "Can": 0.38,
+    "General waste": 0.38
+   },
+   "message": null,
+   "sha256": "7f457b22d3cc8f98b5572db4a41e299cd204712fe9b1d22feda2518f56f4a50c",
+   "publisher": "locally generated uniform baseline"
+  },
+  {
+   "id": "solid-black",
+   "status": "none",
+   "wait_s": 0.36,
+   "model": "YOLO-E 26s \u00b7 32 waste prompts",
+   "version": "prompted-yoloe-26s-four-2026-11-28",
+   "detects": [],
+   "threshold": {
+    "Plastic": 0.38,
+    "Paper": 0.38,
+    "Can": 0.38,
+    "General waste": 0.38
+   },
+   "message": null,
+   "sha256": "e70a6c0d66edb41a9996b228cdaa46276b8b6da93b7a8d5b93abe5aaa3faadb3",
+   "publisher": "locally generated uniform baseline"
+  },
+  {
+   "id": "person-empty-hands",
+   "status": "none",
+   "wait_s": 0.453,
+   "model": "YOLO-E 26s \u00b7 32 waste prompts",
+   "version": "prompted-yoloe-26s-four-2026-11-28",
+   "detects": [],
+   "threshold": {
+    "Plastic": 0.38,
+    "Paper": 0.38,
+    "Can": 0.38,
+    "General waste": 0.38
+   },
+   "message": null,
+   "sha256": "1accdf974539229db974657e5f3855803ed99c842885e91962962aa79fbd0066",
+   "url": "https://commons.wikimedia.org/wiki/File:Samo_Rera_-_Egyptian_Filmmaker_-_Portrait_2026.jpg",
+   "publisher": "Wikimedia Commons",
+   "author": "Samehsamo111",
+   "license": "CC BY 4.0"
+  }
+ ]
+}

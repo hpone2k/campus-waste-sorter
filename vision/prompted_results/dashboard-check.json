@@ -1,0 +1,278 @@
+{
+  "02-A15p1.jpg": [
+    {
+      "model": "YOLO-E 26s \u00b7 32 waste prompts",
+      "model_version": "prompted-yoloe-26s-four-2026-11-28",
+      "sent": {
+        "Paper": 0.38,
+        "Can": 0.38,
+        "Plastic": 0.38,
+        "General waste": 0.38
+      },
+      "echo": {
+        "Plastic": 0.38,
+        "Paper": 0.38,
+        "Can": 0.38,
+        "General waste": 0.38
+      },
+      "response_status": "multiple",
+      "detections": [
+        {
+          "label": "Can",
+          "category": "Can",
+          "confidence": 0.4344027042388916,
+          "model_category": "Can",
+          "model_confidence": 0.4344027042388916,
+          "routing_reason": "classified",
+          "box": [
+            0.16069,
+            0,
+            1,
+            0.67383
+          ],
+          "matched_prompt": "opened food can"
+        },
+        {
+          "label": "Paper",
+          "category": "Paper",
+          "confidence": 0.5470070838928223,
+          "model_category": "Paper",
+          "model_confidence": 0.5470070838928223,
+          "routing_reason": "classified",
+          "box": [
+            0.1647,
+            0.22556,
+            0.69092,
+            0.67379
+          ],
+          "matched_prompt": "flattened cardboard box"
+        },
+        {
+          "label": "General waste",
+          "category": "General waste",
+          "confidence": 0,
+          "model_category": "Plastic",
+          "model_confidence": 0.23095619678497314,
+          "routing_reason": "ambiguous",
+          "box": [
+            0.23387,
+            0.5241,
+            0.56322,
+            0.65817
+          ]
+        },
+        {
+          "label": "General waste",
+          "category": "General waste",
+          "confidence": 0,
+          "model_category": "Can",
+          "model_confidence": 0.1935582011938095,
+          "routing_reason": "below_threshold",
+          "box": [
+            0.5256,
+            0.97333,
+            0.64908,
+            0.9998
+          ]
+        },
+        {
+          "label": "General waste",
+          "category": "General waste",
+          "confidence": 0,
+          "model_category": "Can",
+          "model_confidence": 0.33490291237831116,
+          "routing_reason": "below_threshold",
+          "box": [
+            0.71386,
+            0.33949,
+            0.97181,
+            0.47042
+          ]
+        }
+      ],
+      "screen": {
+        "item": "Multiple items",
+        "route": "\u2014",
+        "confidence": "\u2014",
+        "status": "Multiple items in view. Place one item in front of the camera."
+      }
+    },
+    {
+      "model": "YOLO-E 26s \u00b7 32 waste prompts",
+      "model_version": "prompted-yoloe-26s-four-2026-11-28",
+      "sent": {
+        "Paper": 0.38,
+        "Can": 1,
+        "Plastic": 0.38,
+        "General waste": 0.38
+      },
+      "echo": {
+        "Plastic": 0.38,
+        "Paper": 0.38,
+        "Can": 1,
+        "General waste": 0.38
+      },
+      "response_status": "multiple",
+      "detections": [
+        {
+          "label": "General waste",
+          "category": "General waste",
+          "confidence": 0,
+          "model_category": "Can",
+          "model_confidence": 0.4344027042388916,
+          "routing_reason": "below_threshold",
+          "box": [
+            0.16069,
+            0,
+            1,
+            0.67383
+          ]
+        },
+        {
+          "label": "Paper",
+          "category": "Paper",
+          "confidence": 0.5470070838928223,
+          "model_category": "Paper",
+          "model_confidence": 0.5470070838928223,
+          "routing_reason": "classified",
+          "box": [
+            0.1647,
+            0.22556,
+            0.69092,
+            0.67379
+          ],
+          "matched_prompt": "flattened cardboard box"
+        },
+        {
+          "label": "General waste",
+          "category": "General waste",
+          "confidence": 0,
+          "model_category": "Plastic",
+          "model_confidence": 0.23095619678497314,
+          "routing_reason": "ambiguous",
+          "box": [
+            0.23387,
+            0.5241,
+            0.56322,
+            0.65817
+          ]
+        },
+        {
+          "label": "General waste",
+          "category": "General waste",
+          "confidence": 0,
+          "model_category": "Can",
+          "model_confidence": 0.1935582011938095,
+          "routing_reason": "below_threshold",
+          "box": [
+            0.5256,
+            0.97333,
+            0.64908,
+            0.9998
+          ]
+        },
+        {
+          "label": "General waste",
+          "category": "General waste",
+          "confidence": 0,
+          "model_category": "Can",
+          "model_confidence": 0.33490291237831116,
+          "routing_reason": "below_threshold",
+          "box": [
+            0.71386,
+            0.33949,
+            0.97181,
+            0.47042
+          ]
+        }
+      ],
+      "screen": {
+        "item": "Multiple items",
+        "route": "\u2014",
+        "confidence": "\u2014",
+        "status": "Multiple items in view. Place one item in front of the camera."
+      }
+    }
+  ],
+  "03-A15p2.jpg": [
+    {
+      "model": "YOLO-E 26s \u00b7 32 waste prompts",
+      "model_version": "prompted-yoloe-26s-four-2026-11-28",
+      "sent": {
+        "Paper": 0.38,
+        "Can": 0.38,
+        "Plastic": 0.38,
+        "General waste": 0.38
+      },
+      "echo": {
+        "Plastic": 0.38,
+        "Paper": 0.38,
+        "Can": 0.38,
+        "General waste": 0.38
+      },
+      "response_status": "single",
+      "detections": [
+        {
+          "label": "Can",
+          "category": "Can",
+          "confidence": 0.6371738910675049,
+          "model_category": "Can",
+          "model_confidence": 0.6371738910675049,
+          "routing_reason": "classified",
+          "box": [
+            0.17265,
+            0.14488,
+            0.81617,
+            0.71844
+          ],
+          "matched_prompt": "aluminum drink can"
+        }
+      ],
+      "screen": {
+        "item": "Aluminum drink can",
+        "route": "Can",
+        "confidence": "64%",
+        "status": "Photo analyzed."
+      }
+    },
+    {
+      "model": "YOLO-E 26s \u00b7 32 waste prompts",
+      "model_version": "prompted-yoloe-26s-four-2026-11-28",
+      "sent": {
+        "Paper": 0.38,
+        "Can": 1,
+        "Plastic": 0.38,
+        "General waste": 0.38
+      },
+      "echo": {
+        "Plastic": 0.38,
+        "Paper": 0.38,
+        "Can": 1,
+        "General waste": 0.38
+      },
+      "response_status": "single",
+      "detections": [
+        {
+          "label": "General waste",
+          "category": "General waste",
+          "confidence": 0,
+          "model_category": "Can",
+          "model_confidence": 0.6371738910675049,
+          "routing_reason": "below_threshold",
+          "box": [
+            0.17265,
+            0.14488,
+            0.81617,
+            0.71844
+          ]
+        }
+      ],
+      "screen": {
+        "item": "General waste",
+        "route": "General waste",
+        "confidence": "Fallback",
+        "status": "Can scored 63.72%, below its selected minimum. Routed to General waste."
+      }
+    }
+  ]
+}

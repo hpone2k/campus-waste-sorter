@@ -1,0 +1,338 @@
+{
+  "strict_128": {
+    "n": 128,
+    "v1": {
+      "correct": 85,
+      "wrong": 10,
+      "no_single": 33
+    },
+    "v2": {
+      "correct": 85,
+      "wrong": 10,
+      "no_single": 33
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 85,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 10,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 33
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  },
+  "sensitivity_125": {
+    "n": 125,
+    "v1": {
+      "correct": 82,
+      "wrong": 10,
+      "no_single": 33
+    },
+    "v2": {
+      "correct": 82,
+      "wrong": 10,
+      "no_single": 33
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 82,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 10,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 33
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  },
+  "items_one": {
+    "n": 63,
+    "v1": {
+      "correct": 48,
+      "wrong": 7,
+      "no_single": 8
+    },
+    "v2": {
+      "correct": 48,
+      "wrong": 7,
+      "no_single": 8
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 48,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 7,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 8
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  },
+  "items_multiple": {
+    "n": 58,
+    "v1": {
+      "correct": 32,
+      "wrong": 3,
+      "no_single": 23
+    },
+    "v2": {
+      "correct": 32,
+      "wrong": 3,
+      "no_single": 23
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 32,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 3,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 23
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  },
+  "items_unclear": {
+    "n": 7,
+    "v1": {
+      "correct": 5,
+      "wrong": 0,
+      "no_single": 2
+    },
+    "v2": {
+      "correct": 5,
+      "wrong": 0,
+      "no_single": 2
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 5,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 2
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  },
+  "setting_field": {
+    "n": 67,
+    "v1": {
+      "correct": 45,
+      "wrong": 2,
+      "no_single": 20
+    },
+    "v2": {
+      "correct": 45,
+      "wrong": 2,
+      "no_single": 20
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 45,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 2,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 20
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  },
+  "setting_tabletop": {
+    "n": 46,
+    "v1": {
+      "correct": 29,
+      "wrong": 5,
+      "no_single": 12
+    },
+    "v2": {
+      "correct": 29,
+      "wrong": 5,
+      "no_single": 12
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 29,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 5,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 12
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  },
+  "setting_isolated": {
+    "n": 15,
+    "v1": {
+      "correct": 11,
+      "wrong": 3,
+      "no_single": 1
+    },
+    "v2": {
+      "correct": 11,
+      "wrong": 3,
+      "no_single": 1
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 11,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 3,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 1
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  },
+  "Paper": {
+    "n": 32,
+    "v1": {
+      "correct": 28,
+      "wrong": 2,
+      "no_single": 2
+    },
+    "v2": {
+      "correct": 28,
+      "wrong": 2,
+      "no_single": 2
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 28,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 2,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 2
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  },
+  "Can": {
+    "n": 32,
+    "v1": {
+      "correct": 13,
+      "wrong": 3,
+      "no_single": 16
+    },
+    "v2": {
+      "correct": 13,
+      "wrong": 3,
+      "no_single": 16
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 13,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 3,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 16
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  },
+  "Plastic": {
+    "n": 32,
+    "v1": {
+      "correct": 21,
+      "wrong": 5,
+      "no_single": 6
+    },
+    "v2": {
+      "correct": 21,
+      "wrong": 5,
+      "no_single": 6
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 21,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 5,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 6
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  },
+  "General waste": {
+    "n": 32,
+    "v1": {
+      "correct": 23,
+      "wrong": 0,
+      "no_single": 9
+    },
+    "v2": {
+      "correct": 23,
+      "wrong": 0,
+      "no_single": 9
+    },
+    "gained_correct": 0,
+    "lost_correct": 0,
+    "net_correct": 0,
+    "transitions": {
+      "correct_to_correct": 23,
+      "correct_to_wrong": 0,
+      "correct_to_no_single": 0,
+      "wrong_to_correct": 0,
+      "wrong_to_wrong": 0,
+      "wrong_to_no_single": 0,
+      "no_single_to_correct": 0,
+      "no_single_to_wrong": 0,
+      "no_single_to_no_single": 9
+    },
+    "two_sided_exact_mcnemar_p_correct_vs_other": 1
+  }
+}

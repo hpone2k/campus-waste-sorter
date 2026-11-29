@@ -1,0 +1,975 @@
+{
+  "model_version": "prompted-yoloe-26s-materials-v11-2026-11-29",
+  "baseline": "prompted-yoloe-26s-materials-v10-2026-11-28",
+  "category_threshold": 0.38,
+  "method": "Paired production detector replay on identical decoded RGB pixels and shared native model observations; no new fitting or checkpoint.",
+  "benchmark_reference_csv": "balanced.csv",
+  "benchmark_reference_csv_sha256": "266520c65ab3b712acdfb36c482f9aad654bdf164d962e69bb3856b39254d931",
+  "benchmark_by_category": {
+    "Paper": {
+      "n": 100,
+      "v10": 50,
+      "v11": 50,
+      "changed": 0,
+      "archived_category_mismatch": 0
+    },
+    "Metal": {
+      "n": 100,
+      "v10": 68,
+      "v11": 68,
+      "changed": 0,
+      "archived_category_mismatch": 0
+    },
+    "Plastic": {
+      "n": 100,
+      "v10": 30,
+      "v11": 30,
+      "changed": 0,
+      "archived_category_mismatch": 0
+    },
+    "General waste": {
+      "n": 100,
+      "v10": 58,
+      "v11": 58,
+      "changed": 0,
+      "archived_category_mismatch": 0
+    }
+  },
+  "examples": [
+    {
+      "group": "website",
+      "photo": "plastic-bottle.jpg",
+      "sha256": "da60dcee4982606118f20c988e3740daa3e23feb4335a37a5fc3aa9e16d10f66",
+      "rotation_quarters_ccw": 0,
+      "expected": "Plastic",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.6804715394973755,
+            "matched_prompt": "crushed drink can",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.5480740070343018,
+            "matched_prompt": "clear PET soda bottle",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "plastic-bottle.jpg",
+      "sha256": "da60dcee4982606118f20c988e3740daa3e23feb4335a37a5fc3aa9e16d10f66",
+      "rotation_quarters_ccw": 1,
+      "expected": "Plastic",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.6799452304840088,
+            "matched_prompt": "crushed drink can",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.5480740070343018,
+            "matched_prompt": "clear PET soda bottle",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "plastic-bottle.jpg",
+      "sha256": "da60dcee4982606118f20c988e3740daa3e23feb4335a37a5fc3aa9e16d10f66",
+      "rotation_quarters_ccw": 2,
+      "expected": "Plastic",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.6799452304840088,
+            "matched_prompt": "crushed drink can",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.5480740070343018,
+            "matched_prompt": "clear PET soda bottle",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "plastic-bottle.jpg",
+      "sha256": "da60dcee4982606118f20c988e3740daa3e23feb4335a37a5fc3aa9e16d10f66",
+      "rotation_quarters_ccw": 3,
+      "expected": "Plastic",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.6799452304840088,
+            "matched_prompt": "crushed drink can",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.5476162433624268,
+            "matched_prompt": "clear PET soda bottle",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "orange-peel.jpg",
+      "sha256": "b81f7d28bc6564c96ddc9e63ac2d4d4f5deb96a09ae480d40daa5f11b7f99558",
+      "rotation_quarters_ccw": 0,
+      "expected": "General waste",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.39988237619400024,
+            "matched_prompt": "orange peel",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.39988237619400024,
+            "matched_prompt": "orange peel",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "orange-peel.jpg",
+      "sha256": "b81f7d28bc6564c96ddc9e63ac2d4d4f5deb96a09ae480d40daa5f11b7f99558",
+      "rotation_quarters_ccw": 1,
+      "expected": "General waste",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.39988237619400024,
+            "matched_prompt": "orange peel",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.39988237619400024,
+            "matched_prompt": "orange peel",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "orange-peel.jpg",
+      "sha256": "b81f7d28bc6564c96ddc9e63ac2d4d4f5deb96a09ae480d40daa5f11b7f99558",
+      "rotation_quarters_ccw": 2,
+      "expected": "General waste",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.39950478076934814,
+            "matched_prompt": "orange peel",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.39950478076934814,
+            "matched_prompt": "orange peel",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "orange-peel.jpg",
+      "sha256": "b81f7d28bc6564c96ddc9e63ac2d4d4f5deb96a09ae480d40daa5f11b7f99558",
+      "rotation_quarters_ccw": 3,
+      "expected": "General waste",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.39988237619400024,
+            "matched_prompt": "orange peel",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.39988237619400024,
+            "matched_prompt": "orange peel",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "newspaper.jpg",
+      "sha256": "25063c2320fd0fff4dc04317a7627418695c9970618a48073bb79cb3e542859c",
+      "rotation_quarters_ccw": 0,
+      "expected": "Paper",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.4647376835346222,
+            "matched_prompt": "printed office paper",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.4647376835346222,
+            "matched_prompt": "printed office paper",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "newspaper.jpg",
+      "sha256": "25063c2320fd0fff4dc04317a7627418695c9970618a48073bb79cb3e542859c",
+      "rotation_quarters_ccw": 1,
+      "expected": "Paper",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.464824914932251,
+            "matched_prompt": "printed office paper",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.464824914932251,
+            "matched_prompt": "printed office paper",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "newspaper.jpg",
+      "sha256": "25063c2320fd0fff4dc04317a7627418695c9970618a48073bb79cb3e542859c",
+      "rotation_quarters_ccw": 2,
+      "expected": "Paper",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.464824914932251,
+            "matched_prompt": "printed office paper",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.464824914932251,
+            "matched_prompt": "printed office paper",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "newspaper.jpg",
+      "sha256": "25063c2320fd0fff4dc04317a7627418695c9970618a48073bb79cb3e542859c",
+      "rotation_quarters_ccw": 3,
+      "expected": "Paper",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.464824914932251,
+            "matched_prompt": "printed office paper",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.464824914932251,
+            "matched_prompt": "printed office paper",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "crushed-paper.jpg",
+      "sha256": "f94b31ea4772ed922c079de38433da7070caebc1721c3d0ac4d18e602245ab08",
+      "rotation_quarters_ccw": 0,
+      "expected": "Paper",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.7160755395889282,
+            "matched_prompt": "crushed paper",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.7160755395889282,
+            "matched_prompt": "crushed paper",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "crushed-paper.jpg",
+      "sha256": "f94b31ea4772ed922c079de38433da7070caebc1721c3d0ac4d18e602245ab08",
+      "rotation_quarters_ccw": 1,
+      "expected": "Paper",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.7160755395889282,
+            "matched_prompt": "crushed paper",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.7160755395889282,
+            "matched_prompt": "crushed paper",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "crushed-paper.jpg",
+      "sha256": "f94b31ea4772ed922c079de38433da7070caebc1721c3d0ac4d18e602245ab08",
+      "rotation_quarters_ccw": 2,
+      "expected": "Paper",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.7164281010627747,
+            "matched_prompt": "crushed paper",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.7164281010627747,
+            "matched_prompt": "crushed paper",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "crushed-paper.jpg",
+      "sha256": "f94b31ea4772ed922c079de38433da7070caebc1721c3d0ac4d18e602245ab08",
+      "rotation_quarters_ccw": 3,
+      "expected": "Paper",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.7160755395889282,
+            "matched_prompt": "crushed paper",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Paper",
+            "model_category": "Paper",
+            "model_confidence": 0.7160755395889282,
+            "matched_prompt": "crushed paper",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "vision-sample.jpg",
+      "sha256": "9b90ca957763cc688295ce4d2ac488b588f1c16384ebe4bf62c12373b0203968",
+      "rotation_quarters_ccw": 0,
+      "expected": "Metal",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.8582026958465576,
+            "matched_prompt": "crushed drink can",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.8582026958465576,
+            "matched_prompt": "crushed drink can",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "vision-sample.jpg",
+      "sha256": "9b90ca957763cc688295ce4d2ac488b588f1c16384ebe4bf62c12373b0203968",
+      "rotation_quarters_ccw": 1,
+      "expected": "Metal",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.8666477203369141,
+            "matched_prompt": "crushed drink can",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.8666477203369141,
+            "matched_prompt": "crushed drink can",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "vision-sample.jpg",
+      "sha256": "9b90ca957763cc688295ce4d2ac488b588f1c16384ebe4bf62c12373b0203968",
+      "rotation_quarters_ccw": 2,
+      "expected": "Metal",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.8746845722198486,
+            "matched_prompt": "dented aluminum beverage can",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.8746845722198486,
+            "matched_prompt": "dented aluminum beverage can",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "website",
+      "photo": "vision-sample.jpg",
+      "sha256": "9b90ca957763cc688295ce4d2ac488b588f1c16384ebe4bf62c12373b0203968",
+      "rotation_quarters_ccw": 3,
+      "expected": "Metal",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.8744369149208069,
+            "matched_prompt": "dented aluminum beverage can",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.8744369149208069,
+            "matched_prompt": "dented aluminum beverage can",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "PET",
+      "photo": "huihua-pet-250ml.jpg",
+      "sha256": "698c7d86a87a466d501432265fc7c0bd15769a1da3e221d0fd8cc13497fb45cc",
+      "rotation_quarters_ccw": 0,
+      "expected": "Plastic",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.8828181028366089,
+            "matched_prompt": "clear plastic can with aluminum lid",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.8828181028366089,
+            "matched_prompt": "clear plastic can with aluminum lid",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "PET",
+      "photo": "huihua-pet-lid-raised.jpg",
+      "sha256": "389ecc352b8d0391cb1ae31c44b4011f96833a6ed30cca799ab411efa02a8b65",
+      "rotation_quarters_ccw": 0,
+      "expected": "Plastic",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.6773746013641357,
+            "matched_prompt": "clear plastic can with aluminum lid",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.6773746013641357,
+            "matched_prompt": "clear plastic can with aluminum lid",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "PET",
+      "photo": "copak-fruit-dessert.jpg",
+      "sha256": "5731db21b705687bb7cdb676f29a6a799a8b30c59db6d3ece6733a19db39c1f2",
+      "rotation_quarters_ccw": 0,
+      "expected": "Plastic",
+      "v10": {
+        "status": "multiple",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.49826788902282715,
+            "matched_prompt": "greasy paper napkin",
+            "routing_reason": "classified"
+          },
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.5181883573532104,
+            "matched_prompt": "clear plastic drink cup",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "multiple",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.49826788902282715,
+            "matched_prompt": "greasy paper napkin",
+            "routing_reason": "classified"
+          },
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.5181883573532104,
+            "matched_prompt": "clear plastic drink cup",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "PET",
+      "photo": "copak-green-beverage.png",
+      "sha256": "b47882907b9a8de768e1c19c3f69495e778e18e39bf84ba3fd6bcca3ffb06022",
+      "rotation_quarters_ccw": 0,
+      "expected": "Plastic",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.7622386813163757,
+            "matched_prompt": "cylindrical clear plastic drink container",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.7622386813163757,
+            "matched_prompt": "cylindrical clear plastic drink container",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "PET",
+      "photo": "copak-tall-empty.png",
+      "sha256": "4814617f6f9b62da869bbe531d46b182cae1818a108a3257fa2caf3f2ce7336d",
+      "rotation_quarters_ccw": 0,
+      "expected": "Plastic",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.7708143591880798,
+            "matched_prompt": "clear plastic can with aluminum lid",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Plastic",
+            "model_category": "Plastic",
+            "model_confidence": 0.7708143591880798,
+            "matched_prompt": "clear plastic can with aluminum lid",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "true metal bottles",
+      "photo": "ikea-0-1.jpg",
+      "sha256": "8b73156d6d01cd8920b73d26c453df513a3b9403a4b355afe66df28fc54018dc",
+      "rotation_quarters_ccw": 0,
+      "expected": "Metal",
+      "manufacturer": "IKEA",
+      "source": "https://www.ikea.com/us/en/p/enkelsparig-water-bottle-stainless-steel-beige-00497222/",
+      "product_id": "004.972.22",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.5049563050270081,
+            "matched_prompt": "unopened metal fruit can",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.5049563050270081,
+            "matched_prompt": "unopened metal fruit can",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    },
+    {
+      "group": "true metal bottles",
+      "photo": "ikea-0-5.jpg",
+      "sha256": "cffd739f13a4a13fa3c228d6150ee229abae447faf9be2e6aa0877fbaf47a9cc",
+      "rotation_quarters_ccw": 0,
+      "expected": "Metal",
+      "manufacturer": "IKEA",
+      "source": "https://www.ikea.com/us/en/p/enkelsparig-water-bottle-stainless-steel-beige-00497222/",
+      "product_id": "004.972.22",
+      "v10": {
+        "status": "multiple",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.7195849418640137,
+            "matched_prompt": "opened food can",
+            "routing_reason": "classified"
+          },
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.31755149364471436,
+            "routing_reason": "below_threshold"
+          }
+        ]
+      },
+      "v11": {
+        "status": "multiple",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.7195849418640137,
+            "matched_prompt": "opened food can",
+            "routing_reason": "classified"
+          },
+          {
+            "category": "General waste",
+            "model_category": "General waste",
+            "model_confidence": 0.31755149364471436,
+            "routing_reason": "below_threshold"
+          }
+        ]
+      }
+    },
+    {
+      "group": "true metal bottles",
+      "photo": "ikea-1-1.jpg",
+      "sha256": "d959bbeb00bcd65fc22e4c929944bb6ec2be076f074779b5a52aeb57da6a5dfa",
+      "rotation_quarters_ccw": 0,
+      "expected": "Metal",
+      "manufacturer": "IKEA",
+      "source": "https://www.ikea.com/jp/en/p/enkelsparig-water-bottle-stainless-steel-yellow-40513531/",
+      "product_id": "405.135.31",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "Metal",
+            "model_confidence": 0.2059406340122223,
+            "routing_reason": "below_threshold"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "General waste",
+            "model_category": "Metal",
+            "model_confidence": 0.2059406340122223,
+            "routing_reason": "below_threshold"
+          }
+        ]
+      }
+    },
+    {
+      "group": "true metal bottles",
+      "photo": "quechua-0.jpg",
+      "sha256": "89a6f63c09df72ebaafa085e0a1cb91138f26b08f7834640f305722ff6f0b576",
+      "rotation_quarters_ccw": 0,
+      "expected": "Metal",
+      "manufacturer": "Decathlon / Quechua",
+      "source": "https://www.decathlon.co.uk/p/0-75-l-aluminium-100percent-recycled-water-bottle-with-screw-top-cap/133905/c219m8755964",
+      "product_id": "8755964",
+      "v10": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.7999412417411804,
+            "matched_prompt": "unopened metal fruit can",
+            "routing_reason": "classified"
+          }
+        ]
+      },
+      "v11": {
+        "status": "single",
+        "items": [
+          {
+            "category": "Metal",
+            "model_category": "Metal",
+            "model_confidence": 0.7999412417411804,
+            "matched_prompt": "unopened metal fruit can",
+            "routing_reason": "classified"
+          }
+        ]
+      }
+    }
+  ]
+}

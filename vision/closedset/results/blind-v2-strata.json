@@ -1,0 +1,103 @@
+{
+  "strict_all": {
+    "n": 128,
+    "correct": 85,
+    "wrong": 10,
+    "no_single": 33,
+    "multiple_with_target": 23,
+    "multiple_all_target": 20,
+    "statuses": {
+      "single": 95,
+      "multiple": 23,
+      "none": 10
+    }
+  },
+  "sensitivity_125": {
+    "n": 125,
+    "correct": 82,
+    "wrong": 10,
+    "no_single": 33,
+    "multiple_with_target": 23,
+    "multiple_all_target": 20,
+    "statuses": {
+      "single": 92,
+      "multiple": 23,
+      "none": 10
+    }
+  },
+  "observed_one": {
+    "n": 63,
+    "correct": 48,
+    "wrong": 7,
+    "no_single": 8,
+    "multiple_with_target": 1,
+    "multiple_all_target": 0,
+    "statuses": {
+      "single": 55,
+      "none": 7,
+      "multiple": 1
+    }
+  },
+  "observed_multiple": {
+    "n": 58,
+    "correct": 32,
+    "wrong": 3,
+    "no_single": 23,
+    "multiple_with_target": 22,
+    "multiple_all_target": 20,
+    "statuses": {
+      "single": 35,
+      "multiple": 22,
+      "none": 1
+    }
+  },
+  "observed_unclear": {
+    "n": 7,
+    "correct": 5,
+    "wrong": 0,
+    "no_single": 2,
+    "multiple_with_target": 0,
+    "multiple_all_target": 0,
+    "statuses": {
+      "single": 5,
+      "none": 2
+    }
+  },
+  "setting_field": {
+    "n": 67,
+    "correct": 45,
+    "wrong": 2,
+    "no_single": 20,
+    "multiple_with_target": 10,
+    "multiple_all_target": 8,
+    "statuses": {
+      "single": 47,
+      "none": 10,
+      "multiple": 10
+    }
+  },
+  "setting_tabletop": {
+    "n": 46,
+    "correct": 29,
+    "wrong": 5,
+    "no_single": 12,
+    "multiple_with_target": 12,
+    "multiple_all_target": 11,
+    "statuses": {
+      "single": 34,
+      "multiple": 12
+    }
+  },
+  "setting_isolated": {
+    "n": 15,
+    "correct": 11,
+    "wrong": 3,
+    "no_single": 1,
+    "multiple_with_target": 1,
+    "multiple_all_target": 1,
+    "statuses": {
+      "single": 14,
+      "multiple": 1
+    }
+  }
+}

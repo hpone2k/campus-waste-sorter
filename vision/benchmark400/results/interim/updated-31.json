@@ -1,0 +1,67 @@
+{
+  "model": "SigLIP 2 B/16 waste classifier + YOLOE-26s localization",
+  "confidence": 0.31,
+  "manifest_sha256": "7a2f71c5a2ce0d2d1b5f5a8be9cbe0a78e0e3659a724c21793c807d5fe9a093a",
+  "predictions": "updated-31.csv",
+  "totals": {
+    "total": 400,
+    "correct": 346,
+    "wrong": 30,
+    "review": 24,
+    "correct_rejection": 0,
+    "false_accept": 0
+  },
+  "median_inference_ms": 172.0,
+  "by_category": {
+    "Can": {
+      "total": 100,
+      "correct": 90,
+      "wrong": 7,
+      "review": 3,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "General waste": {
+      "total": 100,
+      "correct": 88,
+      "wrong": 4,
+      "review": 8,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "Paper": {
+      "total": 100,
+      "correct": 80,
+      "wrong": 13,
+      "review": 7,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "Plastic": {
+      "total": 100,
+      "correct": 88,
+      "wrong": 6,
+      "review": 6,
+      "correct_rejection": 0,
+      "false_accept": 0
+    }
+  },
+  "by_source": {
+    "RealWaste": {
+      "total": 294,
+      "correct": 259,
+      "wrong": 19,
+      "review": 16,
+      "correct_rejection": 0,
+      "false_accept": 0
+    },
+    "TACO": {
+      "total": 106,
+      "correct": 87,
+      "wrong": 11,
+      "review": 8,
+      "correct_rejection": 0,
+      "false_accept": 0
+    }
+  }
+}
