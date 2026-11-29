@@ -86,7 +86,8 @@ async function createFixture(browser, source, steps, savedThresholds) {
         } else if (step.endsWith('overflow')) Object.assign(sorting,{destination:'General waste',message:'Plastic compartment full.'});
         else if (step.includes('preview-')) {
           const phase = step.endsWith('-checking') ? 'checking' : step.endsWith('-empty') ? 'ready' : 'confirmed';
-          const preview_reason = step.includes('calibration') ? 'calibration' : 'controller_offline';
+          const preview_reason = step.includes('assignments') ? 'assignment_setup' :
+            step.includes('calibration') ? 'calibration' : 'controller_offline';
           if (step.endsWith('fallback')) Object.assign(detections[0],{category:'General waste',confidence:.20,routing_reason:'ambiguous'});
           if (phase === 'ready') detections.length = 0;
           sorting = {phase,preview:true,preview_reason,material:phase==='confirmed' ? detections[0].category : null,
@@ -202,19 +203,20 @@ async function canvasIsUnmarked(page) {
         console.log('Open camera switches from the reference photo and starts the paired Wi-Fi feed.');
       })(),
       (async () => {
-        const steps=['defer-decision-preview-offline-checking','defer-decision-preview-offline','defer-decision-preview-calibration-fallback','defer-decision-preview-offline-empty','hang'];
+        const steps=['defer-decision-preview-offline-checking','defer-decision-preview-offline','defer-decision-preview-calibration-fallback','defer-decision-preview-offline-empty','defer-decision-preview-assignments','hang'];
         const {page,errors,run,stop}=await createFixture(browser,'wifi',steps);
         await run();
         for (let i=0;i<steps.length-1;i++) {
           await page.waitForFunction(k=>Boolean(window.cam.release[k]),steps[i]);
           await page.evaluate(k=>window.cam.release[k](),steps[i]);
           await page.waitForFunction(k=>window.cam.calls.at(-1)?.step===k,steps[i+1]);
-          const [label,confidence] = [['Checking item','—'],['Plastic','92%'],['General waste','Fallback'],['No item detected','—']][i];
+          const [label,confidence] = [['Checking item','—'],['Plastic','92%'],['General waste','Fallback'],['No item detected','—'],['Plastic','92%']][i];
           assert.equal(await page.textContent('#detected'),label);
           assert.equal(await page.textContent('#confidence'),confidence);
           assert.equal(await page.textContent('#route'),'—');
           assert.equal(await canvasIsUnmarked(page),i===3);
-          assert.match(await page.textContent('#vision-disposition'),i===2 ? /gates paused.*calibration/i : /gates paused.*offline/i);
+          const gateMessage = [/offline/i, /offline/i, /calibration/i, /offline/i, /assign compartments/i][i];
+          assert.match(await page.textContent('#vision-disposition'),gateMessage);
           if(i===0) {
             assert.match(await page.textContent('#vision-status'),/4 s/);
             assert.equal(await page.evaluate(()=>window.cam.overlay),'Checking item');

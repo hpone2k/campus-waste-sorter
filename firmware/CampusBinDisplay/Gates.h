@@ -10,15 +10,15 @@ namespace Gates {
 enum Phase { Idle, Open, Returning };
 struct State {
   Phase phase = Idle;
-  int material = -1, channel = -1, previewChannel = -1, previewUs = -1;
+  int material = -1, channel = -1;
+  int previewChannel = -1, previewDegrees = -1;
   char closedId[64]{};
 };
-bool begin(const CampusBin::Config& settings);
+bool begin();
 State state();
+// Glides to the angle. homeUs is the assumed start when the servo has not moved since boot.
+bool previewAngle(int channel, int degrees, int homeUs);
+bool endPreview(int homeUs);
 bool cycle(int channel, int material, const CampusBin::ServoSetting& setting, const char* id);
-bool preview(int channel, int pulse, const CampusBin::ServoSetting& setting);
-void endPreview();
-void savedHome(int channel, int pulse);
-void homeCalibrated(const CampusBin::Config& settings);
 }  // namespace Gates
 #endif

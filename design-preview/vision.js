@@ -24,7 +24,9 @@
   const previewGateLabels = {
     controller_offline: 'Gates paused · controller offline',
     controller_unpaired: 'Gates paused · controller unpaired',
-    calibration: 'Gates paused · calibration mode'
+    calibration: 'Gates paused · calibration mode',
+    motor_test: 'Gates paused · motor test in Serial Monitor',
+    assignment_setup: 'Gates paused · assign compartments in Hardware'
   };
   const staleFrameMs = 2400;
   const samplePhotos = {

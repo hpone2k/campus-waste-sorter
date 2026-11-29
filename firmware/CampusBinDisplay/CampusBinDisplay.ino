@@ -1,3 +1,5 @@
+// Serial Monitor (115200 baud, Newline): send TEST, choose motor 1-4, then enter degrees.
+// SAVE accepts each position. ANGLES lists the saved home and open angles.
 #include <Arduino.h>
 #include <LovyanGFX.hpp>
 
@@ -29,12 +31,31 @@ class CampusLcd : public lgfx::LGFX_Device {
     panel.pin_rst = 21;
     panel.bus_shared = true;
     panel_.config(panel);
+
+    // XPT2046 resistive touch on the same SPI2 bus (T_CS 39, T_IRQ 40).
+    auto touch = touch_.config();
+    touch.spi_host = SPI2_HOST;
+    touch.freq = 1000000;
+    touch.pin_sclk = 12;
+    touch.pin_mosi = 11;
+    touch.pin_miso = 13;
+    touch.pin_cs = 39;
+    touch.pin_int = 40;
+    touch.bus_shared = true;
+    touch.x_min = 300;
+    touch.x_max = 3900;
+    touch.y_min = 300;
+    touch.y_max = 3900;
+    touch.offset_rotation = 0;
+    touch_.config(touch);
+    panel_.setTouch(&touch_);
     setPanel(&panel_);
   }
 
  private:
   lgfx::Bus_SPI bus_;
   lgfx::Panel_ST7796 panel_;
+  lgfx::Touch_XPT2046 touch_;
 };
 
 CampusLcd lcd;
@@ -150,6 +171,149 @@ void showDisplay(DisplayScreen screen) {
 
 void setAvailableSpace(const AvailableSpace& space) {
   updateReadings(space, false);
+}
+
+namespace {
+constexpr uint16_t kPageBackground = lgfx::color565(0x14, 0x2b, 0x23);
+constexpr uint16_t kPageInk = lgfx::color565(0xec, 0xf3, 0xdb);
+constexpr uint16_t kPageMuted = lgfx::color565(0xa9, 0xba, 0x9f);
+constexpr uint16_t kPageAccent = lgfx::color565(0xd1, 0xe4, 0x8c);
+
+// Shared header for the drawn pages. The next artwork screen redraws in full afterwards.
+void drawChrome(const char* title, const char* hint) {
+  screenDrawn = false;
+  lcd.fillScreen(kPageBackground);
+  lcd.setFont(&lgfx::fonts::FreeSans9pt7b);
+  lcd.setTextColor(kPageMuted);
+  lcd.setTextDatum(lgfx::textdatum_t::top_left);
+  lcd.drawString(title, 20, 16);
+  lcd.setTextDatum(lgfx::textdatum_t::top_right);
+  lcd.drawString(hint ? hint : "B01 / Cafeteria", 460, 16);
+  lcd.drawFastHLine(20, 44, 440, kTrackColor);
+}
+
+// Width from the JPEG start-of-frame marker, or 0 if it cannot be found.
+int jpegWidth(const uint8_t* data, size_t length) {
+  size_t i = 2;
+  while (i + 8 < length) {
+    if (data[i] != 0xFF) { ++i; continue; }
+    const uint8_t marker = data[i + 1];
+    if (marker == 0xC0 || marker == 0xC1 || marker == 0xC2) return (data[i + 7] << 8) | data[i + 8];
+    if (marker == 0xD8 || marker == 0x01 || marker == 0xFF || (marker >= 0xD0 && marker <= 0xD7)) { i += 2; continue; }
+    i += 2 + ((data[i + 2] << 8) | data[i + 3]);
+  }
+  return 0;
+}
+}  // namespace
+
+// Statistics page: shown between "Ready to sort" screens while idle, or pinned by touch.
+void showStatsPage(const StationStats& stats, const char* hint) {
+  if (!initialized) return;
+  static const char* const kNames[] = {"Metal", "Plastic", "Paper", "General waste"};
+  char text[64];
+  uint32_t total = 0, top = 1;
+  for (uint32_t count : stats.sorted) {
+    total += count;
+    if (count > top) top = count;
+  }
+  lcd.startWrite();
+  drawChrome("Campus Waste", hint);
+
+  lcd.setTextDatum(lgfx::textdatum_t::top_left);
+  lcd.setTextColor(kPageAccent);
+  lcd.drawString("SORTING STATISTICS", 20, 56);
+  snprintf(text, sizeof(text), "%lu", static_cast<unsigned long>(total));
+  lcd.setFont(&lgfx::fonts::FreeSansBold24pt7b);
+  lcd.setTextColor(kPageInk);
+  lcd.drawString(text, 20, 78);
+  const int numberWidth = lcd.textWidth(text);
+  lcd.setFont(&lgfx::fonts::FreeSans12pt7b);
+  lcd.drawString(total == 1 ? "item sorted" : "items sorted", 20 + numberWidth + 12, 96);
+
+  for (int i = 0; i < 4; ++i) {
+    const int y = 142 + i * 34;
+    lcd.setFont(&lgfx::fonts::FreeSans9pt7b);
+    lcd.setTextColor(kPageInk);
+    lcd.setTextDatum(lgfx::textdatum_t::top_left);
+    lcd.drawString(kNames[i], 20, y);
+    constexpr int kBarX = 160, kBarWidth = 230, kBarHeight = 10;
+    lcd.fillRoundRect(kBarX, y + 4, kBarWidth, kBarHeight, 3, kTrackColor);
+    const int filled = static_cast<int>((uint64_t(kBarWidth) * stats.sorted[i] + top / 2) / top);
+    if (stats.sorted[i]) lcd.fillRoundRect(kBarX, y + 4, filled < 6 ? 6 : filled, kBarHeight, 3, kBarColors[i]);
+    snprintf(text, sizeof(text), "%lu", static_cast<unsigned long>(stats.sorted[i]));
+    lcd.setTextDatum(lgfx::textdatum_t::top_right);
+    lcd.drawString(text, 460, y);
+  }
+
+  char climate[40] = "No climate reading";
+  if (stats.temperatureC > -273 && stats.humidityPct >= 0)
+    snprintf(climate, sizeof(climate), "%.1f C   %.0f%% humidity", stats.temperatureC, stats.humidityPct);
+  else if (stats.temperatureC > -273)
+    snprintf(climate, sizeof(climate), "%.1f C", stats.temperatureC);
+  snprintf(text, sizeof(text), "Held %lu   |   %s", static_cast<unsigned long>(stats.held), climate);
+  lcd.drawFastHLine(20, 282, 440, kTrackColor);
+  lcd.setFont(&lgfx::fonts::FreeSans9pt7b);
+  lcd.setTextColor(kPageMuted);
+  lcd.setTextDatum(lgfx::textdatum_t::top_left);
+  lcd.drawString(text, 20, 292);
+  lcd.endWrite();
+}
+
+bool readTouch(int& x, int& y) {
+  if (!initialized) return false;
+  int32_t tx = 0, ty = 0;
+  if (!lcd.getTouch(&tx, &ty)) return false;
+  x = tx;
+  y = ty;
+  return true;
+}
+
+void showTextPage(const char* title, const char* const labels[], const char* const values[], int rows, const char* hint) {
+  if (!initialized) return;
+  lcd.startWrite();
+  drawChrome(title, hint);
+  lcd.setFont(&lgfx::fonts::FreeSans9pt7b);
+  lcd.setTextDatum(lgfx::textdatum_t::top_left);
+  for (int i = 0; i < rows && i < 9; ++i) {
+    const int y = 58 + i * 28;
+    lcd.setTextColor(kPageMuted);
+    lcd.drawString(labels[i], 20, y);
+    lcd.setTextColor(kPageInk);
+    lcd.drawString(values[i], 140, y);
+  }
+  lcd.endWrite();
+}
+
+bool showCameraFrame(const uint8_t* jpeg, size_t length, const char* caption, const char* hint, bool fresh) {
+  if (!initialized) return false;
+  constexpr int kX = 80, kY = 50, kWidth = 320, kHeight = 240;
+  const int width = jpegWidth(jpeg, length);
+  float scale = width > 0 ? float(kWidth) / width : 0.5f;
+  if (scale > 1.0f) scale = 1.0f;
+  lcd.startWrite();
+  if (fresh) {
+    drawChrome("Live camera", hint);
+    lcd.drawRect(kX - 1, kY - 1, kWidth + 2, kHeight + 2, kTrackColor);
+  }
+  const bool ok = lcd.drawJpg(jpeg, length, kX, kY, kWidth, kHeight, 0, 0, scale);
+  lcd.fillRect(20, 294, 440, 22, kPageBackground);
+  lcd.setFont(&lgfx::fonts::FreeSans9pt7b);
+  lcd.setTextColor(kPageMuted);
+  lcd.setTextDatum(lgfx::textdatum_t::top_left);
+  lcd.drawString(caption, 20, 296);
+  lcd.endWrite();
+  return ok;
+}
+
+void showMessagePage(const char* title, const char* message, const char* hint) {
+  if (!initialized) return;
+  lcd.startWrite();
+  drawChrome(title, hint);
+  lcd.setFont(&lgfx::fonts::FreeSans12pt7b);
+  lcd.setTextColor(kPageInk);
+  lcd.setTextDatum(lgfx::textdatum_t::middle_center);
+  lcd.drawString(message, 240, 170);
+  lcd.endWrite();
 }
 
 void setup() {

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Station control · B01</title>
+  <link rel="icon" href="campus-mark.png">
+  <link rel="stylesheet" href="style.css?v=live-station">
+  <link rel="stylesheet" href="station.css?v=1">
+</head>
+<body>
+<header class="st-top">
+  <div class="st-title">
+    <a class="st-back" href="/">← Operations dashboard</a>
+    <h1>Station control <span>B01 · Cafeteria</span></h1>
+  </div>
+  <ul class="st-pills" aria-label="System status">
+    <li id="pill-server" data-state="unknown">Vision service</li>
+    <li id="pill-controller" data-state="unknown">Controller</li>
+    <li id="pill-camera" data-state="unknown">Camera</li>
+    <li id="pill-mode" data-state="unknown">Mode</li>
+  </ul>
+</header>
+
+<main class="st-grid">
+  <section class="st-card st-overview" aria-labelledby="overview-title">
+    <div class="st-head">
+      <h2 id="overview-title">Overview</h2>
+      <div class="st-head-actions"><small id="stats-since"></small><button type="button" id="reset-stats" class="st-quiet">Reset counts</button></div>
+    </div>
+    <div class="st-kpis">
+      <div class="st-kpi"><span>Items sorted</span><strong id="kpi-sorted">—</strong></div>
+      <div class="st-kpi"><span>Items held</span><strong id="kpi-held">—</strong></div>
+      <div class="st-kpi"><span>Camera</span><strong id="kpi-fps">—</strong></div>
+      <div class="st-kpi"><span>Inference</span><strong id="kpi-infer">—</strong></div>
+      <div class="st-kpi"><span>Gate</span><strong id="kpi-gate">—</strong></div>
+    </div>
+    <div class="st-split">
+      <figure>
+        <figcaption>Sorted by material</figcaption>
+        <div id="chart-sorted" class="st-bars" role="list"></div>
+      </figure>
+      <figure>
+        <figcaption>Space left in each compartment</figcaption>
+        <div id="chart-fill" class="st-bars" role="list"></div>
+      </figure>
+    </div>
+    <dl class="st-climate">
+      <div><dt>Temperature</dt><dd id="env-temp">—</dd></div>
+      <div><dt>Humidity</dt><dd id="env-rh">—</dd></div>
+      <div><dt>Gas sensor</dt><dd id="env-gas">—</dd></div>
+    </dl>
+    <h3>Recent sorting decisions</h3>
+    <ol id="recent" class="st-recent"></ol>
+  </section>
+
+  <section class="st-card st-camera" aria-labelledby="camera-title">
+    <div class="st-head">
+      <h2 id="camera-title">Live camera</h2>
+      <div class="st-head-actions"><button type="button" id="cam-toggle" class="st-quiet">Pause view</button><button type="button" id="reset-bg" class="st-quiet">Reset background</button></div>
+    </div>
+    <div class="st-frame">
+      <img id="cam-img" alt="Live sorting area from the ESP32-CAM">
+      <div id="cam-box" hidden><span id="cam-box-label"></span></div>
+      <p id="cam-empty">Waiting for the camera…</p>
+    </div>
+    <p id="cam-decision" class="st-decision">—</p>
+    <div class="st-progress" aria-hidden="true"><span id="cam-progress"></span></div>
+    <p id="cam-detail" class="st-muted"></p>
+  </section>
+
+  <section class="st-card st-motors" aria-labelledby="motors-title">
+    <div class="st-head">
+      <h2 id="motors-title">Motors</h2>
+      <div class="st-head-actions"><button type="button" id="test-all">Test all in-service motors</button></div>
+    </div>
+    <p class="st-muted">Reassign a gate's material, test it, calibrate its closed and open points, or take it out of service. An out-of-service gate never moves and its items are held.</p>
+    <div id="motor-grid" class="st-motor-grid"></div>
+  </section>
+
+  <section class="st-card st-routing" aria-labelledby="routing-title">
+    <h2 id="routing-title">Material routing test</h2>
+    <p class="st-muted">Each button opens the gate currently assigned to that material, the same gate the camera uses.</p>
+    <div id="route-buttons" class="st-route"></div>
+  </section>
+
+  <section class="st-card st-sensors" aria-labelledby="sensors-title">
+    <h2 id="sensors-title">Fill sensors</h2>
+    <p class="st-muted">Pair each ultrasonic sensor with the compartment it measures.</p>
+    <div id="sensor-grid" class="st-sensor-grid"></div>
+  </section>
+
+  <section class="st-card st-log" aria-labelledby="log-title">
+    <div class="st-head"><h2 id="log-title">Event log</h2><button type="button" id="log-clear" class="st-quiet">Clear</button></div>
+    <ol id="log" class="st-logs"></ol>
+  </section>
+</main>
+<p id="toast" role="status" aria-live="polite"></p>
+<script src="station.js?v=3"></script>
+</body>
+</html>
