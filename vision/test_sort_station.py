@@ -1,4 +1,4 @@
-"""Four-second decisions and controller delivery without a physical gate."""
+"""Short camera decisions and controller delivery without a physical gate."""
 
 import json
 import http.client
@@ -13,7 +13,9 @@ from unittest.mock import Mock, patch
 from vision.bin_link import BinError, BinLink, controller_address
 from vision.campus_station import CampusStation, frame_identity
 from vision.live_sorting import LiveScenes
-from vision.sort_decision import SortDecision
+from vision.sort_decision import WINDOW, SortDecision
+
+WINDOW_MS = round(WINDOW * 1000)
 
 
 def item(material="Metal", box=(0.3, 0.3, 0.7, 0.8)):
@@ -23,17 +25,20 @@ def item(material="Metal", box=(0.3, 0.3, 0.7, 0.8)):
 class VoteTests(unittest.TestCase):
     def test_time_majority_outweighs_burst_of_frames(self):
         vote = SortDecision()
+        scale = WINDOW / 4  # Metal for 57.5% of the window, then a fast burst of Paper frames.
         for stamp in (0, 0.5, 1, 1.5, 2, 2.3):
-            self.assertEqual(vote.update("foreground", [item()], stamp)["phase"], "checking")
+            self.assertEqual(vote.update("foreground", [item()], stamp * scale)["phase"], "checking")
         for n in range(235, 400):
-            vote.update("foreground", [item("Paper")], n / 100)
-        self.assertEqual(vote.update("foreground", [item("Paper")], 4)["material"], "Metal")
+            vote.update("foreground", [item("Paper")], n / 100 * scale)
+        self.assertEqual(vote.update("foreground", [item("Paper")], 4 * scale)["material"], "Metal")
 
     def test_tie_and_supported_unknown_go_to_general(self):
-        for materials in (["Paper", "Paper", "Plastic", "Plastic"], ["General waste"] * 4):
+        # Half the window Paper and half Plastic is a tie; an unknown majority also goes to General waste.
+        steps = [n * WINDOW / 8 for n in range(9)]
+        for pick in (lambda t: "Paper" if t < WINDOW / 2 else "Plastic", lambda t: "General waste"):
             vote = SortDecision()
-            for t, material in enumerate(materials + ["Metal"]):
-                result = vote.update("foreground", [item(material)], t)
+            for t in steps:
+                result = vote.update("foreground", [item(pick(t))], t)
             self.assertEqual(result["material"], "General waste")
 
     def test_interrupted_or_moving_target_needs_new_window(self):
@@ -46,12 +51,12 @@ class VoteTests(unittest.TestCase):
         ):
             with self.subTest(state=state, objects=objects):
                 vote = SortDecision()
-                for t in range(4):
+                for t in range(int(WINDOW)):
                     vote.update("foreground", [item()], t)
-                vote.update(state, objects, 3.5)
-                result = vote.update("foreground", [item()], 4)
-                self.assertEqual((result["phase"], result["remaining_ms"]), ("checking", 4000))
-        self.assertEqual(vote.update("foreground", [item()], 8)["remaining_ms"], 4000)
+                vote.update(state, objects, WINDOW - 0.5)
+                result = vote.update("foreground", [item()], WINDOW)
+                self.assertEqual((result["phase"], result["remaining_ms"]), ("checking", WINDOW_MS))
+        self.assertEqual(vote.update("foreground", [item()], 8)["remaining_ms"], WINDOW_MS)
 
     def test_held_item_and_busy_gate_do_not_rearm(self):
         vote = SortDecision()
@@ -69,12 +74,12 @@ class VoteTests(unittest.TestCase):
         limits = {"Metal": 0.4}
         for stamp in range(8):
             state = sessions.preview_vote("usb", "foreground", [item()], limits, b"same", stamp)
-        self.assertEqual((state["phase"], state["remaining_ms"]), ("checking", 4000))
+        self.assertEqual((state["phase"], state["remaining_ms"]), ("checking", WINDOW_MS))
         for stamp in range(10, 15):
             state = sessions.preview_vote("usb", "foreground", [item()], limits, stamp, stamp)
         self.assertTrue(state["material"] == "Metal" and not state["actuated"])
         self.assertEqual(
-            sessions.preview_vote("usb", "foreground", [item()], {"Metal": 0.5}, 20, 15)["remaining_ms"], 4000
+            sessions.preview_vote("usb", "foreground", [item()], {"Metal": 0.5}, 20, 15)["remaining_ms"], WINDOW_MS
         )
 
     def test_native_frame_id_wins_over_jpeg_fallback(self):
@@ -88,6 +93,10 @@ class VoteTests(unittest.TestCase):
 
 class ControllerTests(unittest.TestCase):
     def setUp(self):
+        # These sequences step in whole seconds around a 4 s window. VoteTests cover the configured length.
+        window = patch("vision.sort_decision.WINDOW", 4.0)
+        window.start()
+        self.addCleanup(window.stop)
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.config = Path(temp.name) / "controller.json"
@@ -121,6 +130,9 @@ class ControllerTests(unittest.TestCase):
         self.board["last_seq"] = seq
         ack = {"ok": True, "id": command["id"]}
         if command["op"] == "drop":
+            if (self.board.get("configuration_source") == "arduino" and
+                    command.get("routing_revision") != self.board["routing_revision"]):
+                raise BinError("The compartment assignments changed.")
             target = "General waste" if command["material"] == "Plastic" else command["material"]
             self.board.update(last_id=command["id"], last_destination=target, gate="open")
             if self.lose_ack:
@@ -162,14 +174,16 @@ class ControllerTests(unittest.TestCase):
                 controller_address(value)
 
     def test_request_retries_and_conflicting_reuse(self):
-        cmd = {"op": "test", "channel": 1}
+        self.board.update(configuration_source="arduino", routing_revision=1)
+        self.link.refresh(force=True)
+        cmd = {"op": "assign_servo", "channel": 1, "material": "Paper"}
         first = self.link.action(cmd, "browser-id")
         self.assertEqual(self.link.action(cmd, "browser-id"), first)
         restarted = BinLink(self.config, self.exchange)
         self.assertEqual(restarted.action(cmd, "browser-id"), first)
         self.assertEqual(len(self.calls), 1)
         with self.assertRaises(BinError):
-            self.link.action({"op": "preview", "channel": 1, "value": 700}, "browser-id")
+            self.link.action(dict(cmd, material="Metal"), "browser-id")
 
     def test_stale_decision_is_blocked_at_the_command_boundary(self):
         with self.assertRaisesRegex(BinError, "expired"):
@@ -251,10 +265,10 @@ class ControllerTests(unittest.TestCase):
             station._outcome("foreground", [item("Paper")], stamp, state, state["generation"])
         station._failure("Frame missing.")
         result = station._outcome("foreground", [item("Paper")], 4, state, state["generation"])
-        self.assertEqual((result["remaining_ms"], result["phase"]), (4000, "checking"))
+        self.assertEqual((result["remaining_ms"], result["phase"]), (4000, "checking"))  # Window pinned in setUp.
         self.assertFalse(self.calls)
 
-    def test_browser_calibration_contract(self):
+    def test_browser_assignment_contract(self):
         from vision import server
 
         station = CampusStation(self.link, Mock(), Mock(), Mock(), Mock(), Mock(), {})
@@ -280,19 +294,17 @@ class ControllerTests(unittest.TestCase):
                         conn.close()
 
                 try:
+                    assignment = dict(op="assign_servo", channel=0, material="Paper")
+                    code, reply = call("/action", dict(assignment, request_id="legacy"))
+                    self.assertEqual(code, 409)
+                    self.assertIn("CampusBinDisplay", reply["error"])
+                    self.assertFalse(self.calls)
+                    self.board.update(configuration_source="arduino", routing_revision=2)
+                    self.link.refresh(force=True)
                     controls = [
-                        dict(op="mode", value="calibration"),
-                        dict(op="assign_servo", channel=0, material="Paper"),
-                        dict(op="preview", channel=0, value=1450),
-                        dict(op="save_home", channel=0, value=1450),
-                        dict(op="save_open", channel=0, value=1200),
-                        dict(op="test", channel=0),
+                        assignment,
                         dict(op="assign_level", channel=3, material="General waste"),
-                        dict(op="capture_empty", channel=3),
-                        dict(op="capture_full", channel=3),
-                        dict(op="gas_baseline"),
-                        dict(op="settings", dht_type="DHT11", temp_high=30),
-                        dict(op="mode", value="auto"),
+                        dict(op="assign_level", channel=3, material=None),
                     ]
                     for i, expected in enumerate(controls):
                         body = dict(expected, request_id=f"ui-{i}")
@@ -309,12 +321,98 @@ class ControllerTests(unittest.TestCase):
                     self.assertNotIn("test-key", json.dumps(snapshot))
                     self.assertEqual(call("/reset-background", {})[0], 200)
                     self.assertEqual(station.reset_count, 1)
-                    for extra in (dict(op="drop"), dict(op="display"), dict(op="mode", boot="forged")):
-                        self.assertEqual(call("/action", dict(extra, request_id="bad"))[0], 400)
+                    for op in ("drop", "display", "mode", "preview", "save_home", "save_open", "test",
+                               "capture_empty", "capture_full", "gas_baseline", "settings"):
+                        self.assertEqual(call("/action", dict(assignment, op=op, request_id="bad"))[0], 400)
+                    for extra in (dict(boot="forged"), dict(channel=4), dict(channel=True),
+                                  dict(material="Glass"), dict(value=1200)):
+                        self.assertEqual(call("/action", dict(assignment, **extra, request_id="bad"))[0], 400)
                     self.assertEqual(len(self.calls), len(controls))
                 finally:
                     app.shutdown()
                     thread.join()
+
+    def test_mapping_change_mid_vote_requires_clear_and_new_vote(self):
+        def reassign():
+            self.board["settings"] = {"servos": [{"material": "Metal"}]}
+            self.board["routing_revision"] += 1
+
+        self.assert_new_vote_after_controller_change(reassign)
+
+    def test_local_gate_test_between_polls_requires_clear_and_new_vote(self):
+        def serial_test_cycle():
+            # The entire local TEST cycle happens between two status polls.
+            self.board.update(gate="open", routing_revision=self.board["routing_revision"] + 1)
+            self.board["gate"] = "returning"
+            self.board["gate"] = "idle"
+
+        self.assert_new_vote_after_controller_change(serial_test_cycle)
+
+    def assert_new_vote_after_controller_change(self, change):
+        self.board.update(configuration_source="arduino", routing_revision=4)
+        self.link.refresh(force=True)
+        station = CampusStation(self.link, Mock(), Mock(), Mock(), Mock(), Mock(), {})
+        # Run the normal camera path with timestamped, unique frames and no physical hardware.
+        from vision.server import CameraJPEG
+        start = time.monotonic() - 14
+        with patch("vision.campus_station.LiveScenes") as scenes:
+            def tick(t, occupied):
+                jpeg = CameraJPEG(bytes([t]))
+                jpeg.received_at = start + t
+                station.camera.take.return_value = jpeg
+                scenes.return_value.detect.return_value = (
+                    ([item()], "single", "foreground") if occupied else ([], "none", "ready")
+                )
+                station._tick("paired-camera", self.link.snapshot())
+                return station.frame["sorting"]
+
+            tick(0, False)
+            for t in range(1, 4):
+                self.assertEqual(tick(t, True)["phase"], "checking")
+            change()
+            self.link.refresh(force=True)
+            for t in range(4, 9):
+                self.assertEqual(tick(t, True)["phase"], "blocked")
+            self.assertFalse(self.calls)
+            tick(9, False)
+            for t in range(10, 14):
+                self.assertEqual(tick(t, True)["phase"], "checking")
+            self.assertTrue(tick(14, True)["actuated"])
+            self.assertEqual(self.calls[-1]["routing_revision"], 5)
+
+    def test_direct_board_reassignment_between_poll_and_drop(self):
+        self.board.update(configuration_source="arduino", routing_revision=4)
+        self.link.refresh(force=True)
+        sample = self.link.snapshot()
+        station = CampusStation(self.link, Mock(), Mock(), Mock(), Mock(), Mock(), {})
+        now = time.monotonic()
+        for t in range(4):
+            station._outcome("foreground", [item()], now - 4 + t, sample, sample["generation"])
+        self.board["routing_revision"] = 5
+        decision = station._outcome("foreground", [item()], now, sample, sample["generation"])
+        self.assertEqual((decision["phase"], decision["actuated"], self.board["gate"]), ("blocked", False, "idle"))
+        self.assertEqual(self.calls[-1]["routing_revision"], 4)
+
+    def test_new_board_incomplete_setup_keeps_detection_in_preview(self):
+        self.board.update(configuration_source="arduino", routing_revision=0, mode="calibration")
+        self.link.refresh(force=True)
+        sample = self.link.snapshot()
+        station = CampusStation(self.link, Mock(), Mock(), Mock(), Mock(), Mock(), {})
+        for stamp in range(5):
+            output = station._outcome("foreground", [item()], stamp, sample, sample["generation"])
+        self.assertEqual((output["material"], output["preview_reason"], output["actuated"]),
+                         ("Metal", "assignment_setup", False))
+        self.board["angle_calibration"] = {"channel": 1, "step": "open"}
+        self.link.refresh(force=True)
+        sample = self.link.snapshot()
+        output = station._outcome("foreground", [item()], 5, sample, sample["generation"])
+        self.assertEqual((output["preview_reason"], output["actuated"]), ("calibration", False))
+        self.board.update(angle_calibration=None, gate_test_menu=True)
+        self.link.refresh(force=True)
+        sample = self.link.snapshot()
+        output = station._outcome("foreground", [item()], 6, sample, sample["generation"])
+        self.assertEqual((output["preview_reason"], output["actuated"]), ("motor_test", False))
+        self.assertFalse(self.calls)
 
     def test_boot_change_invalidates_pending_vote_and_offline_blocks_drop(self):
         generation = self.link.generation

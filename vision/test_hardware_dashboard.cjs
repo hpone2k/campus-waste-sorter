@@ -7,13 +7,13 @@ const site = path.join(__dirname,'../design-preview');
 const origin = 'http://127.0.0.1:19978';
 const channels = ['Paper','Metal','Plastic','General waste'];
 const settings = {
-  servos:channels.map(material => ({material,home_us:1000,open_us:1800})),
-  levels:channels.map(material => ({material,empty_cm:40,full_cm:5})),
+  servos:channels.map((material,i) => ({material:i===2 ? null : material,home_us:1000,open_us:1800})),
+  levels:channels.map((material,i) => ({material:i===2 ? null : material,empty_cm:40,full_cm:5})),
   full_pct:95,gas_delta:300,gas_baseline:null,dht_type:'DHT11',temp_offset:0,rh_offset:0,temp_high:35,rh_high:80
 };
 const telemetry = {available:{Paper:3,Metal:52,Plastic:null,'General waste':69},distance_cm:[8,24,27.5,27],
   gas_raw:802,gas_state:'Normal',temperature_c:28.2,humidity_pct:52.5};
-const device = {mode:'auto',gate:'idle',settings,telemetry};
+const device = {mode:'calibration',gate:'idle',configuration_source:'arduino',mapping_revision:0,actuator_driver_ready:true,settings,telemetry};
 const snapshot = {paired:false,online:false,age_s:null,status:null,vision_settings:{Paper:.58,Metal:.48,Plastic:.38,'General waste':.38}};
 async function main() {
   const browser = await chromium.launch(process.env.EDGE_PATH ? {executablePath:process.env.EDGE_PATH} : {});
@@ -34,19 +34,17 @@ async function main() {
       }
       if (url.pathname.endsWith('/vision-settings')) { snapshot.vision_settings=data.category_confidence;return reply({ok:true}); }
       if (url.pathname.endsWith('/reset-background')) return reply({ok:true});
-      if (data.op === 'mode') device.mode = data.value;
-      if (data.op === 'save_home') settings.servos[data.channel].home_us=data.value;
-      if (data.op === 'save_open') settings.servos[data.channel].open_us=data.value;
-      if (data.op === 'assign_servo' || data.op === 'assign_level') {
-        const targets = data.op === 'assign_servo' ? settings.servos : settings.levels;
-        if (data.material && targets.some((x,i) => i!==data.channel && x.material===data.material)) return reply({error:'Material already assigned.'},409);
-        targets[data.channel].material=data.material;
+      if (!['assign_servo','assign_level'].includes(data.op)) return reply({error:'Only assignments can be edited.'},400);
+      if (device.gate !== 'idle') return reply({error:'Wait for gate to close.'},409);
+      const targets = data.op === 'assign_servo' ? settings.servos : settings.levels;
+      const previous = targets[data.channel].material;
+      if (data.material) {
+        const other = targets.findIndex((c,i) => i !== data.channel && c.material === data.material);
+        if (other >= 0) targets[other].material = previous;
       }
-      if (data.op === 'capture_empty' || data.op === 'capture_full') {
-        settings.levels[data.channel][data.op === 'capture_full' ? 'full_cm' : 'empty_cm']=telemetry.distance_cm[data.channel];
-      }
-      if (data.op === 'gas_baseline') settings.gas_baseline=telemetry.gas_raw;
-      if (data.op === 'settings') for (const k of Object.keys(settings)) if (Object.hasOwn(data,k)) settings[k]=data[k];
+      targets[data.channel].material = data.material;
+      device.mode = [...settings.servos,...settings.levels].every(c=>c.material) ? 'auto' : 'calibration';
+      device.mapping_revision++;
       return reply({ok:true});
     }
     if (url.pathname === '/api/wifi-camera') return reply({url:'http://192.168.4.1/capture'});
@@ -82,55 +80,85 @@ async function main() {
     assert.equal(await page.locator('.marker[data-condition=urgent] .map-pin').first().evaluate(n=>getComputedStyle(n).animationName),'none');
     await page.emulateMedia({reducedMotion:'no-preference'});
     assert.equal(await page.locator('.marker[data-condition=urgent] .map-pin').first().evaluate(n=>getComputedStyle(n).animationName),'urgent-marker');
-    assert.equal(await page.locator('#assign-servo-2').isDisabled(),true);
-    await page.click('#hardware-toggle-mode');
-    await feedback('Calibration mode selected');
-    await page.locator('#assign-servo-2').selectOption('Paper');
-    await page.getByRole('button',{name:'Save assignment for Gate 3',exact:true}).click();
-    await feedback('already assigned');
-    await page.locator('#assign-servo-2').selectOption('');
-    await page.getByRole('button',{name:'Save assignment for Gate 3',exact:true}).click();
-    await feedback('Gate 3 assignment saved');
-    await page.locator('#assign-servo-2').selectOption('Plastic');
-    await page.getByRole('button',{name:'Save assignment for Gate 3',exact:true}).click();
-    await feedback('Gate 3 assignment saved');
-    await page.getByRole('button',{name:'Save assignment for US 3',exact:true}).click();
-    await feedback('US 3 assignment saved');
-    await page.getByText('Gate calibration',{exact:true}).click();
-    await page.selectOption('#hardware-gate','2');
-    await page.fill('#hardware-pulse','1200');
-    for (const [key,msg] of [['preview','Pulse preview'],['home','Home position'],['drop','Drop position'],['test','Gate test']]) {
-      if (key==='drop') await page.fill('#hardware-pulse','1950');
-      await page.click('[data-action="'+key+'"]');
-      await feedback(msg);
-    }
-    assert.match(await page.textContent('#gate-positions'),/1200 µs.*1950 µs/);
-    await page.getByText('Fill sensor calibration',{exact:true}).click();
-    await page.selectOption('#hardware-ultrasonic','2');
-    await page.click('[data-action=empty]');await feedback('Empty distance captured');
-    telemetry.distance_cm[2]=6;
-    await page.click('[data-action=full]');await feedback('Full distance captured');
-    assert.match(await page.textContent('#sensor-distances'),/Empty 27.5 cm.*Full 6 cm/);
-    assert.deepEqual(posts.filter(p=>['capture_empty','capture_full'].includes(p.op)).map(p=>[p.op,p.channel,p.value]),[['capture_empty',2,undefined],['capture_full',2,undefined]]);
-    await page.fill('#hardware-full_pct','92');
-    await page.click('#hardware-fullness button');await feedback('Full compartment threshold saved');
-    assert.equal(settings.full_pct,92);
-    await page.getByText('Gas, temperature and humidity',{exact:true}).click();
-    await page.click('[data-action=baseline]');await feedback('Gas baseline captured');
-    await page.selectOption('#hardware-dht_type','DHT22');
-    await page.fill('#hardware-gas_delta','420'); await page.fill('#hardware-temp_offset','2.5');
-    await page.fill('#hardware-rh_offset','-3'); await page.fill('#hardware-rh_high','79');
+    assert.equal(await page.locator('.assignment select').count(),8);
+    assert.equal(await page.locator('#hardware-toggle-mode, #hardware [data-action], #hardware-pulse, #hardware-environment').count(),0);
+    assert.match(await page.textContent('#hardware-mode'),/6 of 8 assigned/);
+    Object.assign(settings.servos[0],{home_deg:92,open_deg:63,angle_source:'confirmed'});
     await refresh();
-    assert.equal(await page.inputValue('#hardware-gas_delta'),'420');
-    await page.click('#hardware-environment button:not([type])');await feedback('Environment settings saved');
-    assert.equal(settings.dht_type,'DHT22');assert.equal(settings.gas_delta,420);assert.equal(settings.temp_offset,2.5);
-    assert.equal(settings.rh_offset,-3);assert.equal(settings.rh_high,79);
-    await page.click('#hardware-toggle-mode');await feedback('Automatic sorting resumed');
+    await page.waitForFunction(()=>document.querySelector('#servo-assignments').textContent.includes('Saved · Home 92° · Open 63°'));
+    assert.match(await page.textContent('#level-assignments'),/Distance 27.5 cm/);
+    assert.match(await page.textContent('#hardware-gas-reading'),/802 ADC counts/);
+
+    delete device.configuration_source;
+    await refresh();
+    await page.waitForFunction(()=>document.querySelector('#hardware-mode').textContent.includes('Upload'));
+    assert.ok(await page.locator('#assign-servo-2').isDisabled());
+    device.configuration_source='arduino';
+    await refresh();
+    await page.waitForFunction(()=>!document.querySelector('#assign-servo-2').disabled);
+    const assign = async (kind,channel,material) => {
+      const label = (kind === 'servo' ? 'Gate ' : 'Sensor ') + (channel+1);
+      await page.selectOption('#assign-' + kind + '-' + channel, material);
+      const button = page.getByRole('button',{name:'Save assignment for '+label,exact:true});
+      const committed = page.waitForResponse(r=>new URL(r.url()).pathname==='/api/hardware/action');
+      await button.click();
+      assert.ok((await committed).ok());
+      await feedback(label+' assignment saved.');
+      assert.ok(await button.isDisabled());
+    };
+    await assign('servo',2,'Plastic');
+    assert.match(await page.textContent('#hardware-mode'),/7 of 8 assigned/);
+    await assign('level',2,'Plastic');
+    assert.match(await page.textContent('#hardware-mode'),/8 of 8 assigned.*Automatic sorting enabled/);
+
+    await assign('servo',2,'Paper');
+    assert.equal(await page.inputValue('#assign-servo-0'),'Plastic');
+    assert.equal(await page.inputValue('#assign-servo-2'),'Paper');
+    assert.equal(await page.inputValue('#assign-level-2'),'Plastic');
+    await assign('level',2,'');
+    assert.match(await page.textContent('#hardware-mode'),/7 of 8 assigned/);
+    await assign('level',2,'Metal');
+    assert.equal(await page.inputValue('#assign-level-1'),'');
+    await assign('level',1,'Plastic');
+
+    await page.selectOption('#assign-servo-0','General waste');
+    await refresh();
+    assert.equal(await page.inputValue('#assign-servo-0'),'General waste');
+    device.angle_calibration={channel:null,step:'select'};
+    await refresh();
+    const modeText = page.locator('#hardware-mode');
+    await modeText.filter({hasText:'Choose a motor (1–4) in Arduino Serial Monitor'}).waitFor();
+    assert.ok(await page.isDisabled('#assign-servo-0'));
+    assert.ok(await page.isDisabled('#assign-level-2'));
+    device.gate='open';
+    await refresh();
+    await modeText.filter({hasText:'after the gate returns home'}).waitFor();
+    device.gate='idle';
+    for (const step of ['home','open']) {
+      device.angle_calibration={channel:1,step};
+      await refresh();
+      await modeText.filter({hasText:'Gate 2 · setting the '+step+' angle in Arduino Serial Monitor'}).waitFor();
+      assert.ok(await page.isDisabled('#assign-servo-0'));
+    }
+    device.angle_calibration=null;
+    device.gate_test_menu=true;
+    await refresh();
+    await page.waitForFunction(()=>document.getElementById('hardware-mode').textContent.includes('Motor test'));
+    assert.equal(await page.isDisabled('#assign-servo-0'),true);
+    device.gate_test_menu=false;
+    device.gate='open';
+    await refresh();
+    await page.waitForFunction(()=>document.querySelector('#assign-servo-0').disabled);
+    assert.match(await page.textContent('#hardware-mode'),/idle/);
+    device.gate='idle';
+    await refresh();
+    await page.waitForFunction(()=>!document.querySelector('#assign-servo-0').disabled);
+    await page.selectOption('#assign-servo-0','Plastic');
+    assert.ok(await page.getByRole('button',{name:'Save assignment for Gate 1',exact:true}).isDisabled());
     await page.locator('#threshold-metal').evaluate(n=>{n.value=64;n.dispatchEvent(new Event('input'));});
     await page.waitForFunction(()=>document.getElementById('threshold-station-status').textContent.includes('station thresholds saved.'));
     assert.equal(snapshot.vision_settings.Metal,.64);
-    assert.equal(posts.filter(p=>p.op==='preview').length,1);
-    assert.equal(posts.filter(p=>p.op==='test').length,1);
+    assert.deepEqual([...new Set(posts.filter(p=>p.op).map(p=>p.op))].sort(),['assign_level','assign_servo']);
     assert.equal(new Set(posts.filter(p=>p.op).map(p=>p.request_id)).size,posts.filter(p=>p.op).length);
     snapshot.age_s=55;
     snapshot.vision_settings.Metal=.77;
@@ -139,8 +167,8 @@ async function main() {
     await page.waitForFunction(()=>document.getElementById('moisture').textContent==='Unknown',null,{timeout:7500});
     assert.ok(polls>previous);
     assert.equal(await page.textContent('#condition-title'),'Unknown');
-    assert.equal(await page.locator('#hardware-toggle-mode').isDisabled(),true);
-    assert.equal(await page.locator('[data-action=preview]').isDisabled(),true);
+    assert.ok(await page.locator('#assign-servo-0').isDisabled());
+    assert.match(await page.textContent('#level-assignments'),/Distance unknown/);
     assert.equal(await page.inputValue('#threshold-metal'),'77');
     assert.equal(posts.filter(p=>p.endpoint.endsWith('/vision-settings')).length,thresholdWrites);
     snapshot.age_s = 9.65;
@@ -166,7 +194,7 @@ async function main() {
       assert.ok(layout.page<=layout.viewport,JSON.stringify(layout));
     }
     assert.deepEqual(errors,[]);
-    console.log('Passed controller pairing, assignments, calibration, sensor captures, alert states, live polling, stale values, reduced motion and 19 simulated stations.');
+    console.log('Passed pairing, material assignments and swaps, readiness, read-only sensors, stale telemetry, live alerts and the 19 simulated stations.');
   } finally { await browser.close(); }
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

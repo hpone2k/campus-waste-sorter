@@ -5,7 +5,7 @@ import hashlib
 import logging
 import threading
 import time
-from collections import OrderedDict
+from collections import OrderedDict, deque
 
 if __package__:
     from .bin_link import BinError
@@ -13,12 +13,14 @@ if __package__:
     from .confidence import DEFAULT_MIN_CONFIDENCE, material_thresholds
     from .live_sorting import LiveScenes
     from .sort_decision import MAX_GAP, SortDecision, preview_report, report
+    from .sort_stats import SortStats
 else:
     from bin_link import BinError
     from camera_frames import CameraUnavailable, InputError
     from confidence import DEFAULT_MIN_CONFIDENCE, material_thresholds
     from live_sorting import LiveScenes
     from sort_decision import MAX_GAP, SortDecision, preview_report, report
+    from sort_stats import SortStats
 
 
 def frame_identity(jpeg):
@@ -28,8 +30,11 @@ def frame_identity(jpeg):
 
 
 class CampusStation:
-    def __init__(self, link, detector, camera, decode, camera_url, refresh_camera, model_info):
+    def __init__(self, link, detector, camera, decode, camera_url, refresh_camera, model_info, stats_path=None):
         self.link, self.detector, self.camera = link, detector, camera
+        self.stats = SortStats(stats_path)
+        self.frame_times = deque(maxlen=20)
+        self.inference_ms = None
         self.decode, self.camera_url = decode, camera_url
         self.refresh_camera, self.model_info = refresh_camera, model_info
         self.condition = threading.Condition()
@@ -59,9 +64,26 @@ class CampusStation:
         self.poller.start()
         self.thread.start()
 
+    def _push_camera_url(self):
+        """Tell the controller where the camera is, for its touch-screen live view."""
+        controller = self.link.snapshot()
+        board = controller.get("status") or {}
+        if not controller["online"] or "camera_url" not in board:
+            return  # Offline, or firmware without a live camera page.
+        try:
+            url = self.camera_url()
+        except Exception:
+            return
+        if isinstance(url, str) and url and board.get("camera_url") != url:
+            try:
+                self.link.action({"op": "set_camera", "url": url})
+            except BinError:
+                pass  # Retried on the next poll.
+
     def _poll(self):
         while not self.stop_event.is_set():
             self.link.refresh()
+            self._push_camera_url()
             with self.condition:
                 display = self.display_request
                 self.display_request = None
@@ -93,6 +115,11 @@ class CampusStation:
                 else report("ready", self.camera_error or "Waiting for the paired camera.")
             )
             state["camera_error"] = self.camera_error
+            times = list(self.frame_times)
+            fresh = times and time.monotonic() - times[-1] < 5
+            state["camera_fps"] = round((len(times) - 1) / (times[-1] - times[0]), 2) if fresh and len(times) > 2 and times[-1] > times[0] else None
+            state["inference_ms"] = self.inference_ms if fresh else None
+        state["stats"] = self.stats.snapshot()
         return state
 
     def reset_background(self):
@@ -132,7 +159,14 @@ class CampusStation:
         if not controller["online"] or board.get("mode") != "auto":
             self.require_clear = True
             self.decision.interrupt()
-            reason = "controller_offline" if not controller["online"] else "calibration"
+            reason = "controller_offline"
+            if controller["online"]:
+                if board.get("gate_test_menu"):
+                    reason = "motor_test"
+                elif board.get("configuration_source") == "arduino" and not board.get("angle_calibration"):
+                    reason = "assignment_setup"
+                else:
+                    reason = "calibration"
             return preview_report(self.preview_decision.update(scene, items, captured), reason)
         if self.require_clear:
             if scene == "ready" and not items and gate_idle:
@@ -159,9 +193,10 @@ class CampusStation:
             with self.condition:
                 self.display_request = None
             try:
-                reply = self.link.action(
-                    {"op": "drop", "material": material}, generation=generation, deadline=captured + MAX_GAP
-                )
+                command = {"op": "drop", "material": material}
+                if board.get("configuration_source") == "arduino":
+                    command["routing_revision"] = board["routing_revision"]
+                reply = self.link.action(command, generation=generation, deadline=captured + MAX_GAP)
                 self.drop_id = reply["id"]
                 destination = reply.get("destination")
                 if destination not in (material, "General waste"):
@@ -176,6 +211,10 @@ class CampusStation:
                 )
             except BinError as exc:
                 result = report("blocked", str(exc), material=material)
+            servos = (board.get("settings") or {}).get("servos") or []
+            target = result["destination"] or material
+            motor = next((i + 1 for i, s in enumerate(servos) if isinstance(s, dict) and s.get("material") == target), None)
+            self.stats.record(material, result["destination"], motor, result["actuated"], result["message"])
             self.last_display = None
             self.decision.delivery(result)
         elif gate_idle and not already_latched:
@@ -241,6 +280,8 @@ class CampusStation:
                 self.frame = result
                 self.number += 1
                 self.frame_time = captured
+                self.frame_times.append(captured)
+                self.inference_ms = result["elapsed_ms"]
                 self.camera_error = None
                 self.condition.notify_all()
 

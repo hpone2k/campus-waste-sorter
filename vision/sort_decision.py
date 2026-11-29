@@ -1,10 +1,11 @@
-"""A four-second, time-weighted decision for one item in a fixed-camera view."""
+"""A short, time-weighted decision for one item in a fixed-camera view."""
 
 from collections import Counter
 import math
 
 MATERIALS = ("Metal", "Plastic", "Paper", "General waste")
-WINDOW = 4.0
+# Seconds of steady camera evidence before the gate opens (about 4 frames at 2 fps).
+WINDOW = 2.0
 MAX_GAP = 1.25
 
 
@@ -89,7 +90,7 @@ class SortDecision:
             self.start = now
         else:
             # Weight elapsed time, so a burst of high-FPS frames cannot dominate
-            # the outcome. Only observations inside the first four seconds count.
+            # the outcome. Only observations inside the decision window count.
             self.weights[self.vote] += min(now, self.start + WINDOW) - self.last
         self.box, self.vote, self.last = box, vote, now
         remaining = self.start + WINDOW - now
@@ -99,7 +100,7 @@ class SortDecision:
         if support <= WINDOW / 2 + 1e-8:
             winner = "General waste"
         self.latched = report(
-            "confirmed", "Four-second decision confirmed.", material=winner, destination=winner
+            "confirmed", "Decision confirmed.", material=winner, destination=winner
         )
         return self.latched
 

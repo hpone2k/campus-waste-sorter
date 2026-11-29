@@ -5,9 +5,8 @@
 namespace BinSensors {
 using namespace CampusBin;
 namespace {
-constexpr uint8_t trig[] = {47, 5, 7, 9}, echo[] = {48, 6, 8, 41}, gasPin = 4;
 DistanceWindow sonar[4];
-DHT lowRange(1, DHT11), highRange(1, DHT22);
+DHT lowRange(BinHardware::dhtPin, DHT11), highRange(BinHardware::dhtPin, DHT22);
 DHT* climate = nullptr;
 uint32_t lastPing = 0, lastClimate = 0, lastGas = 0, bootAt = 0;
 unsigned channel = 0;
@@ -24,11 +23,11 @@ void selectDht(int type) {
 }
 void begin(int type) {
   for (int i = 0; i < 4; ++i) {
-    pinMode(trig[i], OUTPUT);
-    digitalWrite(trig[i], LOW);
-    pinMode(echo[i], INPUT);
+    pinMode(BinHardware::levels[i].trig, OUTPUT);
+    digitalWrite(BinHardware::levels[i].trig, LOW);
+    pinMode(BinHardware::levels[i].echo, INPUT);
   }
-  pinMode(gasPin, INPUT);
+  pinMode(BinHardware::gasPin, INPUT);
   analogReadResolution(12);
   bootAt = millis();
   selectDht(type);
@@ -37,10 +36,10 @@ void tick() {
   const uint32_t now = millis();
   if (now - lastPing >= 65) {
     lastPing = now;
-    digitalWrite(trig[channel], HIGH);
+    digitalWrite(BinHardware::levels[channel].trig, HIGH);
     delayMicroseconds(10);
-    digitalWrite(trig[channel], LOW);
-    const unsigned long duration = pulseIn(echo[channel], HIGH, 24500);
+    digitalWrite(BinHardware::levels[channel].trig, LOW);
+    const unsigned long duration = pulseIn(BinHardware::levels[channel].echo, HIGH, 24500);
     sonar[channel].add(duration * .0343f / 2.f, millis());
     channel = (channel + 1) % 4;
   }
@@ -52,7 +51,7 @@ void tick() {
   if (now - lastGas >= 300) {
     lastGas = now;
     unsigned sum = 0;
-    for (int i = 0; i < 8; ++i) sum += analogRead(gasPin);
+    for (int i = 0; i < 8; ++i) sum += analogRead(BinHardware::gasPin);
     gas = (sum + 4) / 8;
   }
   if (warming && now - bootAt >= 180000)

@@ -123,6 +123,8 @@ class BinLink:
             or not isinstance(d.get("boot"), str)
             or not d["boot"]
             or d.get("mode") not in ("auto", "calibration")
+            or (d.get("configuration_source") == "arduino" and
+                (type(d.get("routing_revision")) is not int or d["routing_revision"] < 0))
             or not isinstance(d.get("last_seq", 0), int)
             or not isinstance(d.get("telemetry"), dict)
             or not isinstance(d.get("settings"), dict)
@@ -132,7 +134,10 @@ class BinLink:
 
     def _record(self, status):
         with self.state_lock:
-            if self.status and any(self.status.get(k) != status.get(k) for k in ("boot", "mode")):
+            if self.status and any(
+                self.status.get(k) != status.get(k)
+                for k in ("boot", "mode", "configuration_source", "routing_revision")
+            ):
                 self.generation += 1
             self.status = status
             self.seen = self.attempt = time.monotonic()
@@ -245,6 +250,8 @@ class BinLink:
                 raise BinError("Controller settings or connection changed. Clear the sorting area.")
             if not self.snapshot()["online"]:
                 raise BinError(self.error or "Controller offline.", 503)
+            if command["op"] in ("assign_servo", "assign_level") and self.status.get("configuration_source") != "arduino":
+                raise BinError("Upload the updated CampusBinDisplay sketch before assigning compartments.")
             if command["op"] == "display" and self.status.get("gate") != "idle":
                 raise BinError("The active gate controls the display.")
             if request_id is not None:
@@ -269,7 +276,8 @@ class BinLink:
                 outcome = exc
                 if exc.status >= 500:
                     self._offline(exc)
-            if command["op"] != "display":
+            # Slider previews arrive several times a second; the regular poll reports them.
+            if command["op"] not in ("display", "calibrate_preview"):
                 self.refresh(force=True)
             if isinstance(outcome, BinError):
                 # A response can be lost after the gate started. Consult the board's

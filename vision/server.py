@@ -17,6 +17,8 @@ from PIL import Image, ImageOps, UnidentifiedImageError
 
 if __package__:
     from .bin_link import BinError, BinLink
+    from .sort_decision import WINDOW as DECISION_WINDOW
+    from .confidence import MATERIAL_CATEGORIES
     from .campus_station import CampusStation, frame_identity
     from .wifi_pairing import PairingRefresh
     from .camera_frames import CameraFrames, CameraUnavailable, InputError
@@ -24,6 +26,8 @@ if __package__:
     from .model import DEFAULT_MIN_CONFIDENCE, MODEL_NAME, MODEL_VERSION, category_thresholds, confidence_threshold
 else:
     from bin_link import BinError, BinLink
+    from sort_decision import WINDOW as DECISION_WINDOW
+    from confidence import MATERIAL_CATEGORIES
     from campus_station import CampusStation, frame_identity
     from wifi_pairing import PairingRefresh
     from camera_frames import CameraFrames, CameraUnavailable, InputError
@@ -37,6 +41,14 @@ sys.path.insert(0, str(HERE / ".runtime"))
 MAX_IMAGE = 12 * 1024 * 1024
 PORT = 8765
 CAMERA_CONFIG = HERE / ".runtime" / "wifi-camera.json"
+# Fields accepted for each dashboard gate-calibration step.
+CALIBRATION_FIELDS = {
+    "calibrate_start": {"op", "channel"},
+    "calibrate_preview": {"op", "degrees"},
+    "calibrate_save": {"op", "home", "open"},
+    "calibrate_cancel": {"op"},
+    "test_gate": {"op", "channel"},
+}
 
 LOCAL_HOSTS = {f"127.0.0.1:{PORT}", f"localhost:{PORT}"}
 LAN_NETWORKS = tuple(ipaddress.ip_network(block) for block in (
@@ -282,21 +294,58 @@ class Handler(SimpleHTTPRequestHandler):
             request_id = data.pop("request_id", None)
             if self.path == "/api/hardware/pair":
                 reply = station.link.pair(data.get("address"), data.get("token"))
-            elif self.path == "/api/hardware/action":
-                if ("id" in data or "boot" in data or data.get("op") not in (
-                        "mode", "preview", "save_home", "save_open", "test", "assign_servo", "assign_level",
-                        "capture_empty", "capture_full", "gas_baseline", "settings")):
-                    raise ValueError("Unknown calibration action.")
+            elif self.path == "/api/hardware/action" and data.get("op") == "set_service":
+                # Take a gate out of service (it never moves) or return it. Saved on the controller.
+                if set(data) != {"op", "channel", "in_service"}:
+                    raise ValueError("Send a channel and in_service.")
+                if type(data["channel"]) is not int or not 0 <= data["channel"] <= 3:
+                    raise ValueError("Select one of the four gates.")
+                if type(data["in_service"]) is not bool:
+                    raise ValueError("in_service must be true or false.")
                 if not request_id:
-                    raise ValueError("Include the unique request ID for this calibration action.")
+                    raise ValueError("Include the unique request ID for this change.")
+                reply = station.link.action(data, request_id)
+            elif self.path == "/api/hardware/action" and data.get("op") in CALIBRATION_FIELDS:
+                # Dashboard gate calibrator. The controller enforces travel limits and
+                # pauses sorting while a calibration session is open.
+                op = data["op"]
+                if set(data) != CALIBRATION_FIELDS[op]:
+                    raise ValueError("Send only the fields for this calibration step.")
+                for field in CALIBRATION_FIELDS[op] - {"op"}:
+                    limit = 3 if field == "channel" else 180
+                    if type(data[field]) is not int or not 0 <= data[field] <= limit:
+                        raise ValueError("Use a channel 0-3 and whole angles 0-180.")
+                # Live previews are idempotent; motion-ending steps keep a replay receipt.
+                needs_receipt = op in ("calibrate_save", "test_gate")
+                if needs_receipt and not request_id:
+                    raise ValueError("Include the unique request ID for this step.")
+                reply = station.link.action(data, request_id if needs_receipt else None)
+            elif self.path == "/api/hardware/action":
+                if data.get("op") not in ("assign_servo", "assign_level"):
+                    raise ValueError("Only gate and ultrasonic material assignments can be changed here.")
+                if set(data) != {"op", "channel", "material"}:
+                    raise ValueError("Send an assignment with a channel and material.")
+                if type(data["channel"]) is not int or not 0 <= data["channel"] <= 3:
+                    raise ValueError("Select one of the four channels.")
+                if data["material"] is not None and data["material"] not in MATERIAL_CATEGORIES:
+                    raise ValueError("Select Metal, Plastic, Paper, General waste, or Unassigned.")
+                if not request_id:
+                    raise ValueError("Include the unique request ID for this assignment.")
                 reply = station.link.action(data, request_id)
             elif self.path == "/api/hardware/vision-settings":
                 limits = data.get("category_confidence")
-                if not isinstance(limits, dict) or set(limits) != {"Paper", "Metal", "Plastic", "General waste"}:
+                if not isinstance(limits, dict) or set(limits) != set(MATERIAL_CATEGORIES):
                     raise ValueError("Send a confidence setting for each of the four materials.")
                 reply = station.link.settings(category_thresholds(DEFAULT_MIN_CONFIDENCE, limits))
             elif self.path == "/api/hardware/reset-background":
                 reply = station.reset_background()
+            elif self.path == "/api/hardware/reset-stats":
+                reply = station.stats.reset()
+                try:
+                    # The bin's LCD statistics page keeps its own counts on the controller.
+                    station.link.action({"op": "reset_counts"})
+                except BinError as exc:
+                    reply = dict(reply, controller_error=f"Bin display counts not reset: {exc}")
             else:
                 return self.reply(404, {"error": "Unknown controller endpoint."})
             return self.reply(200, reply)
@@ -325,7 +374,7 @@ class Handler(SimpleHTTPRequestHandler):
             return self.reply(200, {"service": "campus-waste-vision", "model": MODEL_NAME, "model_version": MODEL_VERSION,
                                    "live_background": hasattr(self.server, "live_scenes"),
                                    "sort_protocol": 1 if getattr(self.server, "station", None) else None,
-                                   "confirmation_ms": 4000,
+                                   "confirmation_ms": round(DECISION_WINDOW * 1000),
                                    "device": str(self.server.detector.device), "dashboard_urls": urls})
         return super().do_GET()
 
@@ -475,7 +524,8 @@ if __name__ == "__main__":
         usb = CameraFrames(capture)
         station = CampusStation(BinLink(args.controller_config), detector, wifi, load_camera_frame,
                                 paired_camera_url, LEASE_REFRESH.request if default_camera_config else lambda: None,
-                                dict(model=MODEL_NAME, model_version=MODEL_VERSION))
+                                dict(model=MODEL_NAME, model_version=MODEL_VERSION),
+                                stats_path=HERE / ".runtime" / "sort-stats.json")
         station.start()
         try:
             serve_dashboard(Handler, args.port, args.hotspot_address, detector, wifi, usb, station)

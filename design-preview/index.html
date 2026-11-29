@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="map-forest.css?v=woodland2">
   <link rel="stylesheet" href="inspector-forest.css?v=woodland2">
   <link rel="stylesheet" href="detection.css?v=collections">
-  <link rel="stylesheet" href="hardware.css?v=station-calibration">
+  <link rel="stylesheet" href="hardware.css?v=gate-service">
 </head>
 <body>
 <a class="skip-link" href="#campus">Skip to dashboard</a>
@@ -19,7 +19,7 @@
   <div class="masthead-inner">
     <a class="brand" href="#campus"><span class="symbol" aria-hidden="true"><i></i><i></i></span>Campus Waste</a>
     <time id="workspace-date"></time>
-    <nav aria-label="On this page"><a href="#campus-map">Map</a><a href="#sorting">Vision</a><a href="#hardware">Hardware</a><a href="#cleaning">Cleaning</a></nav>
+    <nav aria-label="On this page"><a href="#campus-map">Map</a><a href="#sorting">Vision</a><a href="#hardware">Hardware</a><a href="#cleaning">Cleaning</a><a href="station.html">Station control</a></nav>
   </div>
 </header>
 <main id="campus">
@@ -184,29 +184,38 @@
       <details class="hardware-section"><summary>Controller connection</summary>
         <form id="hardware-pair"><div class="hardware-fields"><label>Controller address<input name="address" type="url" placeholder="http://192.168.1.50" required></label><label>Pairing token<input name="token" type="password" autocomplete="off" required></label></div><button>Pair controller</button></form>
       </details>
-      <div class="hardware-mode"><span id="hardware-mode">Controller mode unknown</span><button type="button" id="hardware-toggle-mode" disabled>Enter calibration</button></div>
+      <details class="hardware-section" id="gate-calibration" open>
+        <summary>Gate calibration</summary>
+        <p>Choose a motor and drag the slider to move it. Mark the closed and open points, then save them to the controller. Sorting pauses until you save or cancel. Every gate glides at a set speed instead of snapping.</p>
+        <div class="calibrator">
+          <label>Motor<select id="cal-motor"></select></label>
+          <button type="button" id="cal-start">Start calibrating</button>
+          <button type="button" id="cal-test">Test open and close</button>
+        </div>
+        <div id="cal-panel" hidden>
+          <div class="cal-dial">
+            <button type="button" id="cal-minus" aria-label="One degree less">−1°</button>
+            <input type="range" id="cal-angle" min="0" max="180" step="1" aria-label="Gate angle">
+            <button type="button" id="cal-plus" aria-label="One degree more">+1°</button>
+            <output id="cal-readout" for="cal-angle">—</output>
+          </div>
+          <p id="cal-range"></p>
+          <div class="cal-points">
+            <button type="button" id="cal-set-closed">Set as closed</button><span id="cal-closed">Closed —</span>
+            <button type="button" id="cal-set-open">Set as open</button><span id="cal-open">Open —</span>
+          </div>
+          <div class="cal-actions"><button type="button" id="cal-save">Save to controller</button><button type="button" id="cal-cancel">Cancel</button></div>
+        </div>
+        <p id="cal-note" role="status"></p>
+      </details>
       <details class="hardware-section" open>
         <summary>Compartment assignments</summary>
-        <p>Match each wired gate and ultrasonic sensor to its compartment.</p>
-        <div id="hardware-assignments"></div>
-      </details>
-      <details class="hardware-section"><summary>Gate calibration</summary>
-        <div class="hardware-fields"><label>Gate<select id="hardware-gate"></select></label><label>Pulse width (µs)<input id="hardware-pulse" type="number" step="1" required></label></div>
-        <p id="gate-positions"></p>
-        <p>Preview moves this gate to the entered pulse. Test cycles through its saved home and drop positions.</p>
-        <div class="hardware-actions"><button type="button" data-action="preview">Preview pulse</button><button type="button" data-action="home">Save home</button><button type="button" data-action="drop">Save drop</button><button type="button" data-action="test">Test gate</button></div>
-      </details>
-      <details class="hardware-section"><summary>Fill sensor calibration</summary>
-        <label>Ultrasonic sensor<select id="hardware-ultrasonic"></select></label><p id="sensor-distances"></p>
-        <p>Empty the compartment to record its empty distance. Place a target at the full line to record its full distance.</p>
-        <div class="hardware-actions"><button type="button" data-action="empty">Record empty</button><button type="button" data-action="full">Record full</button></div>
-        <form id="hardware-fullness"><div id="fullness-field"></div><button>Save full threshold</button></form>
-      </details>
-      <details class="hardware-section"><summary>Gas, temperature and humidity</summary>
-        <form id="hardware-environment"><p id="hardware-gas-reading"></p><p>Record the gas baseline in clean air once the sensor has warmed up.</p>
-          <div class="hardware-fields" id="environment-fields"></div>
-          <div class="hardware-actions"><button type="button" data-action="baseline">Record gas baseline</button><button>Save environment settings</button></div>
-        </form>
+        <p>Assign each material once per group. Choosing a material already in use swaps the two assignments.</p>
+        <p id="hardware-mode"></p>
+        <fieldset><legend>Gates</legend><div id="servo-assignments" class="assignment-grid"></div></fieldset>
+        <fieldset><legend>Ultrasonic sensors</legend><div id="level-assignments" class="assignment-grid"></div></fieldset>
+        <p id="hardware-gas-reading"></p>
+        <p class="config-note">Gate angles can also be set in Arduino Serial Monitor: enter <code>TEST</code>, choose a motor, then type an angle to try it. Send <code>SAVE</code> for home and again for open. Tank depths, motor travel limits and gate speed are in <code>HardwareConfig.h</code>.</p>
       </details>
       <p id="hardware-feedback" role="status"></p>
     </section>
@@ -216,8 +225,8 @@
   <details class="data-sources"><summary>Data sources</summary><p>B01 uses the ESP32 camera and bin controller. The other 19 locations show simulated scenarios. Cleaning entries are saved in this browser.</p></details>
 </footer>
 <script src="preview.js?v=live-station"></script>
-<script src="hardware.js?v=station-calibration"></script>
-<script src="vision.js?v=camera-preview-2"></script>
+<script src="hardware.js?v=gate-timing"></script>
+<script src="vision.js?v=motor-test-menu"></script>
 </body>
 </html>
 
